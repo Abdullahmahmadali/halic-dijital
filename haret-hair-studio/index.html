@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Haret Hair Studio · Battal Gazi Sokağı, Fatih</title>
+<meta name="description" content="Haret Hair Studio — Akşemsettin Mh., Battal Gazi Sk. No:68/B, Fatih. WhatsApp'tan randevu alın.">
+<meta name="theme-color" content="#e6eaee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --buz:#e6eaee; --buz2:#d5dbe1; --beyaz:#f5f7f9;
+    --grafit:#1e2227; --grafit2:#3a4048; --gri:#6b737d;
+    --mavi:#1f5bff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:"Manrope",system-ui,sans-serif;font-size:16.5px;line-height:1.6;color:var(--grafit);background:var(--buz)}
+  a{color:inherit}
+  .sora{font-family:"Sora",sans-serif}
+  .ic{max-width:1120px;margin:0 auto;padding:0 22px}
+  .mono{font-family:"Sora",sans-serif;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gri)}
+
+  .ornek{font-size:12.5px;text-align:center;padding:7px 14px;background:var(--grafit);color:#c3cad2}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(230,234,238,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--buz2)}
+  header .ic{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+  .logo{text-decoration:none;font-family:"Sora",sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;display:flex;align-items:center;gap:9px}
+  .logo i{width:9px;height:9px;background:var(--mavi);display:inline-block}
+  .logo span{font-weight:300;color:var(--gri)}
+  nav.ust{display:flex;gap:26px;font-size:14px;font-weight:500}
+  nav.ust a{text-decoration:none;color:var(--grafit2)}
+  nav.ust a:hover{color:var(--mavi)}
+  #dil{font:700 12px "Sora",sans-serif;letter-spacing:.1em;background:var(--grafit);color:var(--beyaz);border:0;padding:8px 12px;border-radius:100px;cursor:pointer}
+
+  .hero{padding:52px 0 40px;position:relative;overflow:hidden}
+  .hero .ic{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+  .hero h1{font-family:"Sora",sans-serif;font-weight:700;font-size:clamp(44px,11vw,104px);line-height:.92;letter-spacing:-.045em}
+  .hero h1 em{font-style:normal;font-weight:300;display:block;color:var(--grafit2)}
+  .hero h1 b{color:var(--mavi)}
+  .hero .alt{font-size:17.5px;color:var(--grafit2);max-width:440px;margin:22px 0 28px}
+  .eylem{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:15.5px;padding:15px 22px;border-radius:100px;transition:transform .15s,background .15s,color .15s}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn.ana{background:var(--mavi);color:#fff}
+  .btn.ana:hover{background:#0f47e0;transform:translateY(-1px)}
+  .btn.ikinci{background:transparent;color:var(--grafit);box-shadow:inset 0 0 0 1.5px var(--grafit)}
+  .btn.ikinci:hover{background:var(--grafit);color:var(--beyaz)}
+  .bilgi-satir{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:14px;color:var(--grafit2)}
+  .bilgi-satir a{text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+  .bilgi-satir a:hover{color:var(--mavi)}
+  .yildiz{color:var(--mavi);font-weight:700}
+  .durum{display:inline-flex;align-items:center;gap:7px}
+  .durum i{width:7px;height:7px;border-radius:50%;background:#18b26b}
+  .durum.kapali i{background:#e0533d}
+
+  .cizim{position:relative;aspect-ratio:1/1;max-width:420px;width:100%;justify-self:end}
+  .cizim svg{width:100%;height:100%;display:block}
+
+  /* fade çizgileri */
+  .fade{display:grid;gap:5px;padding:6px 0}
+  .fade span{display:block;height:var(--h);background:var(--grafit);opacity:var(--o)}
+
+  section{padding:70px 0;scroll-margin-top:60px}
+  .bas{display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;margin-bottom:30px}
+  .bas h2{font-family:"Sora",sans-serif;font-weight:700;font-size:clamp(30px,6.6vw,50px);letter-spacing:-.035em;line-height:1}
+  .bas h2 small{display:block;font-size:12px;font-weight:500;letter-spacing:.18em;color:var(--gri);margin-bottom:12px;text-transform:uppercase}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:var(--grafit2);background:var(--beyaz);padding:6px 12px;border-radius:100px;box-shadow:inset 0 0 0 1px var(--buz2)}
+  .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mavi)}
+
+  .liste{border-top:1.5px solid var(--grafit)}
+  .liste li{list-style:none;display:grid;grid-template-columns:62px 1fr auto;align-items:center;gap:14px;padding:20px 4px;border-bottom:1px solid var(--buz2);position:relative}
+  .liste li::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--mavi);transition:width .35s}
+  .liste li:hover::after{width:100%}
+  .liste .n{font-family:"Sora",sans-serif;font-size:13px;color:var(--gri)}
+  .liste b{font-family:"Sora",sans-serif;font-weight:500;font-size:clamp(19px,4.4vw,24px);letter-spacing:-.02em;display:block;line-height:1.2}
+  .liste small{color:var(--gri);font-size:14px}
+  .liste .ok{width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--buz2);display:grid;place-items:center;color:var(--grafit2)}
+  .liste .ok svg{width:14px;height:14px}
+  .liste-not{margin-top:22px;font-size:14.5px;color:var(--grafit2)}
+  .liste-not a{color:var(--mavi);font-weight:700;text-decoration:none}
+
+  .koyu{background:var(--grafit);color:var(--beyaz)}
+  .koyu .bas h2 small{color:#8a939d}
+  .koyu .tag{background:transparent;color:#c3cad2;box-shadow:inset 0 0 0 1px #3a4048}
+  .galeri{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:10px}
+  .g{position:relative;overflow:hidden;border-radius:4px;background:linear-gradient(180deg,#2b3037 0%,#22262b 100%)}
+  .g:first-child{grid-row:1/3}
+  .g .cz{position:absolute;inset:auto 0 0 0;height:55%;background:repeating-linear-gradient(180deg,rgba(245,247,249,.08) 0 2px,transparent 2px 9px)}
+  .g .cz2{position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(0deg,rgba(31,91,255,.22),transparent)}
+  .g p{position:absolute;left:14px;top:12px;font-family:"Sora",sans-serif;font-size:11px;letter-spacing:.14em;color:#8a939d;text-transform:uppercase}
+  .g span{position:absolute;left:14px;bottom:12px;font-size:12.5px;color:#c3cad2;background:rgba(30,34,39,.7);padding:4px 10px;border-radius:100px}
+
+  .ziyaret .iki{display:grid;grid-template-columns:1.25fr .9fr;gap:22px}
+  .panel{background:var(--beyaz);border-radius:6px;padding:26px 24px;box-shadow:0 1px 0 var(--buz2)}
+  .panel h3{font-family:"Sora",sans-serif;font-weight:500;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gri);margin-bottom:18px}
+  .gun{display:grid;grid-template-columns:96px 1fr 104px;align-items:center;gap:12px;padding:9px 0;font-size:15px}
+  .gun .ad{font-weight:500}
+  .gun .bar{height:6px;background:var(--buz);border-radius:6px;position:relative;overflow:hidden}
+  .gun .bar i{position:absolute;top:0;bottom:0;background:var(--grafit2);border-radius:6px}
+  .gun .s{text-align:right;font-variant-numeric:tabular-nums;color:var(--grafit2);font-size:14.5px}
+  .gun.bugun .ad,.gun.bugun .s{color:var(--mavi);font-weight:700}
+  .gun.bugun .bar i{background:var(--mavi)}
+  .gun.kap .s{color:var(--gri)}
+  .olcek{display:grid;grid-template-columns:96px 1fr 104px;gap:12px;margin-top:6px}
+  .olcek div{display:flex;justify-content:space-between;font-size:11px;color:var(--gri);font-family:"Sora",sans-serif}
+  .adres-b{font-family:"Sora",sans-serif;font-weight:700;font-size:26px;letter-spacing:-.03em;line-height:1.1;margin-bottom:10px}
+  .adres-k{color:var(--grafit2);font-size:15.5px;margin-bottom:22px}
+  .panel .btn{width:100%;justify-content:center;margin-top:10px}
+  .pin{display:block;width:100%;height:70px;margin-bottom:18px}
+
+  .puan{padding:64px 0}
+  .puan .ic{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+  .puan .rakam{font-family:"Sora",sans-serif;font-weight:700;font-size:clamp(84px,22vw,150px);letter-spacing:-.06em;line-height:.85}
+  .puan .rakam sup{font-size:.22em;color:var(--mavi);letter-spacing:0;vertical-align:top;margin-left:6px}
+  .puan p{font-size:18px;color:var(--grafit2);margin-bottom:16px}
+
+  footer{border-top:1px solid var(--buz2);padding:30px 0 110px;font-size:13.5px;color:var(--gri)}
+  footer .ic{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 24px}
+  footer b{color:var(--grafit);font-family:"Sora",sans-serif}
+
+  .mbar{display:none}
+  @media (max-width:820px){
+    nav.ust{display:none}
+    .hero{padding:34px 0 26px}
+    .hero .ic{grid-template-columns:1fr}
+    .hero .ic{position:relative}
+    .cizim{position:absolute;top:22px;right:12px;width:110px;opacity:.95}
+    .hero h1{position:relative}
+    .eylem .btn{flex:1 1 100%;justify-content:center}
+    section{padding:54px 0}
+    .galeri{grid-template-columns:1fr 1fr;grid-template-rows:220px 140px 140px}
+    .g:first-child{grid-column:1/3;grid-row:auto}
+    .ziyaret .iki{grid-template-columns:1fr}
+    .gun,.olcek{grid-template-columns:82px 1fr 96px;gap:10px}
+    .liste li{grid-template-columns:40px 1fr auto}
+    .puan .ic{grid-template-columns:1fr;gap:10px}
+    .mbar{display:grid;grid-template-columns:auto 1fr;gap:8px;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;background:var(--grafit);padding:7px;border-radius:100px;box-shadow:0 10px 30px rgba(30,34,39,.3)}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;color:var(--beyaz);padding:12px 18px;border-radius:100px}
+    .mbar a.w{background:var(--mavi)}
+    .mbar svg{width:18px;height:18px}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek"><span data-tr="Bu sayfa Haret Hair Studio için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Haret Hair Studio.">Bu sayfa Haret Hair Studio için hazırlanmış bir örnek tasarımdır.</span></div>
+
+<header>
+  <div class="ic">
+    <a class="logo" href="#" aria-label="Haret Hair Studio"><i></i>HARET<span>hair studio</span></a>
+    <nav class="ust" aria-label="Bölümler">
+      <a href="#hizmetler" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+      <a href="#studyo" data-tr="Stüdyo" data-en="Studio">Stüdyo</a>
+      <a href="#ziyaret" data-tr="Saatler" data-en="Hours">Saatler</a>
+    </nav>
+    <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="ic">
+      <div>
+        <p class="mono" data-tr="Akşemsettin · Battal Gazi Sk. · Fatih" data-en="Akşemsettin · Battal Gazi St. · Fatih">Akşemsettin · Battal Gazi Sk. · Fatih</p>
+        <h1 style="margin-top:16px">Haret<em>hair studio<b>.</b></em></h1>
+        <div class="fade" style="max-width:300px;margin-top:22px" aria-hidden="true">
+          <span style="--h:6px;--o:1"></span><span style="--h:4px;--o:.7"></span><span style="--h:3px;--o:.45"></span><span style="--h:2px;--o:.25"></span><span style="--h:1px;--o:.12"></span>
+        </div>
+        <p class="alt" data-tr="Temiz fade'ler, net çizgiler, rahat bir koltuk. Haftanın altı günü akşam geç saate kadar açığız; randevunu WhatsApp'tan al, beklemeden otur." data-en="Clean fades, sharp lines, a comfortable chair. Open six days a week until late; book on WhatsApp and skip the wait.">Temiz fade'ler, net çizgiler, rahat bir koltuk. Haftanın altı günü akşam geç saate kadar açığız; randevunu WhatsApp'tan al, beklemeden otur.</p>
+        <div class="eylem">
+          <a class="btn ana" href="https://wa.me/905447991493?text=Merhaba%2C%20Haret%20Hair%20Studio%27dan%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg>
+            <span data-tr="WhatsApp'tan randevu al" data-en="Book on WhatsApp">WhatsApp'tan randevu al</span>
+          </a>
+          <a class="btn ikinci" href="tel:+905447991493">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+            <span data-tr="Ara" data-en="Call">Ara</span>
+          </a>
+        </div>
+        <div class="bilgi-satir">
+          <a href="https://maps.google.com/?cid=9428222551265602931" target="_blank" rel="noopener"><span class="yildiz">★ 5.0</span><span data-tr="Google'da 5.0 puan · 34 yorum" data-en="5.0 on Google · 34 reviews">Google'da 5.0 puan · 34 yorum</span></a>
+          <span class="durum" id="durum"><i></i><span>Şu an açık</span></span>
+        </div>
+      </div>
+
+      <div class="cizim" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none" stroke="#1e2227" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="200" cy="200" r="182" stroke="#c4ccd4" stroke-width="1"/>
+          <path d="M18 200h364M200 18v364" stroke="#c4ccd4" stroke-width="1" stroke-dasharray="3 7"/>
+          <!-- makas: geometrik -->
+          <g transform="rotate(-30 200 200)">
+            <path d="M200 200L360 186l4 7z"/>
+            <path d="M200 200L360 214l4-7z"/>
+            <path d="M200 200l-70-14M200 200l-70 14"/>
+            <circle cx="104" cy="180" r="26"/>
+            <circle cx="104" cy="220" r="26"/>
+            <circle cx="200" cy="200" r="5" fill="#1f5bff" stroke="none"/>
+          </g>
+          <!-- tarak -->
+          <g transform="translate(20 34) rotate(28 200 300)">
+            <rect x="96" y="286" width="210" height="20" rx="3"/>
+            <path d="M106 306v30M118 306v30M130 306v30M142 306v30M154 306v30M166 306v30M178 306v30M190 306v30M202 306v30M214 306v24M226 306v24M238 306v24M250 306v24M262 306v24M274 306v24M286 306v24M298 306v24"/>
+          </g>
+          <!-- fade çizgileri -->
+          <g stroke="#1f5bff" stroke-width="3"><path d="M40 70h90"/></g>
+          <g stroke="#1e2227"><path d="M40 80h76" stroke-width="2.2" opacity=".7"/><path d="M40 89h60" stroke-width="1.6" opacity=".45"/><path d="M40 97h42" stroke-width="1" opacity=".25"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="hizmetler" style="padding-top:30px">
+    <div class="ic">
+      <div class="bas">
+        <h2><small data-tr="Ne yapıyoruz" data-en="What we do">Ne yapıyoruz</small><span data-tr="Hizmetler" data-en="Services">Hizmetler</span></h2>
+        <span class="tag" data-tr="Örnek hizmet listesi — sizinle güncellenecek" data-en="Sample service list — to be updated with you">Örnek hizmet listesi — sizinle güncellenecek</span>
+      </div>
+      <ul class="liste">
+        <li><span class="n">/01</span><span><b data-tr="Fade kesim" data-en="Fade cut">Fade kesim</b><small data-tr="Sıfırdan uzuna yumuşak geçiş" data-en="A smooth blend from skin to length">Sıfırdan uzuna yumuşak geçiş</small></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></li>
+        <li><span class="n">/02</span><span><b data-tr="Klasik kesim" data-en="Classic cut">Klasik kesim</b><small data-tr="Makasla, sade ve düzgün" data-en="Scissor work, simple and neat">Makasla, sade ve düzgün</small></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></li>
+        <li><span class="n">/03</span><span><b data-tr="Sakal düzeltme" data-en="Beard trim">Sakal düzeltme</b><small data-tr="Kontur ve hat çizimi" data-en="Contour and line-up">Kontur ve hat çizimi</small></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></li>
+        <li><span class="n">/04</span><span><b data-tr="Saç boyama" data-en="Hair colouring">Saç boyama</b><small data-tr="Kapatma ya da ton değişimi" data-en="Grey coverage or a new tone">Kapatma ya da ton değişimi</small></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></li>
+        <li><span class="n">/05</span><span><b data-tr="Keratin / bakım" data-en="Keratin / treatment">Keratin / bakım</b><small data-tr="Yıpranmış saça nem ve düzlük" data-en="Moisture and smoothness for tired hair">Yıpranmış saça nem ve düzlük</small></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></li>
+        <li><span class="n">/06</span><span><b data-tr="Kaş alma" data-en="Eyebrow tidy">Kaş alma</b><small data-tr="İp ya da makasla, doğal görünüm" data-en="Thread or scissors, natural look">İp ya da makasla, doğal görünüm</small></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></li>
+        <li><span class="n">/07</span><span><b data-tr="Çocuk kesimi" data-en="Kids' cut">Çocuk kesimi</b><small data-tr="Küçükler için sakin bir koltuk" data-en="A calm chair for the little ones">Küçükler için sakin bir koltuk</small></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></li>
+      </ul>
+      <p class="liste-not" data-tr="Fiyat ve uygun saat için &lt;a href=&quot;https://wa.me/905447991493?text=Merhaba%2C%20Haret%20Hair%20Studio%27dan%20randevu%20almak%20istiyorum.&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;WhatsApp'tan sor →&lt;/a&gt;" data-en="For prices and free slots, &lt;a href=&quot;https://wa.me/905447991493?text=Merhaba%2C%20Haret%20Hair%20Studio%27dan%20randevu%20almak%20istiyorum.&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;ask on WhatsApp →&lt;/a&gt;">Fiyat ve uygun saat için <a href="https://wa.me/905447991493?text=Merhaba%2C%20Haret%20Hair%20Studio%27dan%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan sor →</a></p>
+    </div>
+  </section>
+
+  <section class="koyu" id="studyo">
+    <div class="ic">
+      <div class="bas">
+        <h2><small data-tr="İçeriden" data-en="Inside">İçeriden</small><span data-tr="Stüdyo" data-en="Studio">Stüdyo</span></h2>
+        <span class="tag" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+      </div>
+      <div class="galeri">
+        <div class="g"><div class="cz"></div><div class="cz2"></div><p data-tr="Fade" data-en="Fade">Fade</p><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="g"><div class="cz"></div><p data-tr="Koltuk" data-en="Chair">Koltuk</p><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="g"><div class="cz2"></div><p data-tr="Sakal" data-en="Beard">Sakal</p><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="g"><div class="cz2"></div><p data-tr="Detay" data-en="Detail">Detay</p><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="g"><div class="cz"></div><p data-tr="Vitrin" data-en="Front">Vitrin</p><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ziyaret" id="ziyaret">
+    <div class="ic">
+      <div class="bas">
+        <h2><small data-tr="Ne zaman, nerede" data-en="When and where">Ne zaman, nerede</small><span data-tr="Saatler &amp; konum" data-en="Hours &amp; location">Saatler &amp; konum</span></h2>
+      </div>
+      <div class="iki">
+        <div class="panel">
+          <h3 data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h3>
+          <div id="saatler"></div>
+          <div class="olcek" aria-hidden="true"><span></span><div><span>06</span><span>12</span><span>18</span><span>24</span></div><span></span></div>
+        </div>
+        <div class="panel">
+          <h3 data-tr="Adres" data-en="Address">Adres</h3>
+          <svg class="pin" viewBox="0 0 320 70" fill="none" aria-hidden="true">
+            <path d="M0 52h320" stroke="#d5dbe1" stroke-width="1"/>
+            <path d="M0 40h120M150 40h170" stroke="#1e2227" stroke-width="2" opacity=".8"/>
+            <path d="M0 30h80M180 30h140" stroke="#1e2227" stroke-width="1.4" opacity=".45"/>
+            <path d="M0 21h40M220 21h100" stroke="#1e2227" stroke-width="1" opacity=".25"/>
+            <circle cx="135" cy="40" r="9" fill="#1f5bff"/><circle cx="135" cy="40" r="3.5" fill="#f5f7f9"/>
+          </svg>
+          <p class="adres-b">Battal Gazi Sk.<br>No:68/B</p>
+          <p class="adres-k">Akşemsettin Mh., Battal Gazi Sk. No:68/B<br>34096 Fatih / İstanbul</p>
+          <a class="btn ana" href="https://maps.google.com/?cid=9428222551265602931" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span>
+          </a>
+          <a class="btn ikinci" href="tel:+905447991493"><span>0544 799 14 93</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="puan" style="border-top:1px solid var(--buz2)">
+    <div class="ic">
+      <div class="rakam">5.0<sup>★</sup></div>
+      <div>
+        <p data-tr="Google'da 5.0 puan · 34 yorum" data-en="5.0 on Google · 34 reviews">Google'da 5.0 puan · 34 yorum</p>
+        <a class="btn ikinci" href="https://maps.google.com/?cid=9428222551265602931" target="_blank" rel="noopener"><span data-tr="Yorumları Google'da oku" data-en="Read the reviews on Google">Yorumları Google'da oku</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="ic">
+    <span><b>Haret Hair Studio</b> · Akşemsettin Mh., Battal Gazi Sk. No:68/B, 34096 Fatih / İstanbul · <a href="tel:+905447991493">0544 799 14 93</a></span>
+    <span data-tr="Bu sayfa Haret Hair Studio için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Haret Hair Studio.">Bu sayfa Haret Hair Studio için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a href="tel:+905447991493" aria-label="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="w" href="https://wa.me/905447991493?text=Merhaba%2C%20Haret%20Hair%20Studio%27dan%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-tr="WhatsApp'tan randevu" data-en="Book on WhatsApp">WhatsApp'tan randevu</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"09:00–23:00","Salı":"09:00–23:00","Çarşamba":"09:00–23:00","Perşembe":"09:00–23:00","Cuma":"09:00–23:00","Cumartesi":"09:00–23:30","Pazar":"Kapalı"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+
+  function aralik(g) {
+    const s = SAATLER[TR[g]];
+    if (!s || s === "Kapalı") return null;
+    const [a, b] = s.split("–").map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; });
+    return [a, b <= a ? b + 1440 : b];
+  }
+
+  function saatleriCiz() {
+    const simdi = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours() * 60 + simdi.getMinutes();
+    const yazi = g => SAATLER[TR[g]] === "Kapalı" ? (dil === "tr" ? "Kapalı" : "Closed") : SAATLER[TR[g]];
+    const bas = 360, uz = 1080; // 06:00–24:00 ölçeği
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g => {
+      const a = aralik(g);
+      const bar = a ? `<i style="left:${(a[0]-bas)/uz*100}%;width:${(Math.min(a[1],1440)-a[0])/uz*100}%"></i>` : "";
+      return `<div class="gun ${g === bugun ? "bugun" : ""} ${a ? "" : "kap"}"><span class="ad">${(dil === "tr" ? TR : EN)[g]}</span><span class="bar">${bar}</span><span class="s">${yazi(g)}</span></div>`;
+    }).join("");
+    const bu = aralik(bugun);
+    const acik = bu && dk >= bu[0] && dk < bu[1];
+    const d = document.getElementById("durum");
+    d.classList.toggle("kapali", !acik);
+    d.querySelector("span").textContent = acik
+      ? (dil === "tr" ? "Şu an açık · " : "Open now · ") + yazi(bugun)
+      : (dil === "tr" ? "Şu an kapalı" : "Closed now");
+  }
+
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+</script>
+</body>
+</html>

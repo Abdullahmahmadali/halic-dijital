@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NG Tantuni · Ayvansaray</title>
+<meta name="description" content="NG Tantuni: Mürselpaşa Caddesi, Ayvansaray. Tantuni ve dürüm, her gün 12:00–01:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --komur:#17171a; --komur2:#202024; --komur3:#2b2b30; --cizgi:#3a3a41;
+    --sari:#F2B632; --sari2:#ffd166; --domates:#D8432B; --krem:#f4eee1; --soluk:#a9a59b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--komur);color:var(--krem);font-family:"Barlow",system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+  a{color:inherit;text-decoration:none}
+  svg{display:block}
+  .b{font-family:"Bebas Neue","Barlow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:.95}
+  .kap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* tabela şeridi */
+  .serit{height:14px;background:repeating-linear-gradient(-45deg,var(--sari) 0 16px,var(--komur) 16px 32px)}
+  .serit.ince{height:8px}
+  .ornek{background:var(--domates);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:7px 14px;letter-spacing:.02em}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;max-width:1080px;margin:0 auto}
+  .marka{display:flex;align-items:center;gap:10px;font-size:30px}
+  .marka i{font-style:normal;background:var(--sari);color:var(--komur);padding:4px 9px 1px;transform:rotate(-3deg);display:inline-block}
+  .sag{display:flex;gap:8px;align-items:center}
+  .dil{font:700 14px "Barlow",sans-serif;background:none;color:var(--krem);border:2px solid var(--cizgi);padding:8px 13px;cursor:pointer;letter-spacing:.08em}
+  .dil:hover{border-color:var(--sari);color:var(--sari)}
+  .ust-ara{display:none;font-weight:700;font-size:15px;color:var(--sari);padding:8px 4px}
+
+  /* ilk ekran */
+  .ilk{padding:18px 0 40px;position:relative;overflow:hidden}
+  .ilk .kap{display:grid;gap:26px}
+  .rozet{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sari)}
+  .rozet::before{content:"";width:26px;height:3px;background:var(--domates)}
+  h1{font-size:clamp(50px,15.5vw,132px);margin:12px 0 14px;color:var(--krem)}
+  h1 em{font-style:normal;color:var(--sari);display:block}
+  .giris{max-width:480px;color:#d6d1c4;font-size:18px}
+  .giris b{color:var(--sari);font-weight:700}
+  .dugmeler{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:17px;padding:15px 20px;border:2px solid transparent;min-height:54px}
+  .btn svg{width:22px;height:22px;flex:none}
+  .btn.wa{background:var(--sari);color:var(--komur);box-shadow:5px 5px 0 var(--domates)}
+  .btn.wa:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--domates)}
+  .btn.cizgi{border-color:var(--krem);color:var(--krem)}
+  .btn.cizgi:hover{border-color:var(--sari);color:var(--sari)}
+  .guven{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .plaka{display:flex;align-items:center;gap:10px;background:var(--komur2);border:1px solid var(--cizgi);padding:10px 14px;font-weight:600;font-size:15px}
+  .plaka .p{font-family:"Bebas Neue",sans-serif;font-size:30px;line-height:1;color:var(--sari);padding-top:3px}
+  .plaka .yildiz{width:18px;height:18px;color:var(--sari)}
+  .nokta{width:10px;height:10px;border-radius:50%;background:#4cc36b;box-shadow:0 0 0 4px rgba(76,195,107,.18)}
+  .kapali .nokta{background:var(--domates);box-shadow:0 0 0 4px rgba(216,67,43,.2)}
+
+  /* sac tava */
+  .sac{position:relative;background:var(--komur2);border:2px solid var(--cizgi);padding:10px 10px 0}
+  .sac svg{width:100%;height:auto}
+  .sac .not{position:absolute;right:10px;top:10px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--komur);color:var(--soluk);padding:4px 8px;border:1px solid var(--cizgi)}
+  .buhar path{stroke-dasharray:14 12;animation:buhar 2.6s linear infinite}
+  .buhar path:nth-child(2){animation-duration:3.2s}
+  .buhar path:nth-child(3){animation-duration:2.2s}
+  .buhar path:nth-child(4){animation-duration:3.6s}
+  @keyframes buhar{to{stroke-dashoffset:-52}}
+  @media (prefers-reduced-motion:reduce){.buhar path,.kayan span{animation:none}}
+
+  /* kayan yazı */
+  .kayan{background:var(--sari);color:var(--komur);overflow:hidden;white-space:nowrap;padding:9px 0 5px;font-size:26px}
+  .kayan span{display:inline-block;padding-right:40px;animation:kay 22s linear infinite}
+  @keyframes kay{to{transform:translateX(-100%)}}
+
+  section{padding:54px 0}
+  .bas{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 20px;margin-bottom:26px}
+  h2{font-size:clamp(46px,12vw,76px)}
+  h2 span{color:var(--sari)}
+  .etiket{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--komur);background:var(--sari2);padding:6px 10px;transform:rotate(-1.5deg);display:inline-block}
+
+  /* menü panosu */
+  .pano{list-style:none;display:grid;gap:0;border-top:2px solid var(--krem)}
+  .pano li{display:grid;grid-template-columns:54px 1fr;align-items:center;gap:6px 12px;padding:16px 0;border-bottom:1px dashed var(--cizgi)}
+  .pano .no{font-family:"Bebas Neue",sans-serif;font-size:38px;line-height:1;color:var(--domates);padding-top:4px}
+  .pano h3{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:30px;letter-spacing:.03em;line-height:1;text-transform:uppercase}
+  .pano p{color:var(--soluk);font-size:15px;margin-top:3px}
+  .pano li.icecek .no{color:var(--sari)}
+
+  /* saatler */
+  .gece{background:var(--komur2);border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+  .gece .kap{display:grid;gap:28px}
+  .buyuk-saat{font-size:clamp(96px,30vw,190px);color:var(--sari);text-shadow:5px 5px 0 var(--domates)}
+  .gece p.ac{color:#d6d1c4;max-width:380px;margin-top:8px}
+  table{width:100%;border-collapse:collapse;font-size:17px}
+  td{padding:12px 12px;border-bottom:1px solid var(--cizgi)}
+  td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+  tr.bugun td{background:var(--sari);color:var(--komur);font-weight:700;border-color:var(--sari)}
+  tr.bugun td:first-child::after{content:attr(data-b);font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-left:8px;background:var(--komur);color:var(--sari);padding:2px 6px}
+
+  /* fotoğraf yerleri */
+  .foto{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .foto div{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,var(--komur2) 0 12px,var(--komur3) 12px 24px);border:2px dashed var(--cizgi);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:10px;color:var(--soluk)}
+  .foto div:first-child{grid-column:1/-1;aspect-ratio:16/8}
+  .foto svg{width:30px;height:30px;color:var(--sari)}
+  .foto b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:24px;letter-spacing:.04em;color:var(--krem);text-transform:uppercase;line-height:1}
+  .foto small{font-size:12px}
+
+  /* adres fişi */
+  .fis{background:var(--krem);color:var(--komur);padding:26px 22px 22px;position:relative;max-width:560px}
+  .fis::before,.fis::after{content:"";position:absolute;left:0;right:0;height:10px;background:radial-gradient(circle at 8px 0,var(--komur) 6px,transparent 7px) 0 0/16px 10px repeat-x}
+  .fis::before{top:0}
+  .fis::after{bottom:0;transform:rotate(180deg)}
+  .fis small{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--domates)}
+  .fis .adres{font-family:"Bebas Neue",sans-serif;font-size:36px;line-height:1.02;margin:6px 0 4px;text-transform:uppercase}
+  .fis hr{border:0;border-top:2px dashed #b9b2a2;margin:16px 0}
+  .fis .tel{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+  .fis .dugmeler{margin-top:18px}
+  .btn.koyu{background:var(--komur);color:var(--sari)}
+  .btn.koyu-cizgi{border-color:var(--komur);color:var(--komur)}
+
+  footer{padding:30px 20px 20px;text-align:center;color:var(--soluk);font-size:14px}
+  footer .b{font-size:28px;color:var(--krem);margin-bottom:6px}
+
+  /* alt sabit çubuk (telefon) */
+  .alt{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 92px;background:var(--komur);border-top:3px solid var(--sari)}
+  .alt a{display:flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:16px;min-height:62px;padding:8px}
+  .alt a svg{width:22px;height:22px}
+  .alt .w{background:var(--sari);color:var(--komur)}
+  .alt .t{color:var(--krem)}
+
+  @media (min-width:860px){
+    body{padding-bottom:0;font-size:18px}
+    .alt{display:none}
+    .ust-ara{display:inline-block}
+    .ilk{padding:30px 0 70px}
+    .ilk .kap{grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
+    section{padding:84px 0}
+    .pano{grid-template-columns:1fr 1fr;column-gap:50px}
+    .gece .kap{grid-template-columns:1fr 1fr;align-items:center;gap:60px}
+    .foto{grid-template-columns:2fr 1fr 1fr}
+    .foto div,.foto div:first-child{grid-column:auto;aspect-ratio:4/3}
+    .yer{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  }
+  html,body{overflow-x:clip}
+</style>
+</head>
+<body>
+<div class="ornek" data-tr="Bu sayfa NG Tantuni için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for NG Tantuni.">Bu sayfa NG Tantuni için hazırlanmış bir örnek tasarımdır.</div>
+<div class="serit" aria-hidden="true"></div>
+
+<header>
+  <a class="marka b" href="#" aria-label="NG Tantuni"><i>NG</i>Tantuni</a>
+  <div class="sag">
+    <a class="ust-ara" href="tel:+905442378481">0544 237 84 81</a>
+    <button class="dil" id="dil" type="button" aria-label="Dil değiştir / Change language">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="ilk" style="padding-top:18px">
+    <div class="kap">
+      <div>
+        <span class="rozet" data-tr="Mürselpaşa Cd. · Ayvansaray" data-en="Mürselpaşa St. · Ayvansaray">Mürselpaşa Cd. · Ayvansaray</span>
+        <h1 class="b" data-tr="Sacdan çıktı,<em>dürüme girdi.</em>" data-en="Off the pan,<em>into the wrap.</em>">Sacdan çıktı,<em>dürüme girdi.</em></h1>
+        <p class="giris" data-tr="Mürselpaşa Caddesi'nde tantuni ve dürüm. Her gün öğlen 12:00'den <b>gece 01:00'e kadar</b> açığız." data-en="Tantuni and wraps on Mürselpaşa Street. Open every day from 12:00 noon <b>until 01:00 at night</b>.">Mürselpaşa Caddesi'nde tantuni ve dürüm. Her gün öğlen 12:00'den <b>gece 01:00'e kadar</b> açığız.</p>
+        <div class="dugmeler">
+          <a class="btn wa" href="https://wa.me/905442378481?text=Merhaba%2C%20paket%20sipari%C5%9F%20vermek%20istiyorum.%20Bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.500-6.100c-.2-.1-1.500-.700-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.300.2-.500.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.300 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300-.2.300-.9.900-.9 2.200s.9 2.500 1.100 2.700c.1.200 1.900 2.900 4.600 4 1.700.700 2.300.700 3.100.600.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.1-.2-.2-.4-.3Z"/></svg>
+            <span data-tr="WhatsApp'tan sipariş ver" data-en="Order on WhatsApp">WhatsApp'tan sipariş ver</span>
+          </a>
+          <a class="btn cizgi" href="tel:+905442378481">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2Z"/></svg>
+            <span data-tr="Ara" data-en="Call">Ara</span>
+          </a>
+        </div>
+        <div class="guven">
+          <div class="plaka">
+            <svg class="yildiz" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.600 7.100.8-5.300 4.800 1.500 7L12 17.600 5.700 21.200l1.500-7L1.900 9.400 9 8.600Z"/></svg>
+            <span class="p">4.8</span>
+            <span data-tr="Google'da 4.8 puan · 101 yorum" data-en="4.8 on Google · 101 reviews">Google'da 4.8 puan · 101 yorum</span>
+          </div>
+          <div class="plaka" id="durum"><span class="nokta"></span><span id="durumYazi"></span></div>
+        </div>
+      </div>
+
+      <div class="sac" role="img" aria-label="Sac tava çizimi / Illustration of a tantuni pan">
+        <span class="not" data-tr="Çizim · fotoğrafınız eklenecek" data-en="Illustration · your photo goes here">Çizim · fotoğrafınız eklenecek</span>
+        <svg viewBox="0 0 420 330" aria-hidden="true">
+          <g class="buhar" fill="none" stroke="#f4eee1" stroke-width="5" stroke-linecap="round" opacity=".55">
+            <path d="M130 190c-22-30 22-46 0-78s20-44 2-70"/>
+            <path d="M186 180c-20-32 24-50 2-84s18-40 4-62"/>
+            <path d="M246 180c-22-30 20-48 0-80s22-46 4-70"/>
+            <path d="M300 190c-18-28 22-44 2-74s16-40 2-62"/>
+          </g>
+          <ellipse cx="210" cy="286" rx="150" ry="14" fill="#0d0d0f"/>
+          <path d="M40 214h340c0 46-70 74-170 74S40 260 40 214Z" fill="#2b2b30" stroke="#f4eee1" stroke-width="4"/>
+          <ellipse cx="210" cy="214" rx="170" ry="30" fill="#3a3a41" stroke="#f4eee1" stroke-width="4"/>
+          <ellipse cx="210" cy="216" rx="140" ry="20" fill="#17171a"/>
+          <g fill="#D8432B"><rect x="120" y="206" width="22" height="12" rx="3" transform="rotate(-14 131 212)"/><rect x="232" y="214" width="20" height="11" rx="3" transform="rotate(18 242 219)"/><rect x="286" y="206" width="18" height="10" rx="3"/><rect x="172" y="220" width="18" height="10" rx="3" transform="rotate(8 181 225)"/></g>
+          <g fill="#F2B632"><rect x="150" y="208" width="20" height="10" rx="3" transform="rotate(10 160 213)"/><rect x="198" y="204" width="24" height="12" rx="3" transform="rotate(-8 210 210)"/><rect x="258" y="204" width="20" height="10" rx="3" transform="rotate(-20 268 209)"/><rect x="210" y="222" width="18" height="9" rx="3"/></g>
+          <g fill="#6fae5a"><circle cx="146" cy="224" r="4"/><circle cx="228" cy="208" r="4"/><circle cx="276" cy="222" r="4"/><circle cx="188" cy="212" r="3"/></g>
+          <path d="M22 206h22M376 206h22" stroke="#f4eee1" stroke-width="8" stroke-linecap="round"/>
+          <path d="M300 150 392 96" stroke="#F2B632" stroke-width="7" stroke-linecap="round"/>
+          <path d="M282 172c-4-14 6-26 22-24l8 10c-2 12-16 20-30 14Z" fill="#a9a59b" stroke="#f4eee1" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="kayan b" aria-hidden="true"><span data-tr="Et tantuni ★ Tavuk tantuni ★ Ekmek arası ★ Yoğurtlu tantuni ★ Ayran ★ Şalgam ★ Gece 01:00'e kadar ★ " data-en="Beef tantuni ★ Chicken tantuni ★ In bread ★ With yoghurt ★ Ayran ★ Şalgam ★ Open until 01:00 ★ ">Et tantuni ★ Tavuk tantuni ★ Ekmek arası ★ Yoğurtlu tantuni ★ Ayran ★ Şalgam ★ Gece 01:00'e kadar ★ </span><span data-tr="Et tantuni ★ Tavuk tantuni ★ Ekmek arası ★ Yoğurtlu tantuni ★ Ayran ★ Şalgam ★ Gece 01:00'e kadar ★ " data-en="Beef tantuni ★ Chicken tantuni ★ In bread ★ With yoghurt ★ Ayran ★ Şalgam ★ Open until 01:00 ★ ">Et tantuni ★ Tavuk tantuni ★ Ekmek arası ★ Yoğurtlu tantuni ★ Ayran ★ Şalgam ★ Gece 01:00'e kadar ★ </span></div>
+
+  <section id="menu">
+    <div class="kap">
+      <div class="bas">
+        <h2 class="b" data-tr="Bugün <span>sacda</span>" data-en="On the <span>pan</span> today">Bugün <span>sacda</span></h2>
+        <span class="etiket" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</span>
+      </div>
+      <ol class="pano">
+        <li><span class="no">01</span><div><h3 data-tr="Et tantuni dürüm" data-en="Beef tantuni wrap">Et tantuni dürüm</h3><p data-tr="Lavaşa sarılı, yanında limon" data-en="Rolled in lavash, with lemon on the side">Lavaşa sarılı, yanında limon</p></div></li>
+        <li><span class="no">02</span><div><h3 data-tr="Tavuk tantuni dürüm" data-en="Chicken tantuni wrap">Tavuk tantuni dürüm</h3><p data-tr="Lavaşa sarılı, yanında limon" data-en="Rolled in lavash, with lemon on the side">Lavaşa sarılı, yanında limon</p></div></li>
+        <li><span class="no">03</span><div><h3 data-tr="Ekmek arası tantuni" data-en="Tantuni in bread">Ekmek arası tantuni</h3><p data-tr="Et veya tavuk" data-en="Beef or chicken">Et veya tavuk</p></div></li>
+        <li><span class="no">04</span><div><h3 data-tr="Yoğurtlu tantuni" data-en="Tantuni with yoghurt">Yoğurtlu tantuni</h3><p data-tr="Tabakta, yoğurt ile" data-en="Served on a plate with yoghurt">Tabakta, yoğurt ile</p></div></li>
+        <li><span class="no">05</span><div><h3 data-tr="Turşu ve yeşillik" data-en="Pickles and greens">Turşu ve yeşillik</h3><p data-tr="Dürümün yanına" data-en="To go with your wrap">Dürümün yanına</p></div></li>
+        <li class="icecek"><span class="no">06</span><div><h3 data-tr="Ayran" data-en="Ayran">Ayran</h3><p data-tr="Soğuk" data-en="Chilled yoghurt drink">Soğuk</p></div></li>
+        <li class="icecek"><span class="no">07</span><div><h3 data-tr="Şalgam" data-en="Şalgam">Şalgam</h3><p data-tr="Acılı veya acısız" data-en="Turnip juice, hot or mild">Acılı veya acısız</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="gece" id="saatler-bolum">
+    <div class="kap">
+      <div>
+        <span class="rozet" data-tr="Gece acıkanlara" data-en="For the late-night hungry">Gece acıkanlara</span>
+        <div class="buyuk-saat b" aria-hidden="true">01:00</div>
+        <h2 class="b" style="font-size:clamp(34px,9vw,52px)" data-tr="Gece bire kadar açık" data-en="Open until one at night">Gece bire kadar açık</h2>
+        <p class="ac" data-tr="Haftanın yedi günü, öğlen 12:00'den gece 01:00'e kadar." data-en="Seven days a week, from 12:00 noon until 01:00 at night.">Haftanın yedi günü, öğlen 12:00'den gece 01:00'e kadar.</p>
+      </div>
+      <table id="saatler" aria-label="Çalışma saatleri / Opening hours"></table>
+    </div>
+  </section>
+
+  <section id="foto">
+    <div class="kap">
+      <div class="bas">
+        <h2 class="b" data-tr="Tezgâhtan <span>kareler</span>" data-en="From the <span>counter</span>">Tezgâhtan <span>kareler</span></h2>
+      </div>
+      <div class="foto">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><circle cx="12" cy="12.500" r="3.500"/><path d="M8 6l1.500-2h5L16 6"/></svg><b data-tr="Sac başı" data-en="At the pan">Sac başı</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><circle cx="12" cy="12.500" r="3.500"/><path d="M8 6l1.500-2h5L16 6"/></svg><b data-tr="Dürüm" data-en="The wrap">Dürüm</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><circle cx="12" cy="12.500" r="3.500"/><path d="M8 6l1.500-2h5L16 6"/></svg><b data-tr="Dükkân" data-en="The shop">Dükkân</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="serit ince" aria-hidden="true"></div>
+
+  <section id="konum">
+    <div class="kap yer">
+      <div class="bas" style="display:block">
+        <h2 class="b" data-tr="Tabelayı <span>görünce</span> durun" data-en="Stop when you <span>see the sign</span>">Tabelayı <span>görünce</span> durun</h2>
+        <p style="color:#d6d1c4;margin-top:12px;max-width:400px" data-tr="Mürselpaşa Caddesi üzerindeyiz. Paket sipariş ve bilgi için WhatsApp'tan yazabilir veya arayabilirsiniz." data-en="We are right on Mürselpaşa Street. For takeaway orders and information, message us on WhatsApp or give us a call.">Mürselpaşa Caddesi üzerindeyiz. Paket sipariş ve bilgi için WhatsApp'tan yazabilir veya arayabilirsiniz.</p>
+      </div>
+      <div class="fis">
+        <small data-tr="Adres" data-en="Address">Adres</small>
+        <p class="adres">Ayvansaray Mh.,<br>Mürselpaşa Cd. No:163</p>
+        <p>34087 Fatih / İstanbul</p>
+        <hr>
+        <small data-tr="Telefon" data-en="Phone">Telefon</small>
+        <p class="tel"><a href="tel:+905442378481">0544 237 84 81</a></p>
+        <div class="dugmeler">
+          <a class="btn koyu" href="https://maps.google.com/?cid=390268234010365468" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.200 7-12a7 7 0 1 0-14 0c0 5.800 7 12 7 12Z"/><circle cx="12" cy="10" r="2.500"/></svg>
+            <span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span>
+          </a>
+          <a class="btn koyu-cizgi" href="tel:+905442378481"><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="serit" aria-hidden="true"></div>
+<footer>
+  <div class="b">NG Tantuni</div>
+  <p>Ayvansaray Mh., Mürselpaşa Cd. No:163, Fatih / İstanbul</p>
+  <p style="margin-top:10px" data-tr="Bu sayfa NG Tantuni için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for NG Tantuni.">Bu sayfa NG Tantuni için hazırlanmış bir örnek tasarımdır.</p>
+</footer>
+
+<nav class="alt" aria-label="Hızlı iletişim / Quick contact">
+  <a class="w" href="https://wa.me/905442378481?text=Merhaba%2C%20paket%20sipari%C5%9F%20vermek%20istiyorum.%20Bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Z"/></svg>
+    <span data-tr="WhatsApp'tan sipariş" data-en="Order on WhatsApp">WhatsApp'tan sipariş</span>
+  </a>
+  <a class="t" href="tel:+905442378481">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2Z"/></svg>
+    <span data-tr="Ara" data-en="Call">Ara</span>
+  </a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"12:00–01:00","Salı":"12:00–01:00","Çarşamba":"12:00–01:00","Perşembe":"12:00–01:00","Cuma":"12:00–01:00","Cumartesi":"12:00–01:00","Pazar":"12:00–01:00"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+
+  function aralik(gun){
+    const s = SAATLER[TR[gun]];
+    if (!s || s === "Kapalı") return null;
+    const [a, b] = s.split("–").map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; });
+    return [a, b <= a ? b + 1440 : b];
+  }
+  function saatleriCiz(){
+    const simdi = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours() * 60 + simdi.getMinutes();
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g =>
+      `<tr class="${g === bugun ? "bugun" : ""}"><td data-b="${dil === "tr" ? "Bugün" : "Today"}">${(dil === "tr" ? TR : EN)[g]}</td><td>${SAATLER[TR[g]].replace("–", " – ")}</td></tr>`
+    ).join("");
+    const bu = aralik(bugun), dun = aralik((bugun + 6) % 7);
+    const acik = (bu && dk >= bu[0] && dk < bu[1]) || (dun && dun[1] > 1440 && dk < dun[1] - 1440);
+    document.getElementById("durum").classList.toggle("kapali", !acik);
+    document.getElementById("durumYazi").textContent = acik
+      ? (dil === "tr" ? "Şu an açık · 01:00'e kadar" : "Open now · until 01:00")
+      : (dil === "tr" ? "Şu an kapalı · 12:00'de açılır" : "Closed now · opens at 12:00");
+  }
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+</script>
+</body>
+</html>

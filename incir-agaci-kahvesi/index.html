@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>İncir Ağacı Kahvesi · Merdivenli Mektep Sokak, Balat</title>
+<meta name="description" content="İncir Ağacı Kahvesi, Merdivenli Mektep Sk. No:1, Balat. Her gün 09:00–00:00. Google'da 4.3 puan.">
+<meta name="theme-color" content="#4a2140">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Karla:wght@400;600;700;800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --krem:#f5ecd7; --kagit:#fbf5e6; --hardal:#e0a526; --hardal2:#c48a12;
+    --incir:#4a2140; --incir2:#6d3460; --murdum:#2b1326; --kiremit:#c4532f;
+    --yazi:#2b1326; --yazi2:rgba(43,19,38,.68);
+    --afis:"Abril Fatface",Georgia,"Times New Roman",serif;
+    --yuz:"Karla",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+    --daktilo:"Courier Prime","Courier New",monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--krem);color:var(--yazi);font-family:var(--yuz);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:radial-gradient(rgba(74,33,64,.12) 1px,transparent 1px);background-size:5px 5px}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  :focus-visible{outline:3px solid var(--hardal);outline-offset:3px}
+  .kap{max-width:1120px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+  svg{flex:none}
+
+  .ornek{background:var(--murdum);color:#f5ecd7;font-family:var(--daktilo);font-size:12.5px;text-align:center;padding:7px 12px;position:relative;z-index:2}
+
+  /* üst */
+  .ust{position:sticky;top:0;z-index:30;background:var(--incir);color:var(--krem);border-bottom:4px solid var(--hardal)}
+  .ust .kap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+  .marka{display:flex;align-items:center;gap:10px;font-family:var(--afis);font-size:21px;line-height:1}
+  .marka svg{width:34px;height:34px}
+  .ust nav{display:flex;gap:26px;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+  .ust nav a:hover{color:var(--hardal)}
+  .dil{background:transparent;border:2px solid var(--krem);color:var(--krem);font-weight:800;font-size:13px;letter-spacing:.1em;padding:7px 12px;cursor:pointer;border-radius:3px}
+  .dil:hover{background:var(--krem);color:var(--incir)}
+
+  /* düğmeler */
+  .dug{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 20px;font-weight:800;font-size:15px;letter-spacing:.03em;border:2.5px solid var(--murdum);border-radius:4px;cursor:pointer;transition:transform .15s,box-shadow .15s;white-space:nowrap}
+  .dug svg{width:19px;height:19px}
+  .dug.wa{background:var(--hardal);color:var(--murdum);box-shadow:4px 4px 0 var(--murdum)}
+  .dug.wa:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--murdum)}
+  .dug.wa:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--murdum)}
+  .dug.cz{background:var(--kagit);color:var(--murdum)}
+  .dug.cz:hover{background:#fff}
+  .dugmeler{display:flex;flex-wrap:wrap;gap:12px}
+
+  /* kahraman: afiş */
+  .kahraman{padding:36px 0 56px}
+  .afis{position:relative;background:var(--incir);color:var(--krem);border:3px solid var(--murdum);box-shadow:10px 10px 0 var(--hardal);padding:36px 34px 32px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px;align-items:center;overflow:hidden}
+  .afis::after{content:"";position:absolute;inset:10px;border:1.5px solid rgba(245,236,215,.35);pointer-events:none}
+  .ust-yazi{font-family:var(--daktilo);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--hardal);margin:0 0 14px}
+  h1{font-family:var(--afis);font-weight:400;font-size:clamp(46px,8vw,96px);line-height:.92;margin:0 0 16px;color:var(--krem);letter-spacing:.005em}
+  h1 span{display:block;color:var(--hardal)}
+  .slogan{font-size:18px;line-height:1.6;color:rgba(245,236,215,.86);margin:0 0 24px;max-width:30em}
+  .afis .dug.cz{background:transparent;color:var(--krem);border-color:var(--krem)}
+  .afis .dug.cz:hover{background:rgba(245,236,215,.1)}
+  .puan{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-family:var(--daktilo);font-size:14px;color:var(--krem);border-top:1px dashed rgba(245,236,215,.4);padding-top:14px}
+  .puan b{font-family:var(--afis);font-weight:400;font-size:30px;color:var(--hardal);line-height:1}
+  .puan .y{color:var(--hardal);letter-spacing:2px}
+  .plak-alan{position:relative;display:grid;place-items:center}
+  .plak{width:100%;max-width:300px;aspect-ratio:1;animation:don 7s linear infinite;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
+  @keyframes don{to{transform:rotate(360deg)}}
+  .plak-not{position:absolute;bottom:-6px;right:0;font-family:var(--daktilo);font-size:12px;background:var(--krem);color:var(--murdum);padding:4px 9px;transform:rotate(-3deg)}
+
+  /* kayan şerit */
+  .serit{background:var(--hardal);border-top:3px solid var(--murdum);border-bottom:3px solid var(--murdum);overflow:hidden;white-space:nowrap;position:relative;z-index:1}
+  .serit div{display:inline-block;padding:10px 0;font-family:var(--afis);font-size:22px;color:var(--murdum);animation:kay 28s linear infinite}
+  .serit i{font-style:normal;margin:0 18px;color:var(--incir2)}
+  @keyframes kay{to{transform:translateX(-50%)}}
+
+  /* bölümler */
+  section{scroll-margin-top:80px}
+  .bolum{padding:72px 0}
+  .bas{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+  .kicker{font-family:var(--daktilo);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--kiremit);margin:0 0 6px}
+  h2{font-family:var(--afis);font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1;margin:0;color:var(--incir)}
+  .damga{font-family:var(--daktilo);font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--kiremit);border:2px solid var(--kiremit);padding:6px 12px;transform:rotate(-2deg);text-transform:uppercase;background:rgba(255,255,255,.35)}
+
+  /* hakkında: iki şey */
+  .ikili{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  .not{background:var(--kagit);border:2px solid var(--murdum);padding:24px 22px;position:relative}
+  .not svg{width:46px;height:46px;color:var(--incir);margin-bottom:12px}
+  .not h3{font-family:var(--afis);font-weight:400;font-size:24px;margin:0 0 6px;color:var(--incir);line-height:1.1}
+  .not p{margin:0;color:var(--yazi2)}
+  .not:nth-child(2){background:var(--incir);color:var(--krem)}
+  .not:nth-child(2) h3,.not:nth-child(2) svg{color:var(--hardal)}
+  .not:nth-child(2) p{color:rgba(245,236,215,.8)}
+
+  /* menü: biletler */
+  .biletler{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}
+  .bilet{display:grid;grid-template-columns:minmax(0,1fr) 74px;background:var(--kagit);border:2px solid var(--murdum);min-height:96px;position:relative}
+  .bilet .sol{padding:16px 18px}
+  .bilet h3{font-family:var(--afis);font-weight:400;font-size:22px;line-height:1.1;margin:0 0 4px;color:var(--incir)}
+  .bilet p{margin:0;font-size:14.5px;color:var(--yazi2)}
+  .bilet .kocan{border-left:2px dashed var(--murdum);display:grid;place-items:center;background:var(--hardal);font-family:var(--daktilo);font-weight:700;font-size:12px;color:var(--murdum);writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:.12em}
+  .bilet .kocan::before,.bilet .kocan::after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;background:var(--krem);border:2px solid var(--murdum);right:-9px}
+  .bilet .kocan{position:relative}
+  .bilet .kocan::before{top:-9px}
+  .bilet .kocan::after{bottom:-9px}
+  .bilet.oz{background:var(--incir)}
+  .bilet.oz h3{color:var(--hardal)}
+  .bilet.oz p{color:rgba(245,236,215,.8)}
+
+  /* seanslar */
+  .seans{background:var(--incir);color:var(--krem);border-top:4px solid var(--hardal);border-bottom:4px solid var(--hardal)}
+  .seans h2{color:var(--krem)}
+  .seans .kicker{color:var(--hardal)}
+  .seans .kap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+  .seans p.ac{color:rgba(245,236,215,.82);font-size:17px;margin:14px 0 22px;max-width:28em}
+  .durum{display:inline-flex;align-items:center;gap:8px;font-family:var(--daktilo);font-weight:700;font-size:15px;color:#b8e6a0}
+  .durum i{width:10px;height:10px;border-radius:50%;background:#7fd16a;box-shadow:0 0 0 3px rgba(127,209,106,.25)}
+  .durum.kapali{color:#ffb39e}
+  .durum.kapali i{background:#ff8466;box-shadow:0 0 0 3px rgba(255,132,102,.2)}
+  .pano{background:var(--murdum);border:2px solid var(--hardal);padding:10px 22px;box-shadow:inset 0 0 0 6px var(--murdum),inset 0 0 0 7px rgba(224,165,38,.4)}
+  .saatler{width:100%;border-collapse:collapse;font-family:var(--daktilo);font-size:16px}
+  .saatler td{white-space:nowrap;padding:11px 0;border-bottom:1px dashed rgba(245,236,215,.2);color:rgba(245,236,215,.8)}
+  .saatler tr:last-child td{border-bottom:0}
+  .saatler td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  .saatler tr.bugun td{color:var(--hardal);font-weight:700}
+  .saatler tr.bugun td:first-child::before{content:"▶";font-size:11px;margin-right:9px}
+  .seans .dug.cz{background:transparent;color:var(--krem);border-color:var(--krem)}
+
+  /* afiş duvarı (galeri) */
+  .duvar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .poster{aspect-ratio:3/4;border:2px solid var(--murdum);background:var(--r);position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;overflow:hidden;box-shadow:5px 5px 0 rgba(43,19,38,.85)}
+  .poster:nth-child(odd){transform:rotate(-1.2deg)}
+  .poster:nth-child(even){transform:rotate(1deg)}
+  .poster::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,rgba(255,255,255,.22) 0 22%,transparent 23%),repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 8px)}
+  .poster b{font-family:var(--afis);font-weight:400;font-size:24px;line-height:1;color:var(--krem);position:relative}
+  .poster small{position:relative;font-family:var(--daktilo);font-size:11.5px;color:var(--krem);opacity:.9;margin-top:6px}
+  .poster svg{position:absolute;top:24%;left:50%;width:34%;transform:translateX(-50%);color:rgba(245,236,215,.85)}
+
+  /* konum: bilet koçanı */
+  .konum{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);border:3px solid var(--murdum);background:var(--kagit);box-shadow:8px 8px 0 var(--incir)}
+  .konum .sol{padding:32px}
+  .konum .sag{border-left:3px dashed var(--murdum);background:var(--hardal);padding:28px;display:flex;flex-direction:column;justify-content:center;gap:12px;text-align:center}
+  .konum .sag b{font-family:var(--afis);font-weight:400;font-size:64px;line-height:1;color:var(--incir)}
+  .konum .sag span{font-family:var(--daktilo);font-size:14px;color:var(--murdum)}
+  .satir{display:flex;gap:14px;margin-bottom:18px}
+  .satir .ik{width:42px;height:42px;border:2px solid var(--murdum);border-radius:50%;display:grid;place-items:center;color:var(--incir);flex:none}
+  .satir .ik svg{width:20px;height:20px}
+  .satir small{display:block;font-family:var(--daktilo);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--kiremit)}
+  .satir p{margin:2px 0 0;font-size:16.5px;font-weight:600}
+
+  /* alt bilgi */
+  .son{background:var(--murdum);color:var(--krem);padding:48px 0 40px;text-align:center}
+  .son .marka{justify-content:center;font-size:30px;color:var(--hardal);margin-bottom:10px}
+  .son p{margin:4px 0;color:rgba(245,236,215,.75);font-size:15px}
+  .son a{text-decoration:underline;text-underline-offset:3px}
+  .son .ornek-not{margin-top:22px;padding-top:18px;border-top:1px dashed rgba(245,236,215,.25);font-family:var(--daktilo);font-size:13px;color:rgba(245,236,215,.6)}
+
+  /* mobil alt çubuk */
+  .alt-cubuk{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--incir);border-top:3px solid var(--hardal);padding:10px 10px calc(10px + env(safe-area-inset-bottom));grid-template-columns:1fr 1.5fr 1fr;gap:8px}
+  .alt-cubuk .dug{min-height:46px;padding:8px 8px;font-size:14px;box-shadow:none}
+  .alt-cubuk .dug.cz{background:transparent;color:var(--krem);border-color:rgba(245,236,215,.6)}
+
+  @media (max-width:900px){
+    .afis{grid-template-columns:minmax(0,1fr)}
+    .plak-alan{order:-1;max-width:220px;margin:0 auto}
+    .seans .kap{grid-template-columns:minmax(0,1fr);gap:28px}
+    .ikili{grid-template-columns:minmax(0,1fr)}
+    .duvar{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .konum{grid-template-columns:minmax(0,1fr)}
+    .konum .sag{border-left:0;border-top:3px dashed var(--murdum)}
+  }
+  @media (max-width:700px){
+    .ust nav{display:none}
+    .marka{font-size:18px}
+    .kap{padding:0 16px}
+    .kahraman{padding:22px 0 40px}
+    .afis{padding:26px 20px 24px;box-shadow:6px 6px 0 var(--hardal)}
+    .plak-alan{max-width:170px}
+    .slogan{font-size:16px}
+    .afis .dugmeler .dug{flex:1 1 100%}
+    .biletler{grid-template-columns:minmax(0,1fr)}
+    .bolum{padding:56px 0}
+    .konum .sol{padding:22px}
+    .konum .sag b{font-size:52px}
+    .son{padding-bottom:100px}
+    .alt-cubuk{display:grid}
+    .serit div{font-size:18px}
+    .saatler{font-size:14.5px}
+    .pano{padding:8px 16px}
+  }
+  @media (prefers-reduced-motion:reduce){.plak,.serit div{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="ornek" data-tr="Bu sayfa İncir Ağacı Kahvesi için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for İncir Ağacı Kahvesi.">Bu sayfa İncir Ağacı Kahvesi için hazırlanmış bir örnek tasarımdır.</div>
+
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#2b1326" stroke="#e0a526" stroke-width="2"/><circle cx="20" cy="20" r="13" fill="none" stroke="#5a3150" stroke-width="1"/><circle cx="20" cy="20" r="8" fill="#e0a526"/><circle cx="20" cy="20" r="1.8" fill="#2b1326"/></svg>İncir Ağacı</a>
+    <nav aria-label="Bölümler">
+      <a href="#menu" data-tr="Menü" data-en="Menu">Menü</a>
+      <a href="#seanslar" data-tr="Saatler" data-en="Hours">Saatler</a>
+      <a href="#duvar" data-tr="Fotoğraflar" data-en="Photos">Fotoğraflar</a>
+      <a href="#konum" data-tr="Konum" data-en="Location">Konum</a>
+    </nav>
+    <button class="dil" id="dil" type="button" aria-label="Dil değiştir / Change language">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="kahraman">
+    <div class="kap">
+      <div class="afis">
+        <div>
+          <p class="ust-yazi" data-tr="Balat · Merdivenli Mektep Sokak" data-en="Balat · Merdivenli Mektep Street">Balat · Merdivenli Mektep Sokak</p>
+          <h1>İncir Ağacı <span data-tr="Kahvesi" data-en="Kahvesi">Kahvesi</span></h1>
+          <p class="slogan" data-tr="Balat&#x27;ın renkli merdivenli sokağında kahvaltı, gözleme ve incirli kek. Duvarlarda eski film afişleri, arkada 45&#x27;likler." data-en="Breakfast, gözleme and fig cake on Balat&#x27;s colorful stepped street. Old film posters on the walls, 45s spinning in the background.">Balat'ın renkli merdivenli sokağında kahvaltı, gözleme ve incirli kek. Duvarlarda eski film afişleri, arkada 45'likler.</p>
+          <div class="dugmeler">
+            <a class="dug wa" href="https://wa.me/905534820882?text=Merhaba%2C%20masa%20ay%C4%B1rtmak%20ve%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="WhatsApp&#x27;tan masa ayırt" data-en="Book a table on WhatsApp">WhatsApp'tan masa ayırt</span></a>
+            <a class="dug cz" href="tel:+905534820882"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+          </div>
+          <a class="puan" href="https://maps.google.com/?cid=8281485827362363866" target="_blank" rel="noopener"><b>4.3</b><span><span class="y" aria-hidden="true">★★★★</span><br><span data-tr="Google&#x27;da 4.3 puan · 515 yorum" data-en="4.3 on Google · 515 reviews">Google'da 4.3 puan · 515 yorum</span></span></a>
+        </div>
+        <div class="plak-alan">
+          <svg class="plak" viewBox="0 0 200 200" role="img" aria-label="45'lik plak çizimi / 45 record illustration">
+            <circle cx="100" cy="100" r="98" fill="#1a0b17"/>
+            <g fill="none" stroke="#3a2034" stroke-width=".8"><circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="84"/><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="72"/><circle cx="100" cy="100" r="66"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="54"/><circle cx="100" cy="100" r="48"/></g>
+            <path d="M40 52a78 78 0 0 1 40-24" stroke="rgba(255,255,255,.18)" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <circle cx="100" cy="100" r="38" fill="#e0a526"/>
+            <circle cx="100" cy="100" r="34" fill="none" stroke="#4a2140" stroke-width="1"/>
+            <path d="M100 76c-9 6-12 15-9 22 2 6 7 8 9 8s7-2 9-8c3-7 0-16-9-22Z" fill="#4a2140"/>
+            <path d="M100 76c1-4 4-6 7-6" stroke="#4a2140" stroke-width="2" fill="none"/>
+            <text x="100" y="122" text-anchor="middle" font-family="Courier Prime,monospace" font-size="8" font-weight="700" fill="#2b1326">A · 45</text>
+            <circle cx="100" cy="100" r="4" fill="#f5ecd7"/>
+          </svg>
+          <span class="plak-not" data-tr="çizim · fotoğrafınız eklenecek" data-en="illustration · your photo goes here">çizim · fotoğrafınız eklenecek</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="serit" aria-hidden="true"><div data-tr="Kahvaltı &lt;i&gt;●&lt;/i&gt; Gözleme &lt;i&gt;●&lt;/i&gt; İncirli kek &lt;i&gt;●&lt;/i&gt; Türk kahvesi &lt;i&gt;●&lt;/i&gt; 45&#x27;likler &lt;i&gt;●&lt;/i&gt; Merdivenli sokak &lt;i&gt;●&lt;/i&gt; Kahvaltı &lt;i&gt;●&lt;/i&gt; Gözleme &lt;i&gt;●&lt;/i&gt; İncirli kek &lt;i&gt;●&lt;/i&gt; Türk kahvesi &lt;i&gt;●&lt;/i&gt; 45&#x27;likler &lt;i&gt;●&lt;/i&gt; Merdivenli sokak &lt;i&gt;●&lt;/i&gt;" data-en="Breakfast &lt;i&gt;●&lt;/i&gt; Gözleme &lt;i&gt;●&lt;/i&gt; Fig cake &lt;i&gt;●&lt;/i&gt; Turkish coffee &lt;i&gt;●&lt;/i&gt; 45s &lt;i&gt;●&lt;/i&gt; Stepped street &lt;i&gt;●&lt;/i&gt; Breakfast &lt;i&gt;●&lt;/i&gt; Gözleme &lt;i&gt;●&lt;/i&gt; Fig cake &lt;i&gt;●&lt;/i&gt; Turkish coffee &lt;i&gt;●&lt;/i&gt; 45s &lt;i&gt;●&lt;/i&gt; Stepped street &lt;i&gt;●&lt;/i&gt;">Kahvaltı <i>●</i> Gözleme <i>●</i> İncirli kek <i>●</i> Türk kahvesi <i>●</i> 45'likler <i>●</i> Merdivenli sokak <i>●</i> Kahvaltı <i>●</i> Gözleme <i>●</i> İncirli kek <i>●</i> Türk kahvesi <i>●</i> 45'likler <i>●</i> Merdivenli sokak <i>●</i></div></div>
+
+  <section class="bolum">
+    <div class="kap">
+      <div class="ikili">
+        <div class="not">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="9" y="5" width="30" height="38"/><rect x="14" y="10" width="20" height="16"/><path d="M14 32h20M14 37h13"/></svg>
+          <h3 data-tr="Afişli duvarlar" data-en="Poster walls">Afişli duvarlar</h3>
+          <p data-tr="Eski film afişleriyle süslü, nostaljik bir mekân." data-en="A nostalgic spot decorated with old film posters.">Eski film afişleriyle süslü, nostaljik bir mekân.</p>
+        </div>
+        <div class="not">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="3" fill="currentColor"/></svg>
+          <h3 data-tr="Arkada 45&#x27;likler" data-en="45s in the background">Arkada 45'likler</h3>
+          <p data-tr="Kahvenizi nostaljik plak şarkıları eşliğinde için." data-en="Enjoy your coffee with nostalgic records playing.">Kahvenizi nostaljik plak şarkıları eşliğinde için.</p>
+        </div>
+        <div class="not">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 42h8v-8h8v-8h8v-8h8v-8h4"/></svg>
+          <h3 data-tr="Merdivenli sokakta" data-en="On the stepped street">Merdivenli sokakta</h3>
+          <p data-tr="Balat&#x27;ın renkli merdivenli sokağı, Merdivenli Mektep Sk. No:1." data-en="Balat&#x27;s colorful stepped street, Merdivenli Mektep Sk. No:1.">Balat'ın renkli merdivenli sokağı, Merdivenli Mektep Sk. No:1.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="menu" style="padding-top:8px">
+    <div class="kap">
+      <div class="bas">
+        <div>
+          <p class="kicker" data-tr="Bugünün programı" data-en="Today&#x27;s programme">Bugünün programı</p>
+          <h2 data-tr="Menü" data-en="Menu">Menü</h2>
+        </div>
+        <span class="damga" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</span>
+      </div>
+      <div class="biletler">
+        <article class="bilet oz"><div class="sol"><h3 data-tr="İncirli kek" data-en="Fig cake">İncirli kek</h3><p data-tr="Mekânın meşhur keki" data-en="The house&#x27;s well-known cake">Mekânın meşhur keki</p></div><span class="kocan">No 01</span></article>
+        <article class="bilet"><div class="sol"><h3 data-tr="Gözleme çeşitleri" data-en="Gözleme varieties">Gözleme çeşitleri</h3><p data-tr="Peynirli, patatesli, ıspanaklı" data-en="Cheese, potato, spinach">Peynirli, patatesli, ıspanaklı</p></div><span class="kocan">No 02</span></article>
+        <article class="bilet"><div class="sol"><h3 data-tr="Serpme kahvaltı" data-en="Spread breakfast">Serpme kahvaltı</h3><p data-tr="İki kişilik, masaya serilir" data-en="For two, served on the table">İki kişilik, masaya serilir</p></div><span class="kocan">No 03</span></article>
+        <article class="bilet"><div class="sol"><h3 data-tr="Kahvaltı tabağı" data-en="Breakfast plate">Kahvaltı tabağı</h3><p data-tr="Tek kişilik" data-en="For one">Tek kişilik</p></div><span class="kocan">No 04</span></article>
+        <article class="bilet"><div class="sol"><h3 data-tr="Türk kahvesi" data-en="Turkish coffee">Türk kahvesi</h3><p data-tr="Sade, orta ya da şekerli" data-en="Plain, medium or sweet">Sade, orta ya da şekerli</p></div><span class="kocan">No 05</span></article>
+        <article class="bilet"><div class="sol"><h3 data-tr="Demlik çay" data-en="Brewed tea">Demlik çay</h3><p data-tr="İnce belli bardakta" data-en="In a tulip glass">İnce belli bardakta</p></div><span class="kocan">No 06</span></article>
+        <article class="bilet"><div class="sol"><h3 data-tr="Ev limonatası" data-en="Homemade lemonade">Ev limonatası</h3><p data-tr="Soğuk ve ferah" data-en="Cold and refreshing">Soğuk ve ferah</p></div><span class="kocan">No 07</span></article>
+        <article class="bilet"><div class="sol"><h3 data-tr="Sıcak çikolata" data-en="Hot chocolate">Sıcak çikolata</h3><p data-tr="Soğuk akşamlar için" data-en="For chilly evenings">Soğuk akşamlar için</p></div><span class="kocan">No 08</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum seans" id="seanslar">
+    <div class="kap">
+      <div>
+        <p class="kicker" data-tr="Seanslar" data-en="Showtimes">Seanslar</p>
+        <h2 data-tr="Her gün açığız" data-en="Open every day">Her gün açığız</h2>
+        <p class="ac" data-tr="Sabah kahvaltısından gece yarısına kadar: haftanın her günü 09:00–00:00." data-en="From morning breakfast until midnight: every day, 09:00–00:00.">Sabah kahvaltısından gece yarısına kadar: haftanın her günü 09:00–00:00.</p>
+        <span class="durum" data-durum><i></i><span></span></span>
+        <div class="dugmeler" style="margin-top:24px">
+          <a class="dug wa" href="https://wa.me/905534820882?text=Merhaba%2C%20masa%20ay%C4%B1rtmak%20ve%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><span data-tr="Masa ayırt" data-en="Book a table">Masa ayırt</span></a>
+          <a class="dug cz" href="tel:+905534820882"><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+        </div>
+      </div>
+      <div class="pano">
+        <table class="saatler" id="saatler" aria-label="Çalışma saatleri / Opening hours"></table>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="duvar">
+    <div class="kap">
+      <div class="bas">
+        <div>
+          <p class="kicker" data-tr="Afiş duvarı" data-en="Poster wall">Afiş duvarı</p>
+          <h2 data-tr="Fotoğraflar" data-en="Photos">Fotoğraflar</h2>
+        </div>
+        <span class="damga" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+      </div>
+      <div class="duvar">
+        <div class="poster" style="--r:#4a2140"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg><b data-tr="Kahvaltı" data-en="Breakfast">Kahvaltı</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div class="poster" style="--r:#c4532f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4c-4 3-5 8-3 11 1 2 2 3 3 3s2-1 3-3c2-3 1-8-3-11Z"/></svg><b data-tr="İncirli kek" data-en="Fig cake">İncirli kek</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div class="poster" style="--r:#c48a12"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="3" width="14" height="18"/><rect x="8" y="6" width="8" height="7"/></svg><b data-tr="Afişler" data-en="Posters">Afişler</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div class="poster" style="--r:#6d3460"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 21h4v-4h4v-4h4V9h4V5h2"/></svg><b data-tr="Sokak" data-en="The street">Sokak</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="konum" style="padding-top:16px">
+    <div class="kap">
+      <div class="bas"><div><p class="kicker" data-tr="Adres" data-en="Address">Adres</p><h2 data-tr="Bizi bulun" data-en="Find us">Bizi bulun</h2></div></div>
+      <div class="konum">
+        <div class="sol">
+          <div class="satir"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small data-tr="Adres" data-en="Address">Adres</small><p>Balat Mh., Merdivenli Mektep Sk. No:1<br>34087 Fatih / İstanbul</p></div></div>
+          <div class="satir"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><div><small data-tr="Telefon" data-en="Phone">Telefon</small><p><a href="tel:+905534820882">0553 482 08 82</a></p></div></div>
+          <div class="satir"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small data-tr="Saatler" data-en="Hours">Saatler</small><p data-tr="Her gün 09:00–00:00" data-en="Every day 09:00–00:00">Her gün 09:00–00:00</p></div></div>
+          <div class="dugmeler">
+            <a class="dug wa" href="https://maps.google.com/?cid=8281485827362363866" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+          </div>
+        </div>
+        <a class="sag" href="https://maps.google.com/?cid=8281485827362363866" target="_blank" rel="noopener">
+          <b>4.3</b>
+          <span data-tr="Google&#x27;da 515 yorum" data-en="515 reviews on Google">Google'da 515 yorum</span>
+          <span data-tr="Yorumları oku →" data-en="Read the reviews →">Yorumları oku →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="son">
+  <div class="kap">
+    <div class="marka"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1a0b17" stroke="#e0a526" stroke-width="2"/><circle cx="20" cy="20" r="8" fill="#e0a526"/><circle cx="20" cy="20" r="1.8" fill="#2b1326"/></svg>İncir Ağacı Kahvesi</div>
+    <p>Balat Mh., Merdivenli Mektep Sk. No:1, 34087 Fatih / İstanbul</p>
+    <p><a href="tel:+905534820882">0553 482 08 82</a> · <a href="https://wa.me/905534820882?text=Merhaba%2C%20masa%20ay%C4%B1rtmak%20ve%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="ornek-not" data-tr="Bu sayfa İncir Ağacı Kahvesi için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for İncir Ağacı Kahvesi.">Bu sayfa İncir Ağacı Kahvesi için hazırlanmış bir örnek tasarımdır.</p>
+  </div>
+</footer>
+
+<nav class="alt-cubuk" aria-label="Hızlı işlemler / Quick actions">
+  <a class="dug cz" href="tel:+905534820882"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="dug wa" href="https://wa.me/905534820882?text=Merhaba%2C%20masa%20ay%C4%B1rtmak%20ve%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span>WhatsApp</span></a>
+  <a class="dug cz" href="https://maps.google.com/?cid=8281485827362363866" target="_blank" rel="noopener"><span data-tr="Yol" data-en="Map">Yol</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"09:00–00:00","Salı":"09:00–00:00","Çarşamba":"09:00–00:00","Perşembe":"09:00–00:00","Cuma":"09:00–00:00","Cumartesi":"09:00–00:00","Pazar":"09:00–00:00"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+
+  function aralik(g) {
+    const s = SAATLER[TR[g]];
+    if (!s || s === "Kapalı") return null;
+    const [a, b] = s.split("–").map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; });
+    return [a, b <= a ? b + 1440 : b];
+  }
+  function saatleriCiz() {
+    const simdi = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours() * 60 + simdi.getMinutes();
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g =>
+      `<tr class="${g === bugun ? "bugun" : ""}"><td>${(dil === "tr" ? TR : EN)[g]}</td><td>${SAATLER[TR[g]].replace("–", " – ")}</td></tr>`
+    ).join("");
+    const bu = aralik(bugun), dun = aralik((bugun + 6) % 7);
+    const acik = (bu && dk >= bu[0] && dk < bu[1]) || (dun && dun[1] > 1440 && dk < dun[1] - 1440);
+    document.querySelectorAll("[data-durum]").forEach(d => {
+      d.classList.toggle("kapali", !acik);
+      d.querySelector("span").textContent = acik ? (dil === "tr" ? "Şu an açık" : "Open now") : (dil === "tr" ? "Şu an kapalı · 09:00'da açılır" : "Closed now · opens at 09:00");
+    });
+  }
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+  setInterval(saatleriCiz, 60000);
+</script>
+</body>
+</html>

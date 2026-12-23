@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>İcabet Balat · Lavanta Sokağı, Ayvansaray</title>
+<meta name="description" content="İcabet Balat, Ayvansaray Lavanta Sokağı No:14/A. Kahve, çay ve ev yapımı lezzetler. Google'da 4.8 puan.">
+<meta name="theme-color" content="#4a1f3d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --krem:#f8f3ea; --krem2:#f1e9dc; --lav:#e4dcef; --lav2:#cbbde0; --lav3:#9a87bb;
+    --murdum:#4a1f3d; --murdum2:#6b3358; --yazi:#2e1a28; --yazi2:#6e5a68; --cizgi:#dccfe0;
+    --wa:#1f7a4d;
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--krem);color:var(--yazi);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:76px}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  :focus-visible{outline:2px solid var(--murdum2);outline-offset:3px;border-radius:6px}
+  .ic{max-width:1040px;margin:0 auto;padding:0 22px}
+  .kucuk{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.08;letter-spacing:-.01em}
+  h2{font-size:clamp(30px,6vw,44px)}
+  h2 em,h1 em{font-style:italic;color:var(--murdum2)}
+
+  .ornek{background:var(--murdum);color:var(--lav);text-align:center;padding:8px 16px;font-size:12.5px;letter-spacing:.02em}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;max-width:1040px;margin:0 auto}
+  .logo{font-family:var(--serif);font-size:26px;line-height:1;color:var(--murdum);display:flex;align-items:baseline;gap:8px}
+  .logo small{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--yazi2)}
+  header nav{display:none;gap:26px;font-size:14px;color:var(--yazi2)}
+  header nav a:hover{color:var(--murdum)}
+  #dil{border:1px solid var(--lav2);background:transparent;color:var(--murdum);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer}
+
+  /* hero */
+  .hero{position:relative;padding:18px 0 56px}
+  .hero .ic{display:grid;gap:34px;align-items:center}
+  .sokak{display:inline-flex;align-items:center;gap:8px;color:var(--murdum2)}
+  .sokak svg{width:18px;height:18px}
+  .hero h1{font-size:clamp(42px,11vw,78px);color:var(--murdum);margin:14px 0 18px}
+  .hero p.giris{font-size:17px;color:var(--yazi2);max-width:30em;margin:0 0 26px}
+  .butonlar{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 24px;font-weight:600;font-size:15.5px;transition:transform .15s}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn.wa{background:var(--murdum);color:var(--krem);flex:1 1 100%}
+  .btn.ara{border:1.5px solid var(--murdum);color:var(--murdum);flex:1 1 100%}
+  .puan{display:flex;align-items:center;gap:12px;margin-top:24px;font-size:14.5px;color:var(--yazi2)}
+  .puan b{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--murdum);line-height:1}
+  .yildiz{display:flex;gap:2px;color:var(--lav3)}
+  .yildiz svg{width:15px;height:15px}
+
+  .pencere{position:relative;max-width:360px;margin:0 auto;width:100%}
+  .pencere svg.cumba{width:100%;height:auto;display:block}
+  .dal{position:absolute;pointer-events:none}
+  .dal.d1{width:92px;left:-14px;bottom:-10px;transform:rotate(-12deg)}
+  .dal.d2{width:70px;right:-6px;bottom:4px;transform:rotate(14deg) scaleX(-1)}
+
+  /* ayraç */
+  .ayrac{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--lav3);margin:0 auto;max-width:280px}
+  .ayrac::before,.ayrac::after{content:"";flex:1;height:1px;background:var(--cizgi)}
+  .ayrac svg{width:46px;height:20px}
+
+  /* menü */
+  .menu{padding:56px 0 64px}
+  .etiket{display:inline-block;background:var(--lav);color:var(--murdum);border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:500;margin:14px 0 0}
+  .menu-ust{text-align:center;margin-bottom:34px}
+  .kart{background:#fffdf8;border:1px solid var(--cizgi);border-radius:22px;padding:10px 24px;max-width:640px;margin:0 auto;position:relative}
+  .kart::before{content:"";position:absolute;inset:7px;border:1px dashed var(--lav2);border-radius:16px;pointer-events:none}
+  .kart ul{list-style:none;margin:0;padding:0;position:relative}
+  .kart li{display:flex;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--krem2)}
+  .kart li:last-child{border-bottom:0}
+  .kart .ad{font-family:var(--serif);font-size:21px;color:var(--murdum)}
+  .kart .nokta{flex:1;border-bottom:1px dotted var(--lav2);transform:translateY(-5px);min-width:16px}
+  .kart .not{font-size:13.5px;color:var(--yazi2);text-align:right;max-width:52%}
+  .grup{font-family:var(--serif);font-style:italic;color:var(--lav3);font-size:15px;padding:18px 0 2px}
+
+  /* galeri */
+  .galeri{background:var(--lav);padding:60px 0 66px;position:relative;overflow:hidden}
+  .galeri h2{color:var(--murdum);text-align:center}
+  .galeri .alt{text-align:center;color:var(--yazi2);margin:10px 0 30px}
+  .kemerler{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:720px;margin:0 auto}
+  .kemer{aspect-ratio:3/4.4;border-radius:999px 999px 10px 10px;background:linear-gradient(170deg,#f3eef8,#ddd3ea);border:1.5px solid var(--lav2);position:relative;display:flex;align-items:flex-end;justify-content:center;padding:10px 6px;overflow:hidden}
+  .kemer::before{content:"";position:absolute;left:50%;top:14%;bottom:24%;width:1px;background:var(--lav2)}
+  .kemer::after{content:"";position:absolute;left:12%;right:12%;top:52%;height:1px;background:var(--lav2)}
+  .kemer span{position:relative;z-index:1;background:rgba(255,253,248,.85);color:var(--murdum);border-radius:999px;padding:4px 9px;font-size:10.5px;text-align:center;line-height:1.3}
+  .kemer:nth-child(2){transform:translateY(-14px)}
+
+  /* ziyaret */
+  .ziyaret{padding:62px 0 70px}
+  .ziyaret .ic{display:grid;gap:22px}
+  .adres{background:var(--murdum);color:var(--krem);border-radius:24px;padding:30px 26px;position:relative;overflow:hidden}
+  .adres h2{color:var(--krem);font-size:clamp(28px,6vw,38px);margin:12px 0 14px}
+  .adres p{margin:0;color:var(--lav2)}
+  .adres .kucuk{color:var(--lav3)}
+  .adres .tel{display:inline-block;margin-top:14px;font-family:var(--serif);font-size:22px;color:var(--krem)}
+  .adres .btn{background:var(--lav);color:var(--murdum);margin-top:22px}
+  .adres svg.cati{position:absolute;right:-20px;top:-6px;width:150px;opacity:.16}
+  .saat-kart{border:1px solid var(--cizgi);border-radius:24px;padding:28px 26px;background:#fffdf8}
+  .saat-kart h3{font-size:26px;color:var(--murdum);margin:10px 0 10px}
+  .saat-kart p{margin:0 0 18px;color:var(--yazi2)}
+  .saat-kart .kucuk{color:var(--lav3)}
+  .saat-kart a{color:var(--murdum);font-weight:600;border-bottom:1px solid var(--lav2)}
+  .gpuan{display:flex;align-items:center;gap:16px;margin-top:22px;padding-top:20px;border-top:1px solid var(--krem2)}
+  .gpuan b{font-family:var(--serif);font-size:44px;font-weight:600;color:var(--murdum);line-height:1}
+  .gpuan span{font-size:14px;color:var(--yazi2)}
+
+  footer{text-align:center;padding:34px 22px 30px;color:var(--yazi2);font-size:13px;border-top:1px solid var(--cizgi)}
+  footer .logo{justify-content:center;font-size:22px;margin-bottom:10px}
+  footer p{margin:4px 0}
+
+  .mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:20;display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:6px;background:rgba(74,31,61,.96);border-radius:18px;padding:6px;box-shadow:0 8px 24px rgba(46,26,40,.25)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--lav);font-size:12px;font-weight:500;padding:7px 4px;border-radius:13px}
+  .mbar a svg{width:19px;height:19px}
+  .mbar a.wa{background:var(--lav);color:var(--murdum);font-weight:600}
+
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    header nav{display:flex}
+    .hero{padding:40px 0 80px}
+    .hero .ic{grid-template-columns:1.25fr 1fr;gap:56px}
+    .btn.wa,.btn.ara{flex:0 0 auto}
+    .ziyaret .ic{grid-template-columns:1.1fr 1fr}
+    .kemerler{gap:22px}
+    .kemer span{font-size:12px}
+    .mbar{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek"><span data-tr="Bu sayfa İcabet Balat için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for İcabet Balat.">Bu sayfa İcabet Balat için hazırlanmış bir örnek tasarımdır.</span></div>
+
+<header>
+  <a class="logo" href="#" aria-label="İcabet Balat">İcabet<small>Balat</small></a>
+  <nav aria-label="Bölümler">
+    <a href="#menu" data-tr="Menü" data-en="Menu">Menü</a>
+    <a href="#galeri" data-tr="Galeri" data-en="Gallery">Galeri</a>
+    <a href="#ziyaret" data-tr="Ziyaret" data-en="Visit">Ziyaret</a>
+  </nav>
+  <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="ic">
+      <div>
+        <p class="sokak kucuk">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M10 18V7"/><ellipse cx="10" cy="4.5" rx="1.6" ry="2.3"/><ellipse cx="7.4" cy="8" rx="1.4" ry="2" transform="rotate(-25 7.4 8)"/><ellipse cx="12.6" cy="8" rx="1.4" ry="2" transform="rotate(25 12.6 8)"/><ellipse cx="7.8" cy="11.6" rx="1.3" ry="1.8" transform="rotate(-25 7.8 11.6)"/><ellipse cx="12.2" cy="11.6" rx="1.3" ry="1.8" transform="rotate(25 12.2 11.6)"/></svg>
+          <span data-tr="Lavanta Sokağı · Ayvansaray" data-en="Lavanta Street · Ayvansaray">Lavanta Sokağı · Ayvansaray</span>
+        </p>
+        <h1 data-tr="Lavanta Sokağı'nda <em>bir fincan</em> mola" data-en="A <em>cup</em> and a pause on Lavanta Street">Lavanta Sokağı'nda <em>bir fincan</em> mola</h1>
+        <p class="giris" data-tr="Balat'ın eski sokaklarından birinde, sakin bir köşede kahvenizi için. Masanızı önceden ayırtmak için bize WhatsApp'tan yazın." data-en="Enjoy your coffee in a quiet corner on one of Balat's old streets. Message us on WhatsApp to reserve a table.">Balat'ın eski sokaklarından birinde, sakin bir köşede kahvenizi için. Masanızı önceden ayırtmak için bize WhatsApp'tan yazın.</p>
+        <div class="butonlar">
+          <a class="btn wa" href="https://wa.me/905369396901?text=Merhaba%2C%20%C4%B0cabet%20Balat'ta%20masa%20ay%C4%B1rtmak%20%2F%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2A9.7 9.7 0 0 0 3.6 16.8L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+            <span data-tr="WhatsApp'tan masa ayırt" data-en="Reserve a table on WhatsApp">WhatsApp'tan masa ayırt</span>
+          </a>
+          <a class="btn ara" href="tel:+905369396901">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2 1.3a10.5 10.5 0 0 0 5.4 5.4l1.3-2 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg>
+            <span data-tr="Ara: 0536 939 69 01" data-en="Call: +90 536 939 69 01">Ara: 0536 939 69 01</span>
+          </a>
+        </div>
+        <a class="puan" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0cabet+Balat+Lavanta+Sk.+14%2FA+Ayvansaray" target="_blank" rel="noopener">
+          <b>4.8</b>
+          <span>
+            <span class="yildiz" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8L6 11.8l-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8L6 11.8l-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8L6 11.8l-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8L6 11.8l-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.8l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.7l-5.1 2.8L6 11.8l-4.3-4 5.8-.7z"/></svg>
+            </span>
+            <span data-tr="Google'da 4.8 puan · 38 yorum" data-en="4.8 on Google · 38 reviews">Google'da 4.8 puan · 38 yorum</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="pencere" aria-hidden="true">
+        <!-- cumba pencere silueti -->
+        <svg class="cumba" viewBox="0 0 320 380" fill="none" stroke="#4a1f3d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 70 L160 18 L300 70" />
+          <path d="M34 70 H286" />
+          <rect x="34" y="70" width="252" height="232" fill="#e4dcef" stroke="none"/>
+          <path d="M34 70 V302 H286 V70" />
+          <path d="M20 302 H300 M28 302 L60 352 H260 L292 302" />
+          <path d="M70 352 V372 M250 352 V372" />
+          <g stroke="#6b3358">
+            <path d="M54 280 V122 A30 30 0 0 1 114 122 V280 Z" fill="#f8f3ea"/>
+            <path d="M130 280 V112 A30 30 0 0 1 190 112 V280 Z" fill="#f8f3ea"/>
+            <path d="M206 280 V122 A30 30 0 0 1 266 122 V280 Z" fill="#f8f3ea"/>
+            <path d="M84 98 V280 M54 190 H114 M160 88 V280 M130 184 H190 M236 98 V280 M206 190 H266"/>
+          </g>
+          <path d="M44 290 H276" stroke-dasharray="2 5"/>
+          <g stroke="#9a87bb" stroke-width="1.2">
+            <path d="M48 312 Q100 330 160 314 Q220 330 272 312"/>
+            <path d="M60 326 Q110 344 160 330 Q210 344 260 326"/>
+          </g>
+          <circle cx="160" cy="48" r="9" stroke="#9a87bb"/>
+        </svg>
+        <svg class="dal d1" viewBox="0 0 60 140" fill="none" stroke="#9a87bb" stroke-width="1.3" stroke-linecap="round">
+          <path d="M30 138 C30 100 28 60 32 10" stroke="#6b7d5b"/>
+          <path d="M30 100 C20 92 14 84 12 72 M30 100 C40 92 46 84 48 74" stroke="#6b7d5b"/>
+          <g fill="#cbbde0"><ellipse cx="32" cy="12" rx="4" ry="6"/><ellipse cx="26" cy="22" rx="4" ry="5.5" transform="rotate(-25 26 22)"/><ellipse cx="38" cy="22" rx="4" ry="5.5" transform="rotate(25 38 22)"/><ellipse cx="26" cy="34" rx="4" ry="5.5" transform="rotate(-25 26 34)"/><ellipse cx="38" cy="34" rx="4" ry="5.5" transform="rotate(25 38 34)"/><ellipse cx="27" cy="46" rx="3.6" ry="5" transform="rotate(-25 27 46)"/><ellipse cx="37" cy="46" rx="3.6" ry="5" transform="rotate(25 37 46)"/><ellipse cx="28" cy="58" rx="3.2" ry="4.6" transform="rotate(-25 28 58)"/><ellipse cx="36" cy="58" rx="3.2" ry="4.6" transform="rotate(25 36 58)"/></g>
+        </svg>
+        <svg class="dal d2" viewBox="0 0 60 140" fill="none" stroke="#9a87bb" stroke-width="1.3" stroke-linecap="round">
+          <path d="M30 138 C30 100 28 60 32 10" stroke="#6b7d5b"/>
+          <g fill="#cbbde0"><ellipse cx="32" cy="12" rx="4" ry="6"/><ellipse cx="26" cy="22" rx="4" ry="5.5" transform="rotate(-25 26 22)"/><ellipse cx="38" cy="22" rx="4" ry="5.5" transform="rotate(25 38 22)"/><ellipse cx="26" cy="34" rx="4" ry="5.5" transform="rotate(-25 26 34)"/><ellipse cx="38" cy="34" rx="4" ry="5.5" transform="rotate(25 38 34)"/><ellipse cx="28" cy="46" rx="3.4" ry="4.8" transform="rotate(-25 28 46)"/><ellipse cx="36" cy="46" rx="3.4" ry="4.8" transform="rotate(25 36 46)"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="ayrac" aria-hidden="true">
+    <svg viewBox="0 0 46 20" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 10 H42"/><ellipse cx="23" cy="10" rx="5" ry="3.2" fill="#cbbde0"/><ellipse cx="14" cy="10" rx="3.5" ry="2.4"/><ellipse cx="32" cy="10" rx="3.5" ry="2.4"/></svg>
+  </div>
+
+  <section class="menu" id="menu">
+    <div class="ic">
+      <div class="menu-ust">
+        <h2 data-tr="Fincanda <em>neler</em> var?" data-en="What's in the <em>cup</em>?">Fincanda <em>neler</em> var?</h2>
+        <p class="etiket" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</p>
+      </div>
+      <div class="kart">
+        <ul>
+          <li class="grup" data-tr="Kahveler" data-en="Coffee">Kahveler</li>
+          <li><span class="ad" data-tr="Türk kahvesi" data-en="Turkish coffee">Türk kahvesi</span><span class="nokta"></span><span class="not" data-tr="Sade, orta ya da şekerli" data-en="Plain, medium or sweet">Sade, orta ya da şekerli</span></li>
+          <li><span class="ad" data-tr="Filtre kahve" data-en="Filter coffee">Filtre kahve</span><span class="nokta"></span><span class="not" data-tr="Günün demi" data-en="Today's brew">Günün demi</span></li>
+          <li><span class="ad" data-tr="Latte" data-en="Latte">Latte</span><span class="nokta"></span><span class="not" data-tr="Sıcak ya da soğuk" data-en="Hot or iced">Sıcak ya da soğuk</span></li>
+          <li class="grup" data-tr="Çay ve serinletenler" data-en="Tea &amp; cold drinks">Çay ve serinletenler</li>
+          <li><span class="ad" data-tr="Demleme çay" data-en="Brewed tea">Demleme çay</span><span class="nokta"></span><span class="not" data-tr="İnce belli bardakta" data-en="In a tulip glass">İnce belli bardakta</span></li>
+          <li><span class="ad" data-tr="Limonata" data-en="Lemonade">Limonata</span><span class="nokta"></span><span class="not" data-tr="Buz gibi, serinletici" data-en="Ice-cold and refreshing">Buz gibi, serinletici</span></li>
+          <li class="grup" data-tr="Yanına" data-en="On the side">Yanına</li>
+          <li><span class="ad" data-tr="Ev yapımı kek" data-en="Homemade cake">Ev yapımı kek</span><span class="nokta"></span><span class="not" data-tr="Kahvenin yanına" data-en="Perfect with coffee">Kahvenin yanına</span></li>
+          <li><span class="ad" data-tr="Tost" data-en="Toastie">Tost</span><span class="nokta"></span><span class="not" data-tr="Kaşarlı ya da karışık" data-en="Cheese or mixed">Kaşarlı ya da karışık</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="galeri" id="galeri">
+    <div class="ic">
+      <h2 data-tr="Pencereden <em>içeri</em>" data-en="A look <em>inside</em>">Pencereden <em>içeri</em></h2>
+      <p class="alt" data-tr="Mekânınızın, fincanlarınızın ve sokağınızın fotoğrafları bu pencerelere yerleşecek." data-en="Photos of your place, your cups and your street will sit in these windows.">Mekânınızın, fincanlarınızın ve sokağınızın fotoğrafları bu pencerelere yerleşecek.</p>
+      <div class="kemerler">
+        <div class="kemer"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kemer"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kemer"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ziyaret" id="ziyaret">
+    <div class="ic">
+      <div class="adres">
+        <svg class="cati" viewBox="0 0 120 120" fill="none" stroke="#e4dcef" stroke-width="2"><path d="M10 50 L60 15 L110 50 V110 H10 Z"/><path d="M30 110 V70 A15 15 0 0 1 60 70 V110 M60 110 V70 A15 15 0 0 1 90 70 V110"/></svg>
+        <p class="kucuk" data-tr="Adres" data-en="Address">Adres</p>
+        <h2 data-tr="Lavanta Sk. No:14/A" data-en="Lavanta St. No:14/A">Lavanta Sk. No:14/A</h2>
+        <p>Ayvansaray Mh., Lavanta Sk. No:14/A<br>34087 Balat, Fatih / İstanbul</p>
+        <a class="tel" href="tel:+905369396901">0536 939 69 01</a><br>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0cabet+Balat+Lavanta+Sk.+14%2FA+Ayvansaray" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span>
+        </a>
+      </div>
+      <div class="saat-kart">
+        <p class="kucuk" data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</p>
+        <h3 data-tr="Saatlerimiz yakında burada" data-en="Our hours, coming soon">Saatlerimiz yakında burada</h3>
+        <p data-tr="Çalışma saatleri sizinle teyit edilecek. O zamana kadar gelmeden önce bir mesaj atmanız yeterli." data-en="Opening hours will be confirmed with you. Until then, just send a message before you come.">Çalışma saatleri sizinle teyit edilecek. O zamana kadar gelmeden önce bir mesaj atmanız yeterli.</p>
+        <a href="https://wa.me/905369396901?text=Merhaba%2C%20%C4%B0cabet%20Balat'ta%20masa%20ay%C4%B1rtmak%20%2F%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" data-tr="WhatsApp'tan sorun" data-en="Ask on WhatsApp">WhatsApp'tan sorun</a>
+        <div class="gpuan">
+          <b>4.8</b>
+          <span data-tr="Google'da 4.8 puan · 38 yorum<br>Misafirlerimizin yorumları Google'da." data-en="4.8 on Google · 38 reviews<br>Our guests' reviews are on Google.">Google'da 4.8 puan · 38 yorum<br>Misafirlerimizin yorumları Google'da.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="logo">İcabet<small>Balat</small></div>
+  <p>Ayvansaray Mh., Lavanta Sk. No:14/A, 34087 Balat, Fatih / İstanbul</p>
+  <p data-tr="Bu sayfa İcabet Balat için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for İcabet Balat.">Bu sayfa İcabet Balat için hazırlanmış bir örnek tasarımdır.</p>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a href="tel:+905369396901"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2 1.3a10.5 10.5 0 0 0 5.4 5.4l1.3-2 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa" href="https://wa.me/905369396901?text=Merhaba%2C%20%C4%B0cabet%20Balat'ta%20masa%20ay%C4%B1rtmak%20%2F%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2A9.7 9.7 0 0 0 3.6 16.8L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9z"/></svg><span data-tr="Masa ayırt" data-en="Reserve">Masa ayırt</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0cabet+Balat+Lavanta+Sk.+14%2FA+Ayvansaray" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</nav>
+
+<script>
+  let dil = "tr";
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+  });
+</script>
+</body>
+</html>

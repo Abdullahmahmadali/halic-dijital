@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tesbihci Sinan · Tesbih, doğal taş ve gümüş, Eyüpsultan</title>
+<meta name="description" content="Tesbihci Sinan: Kalenderhane Caddesi, Eyüpsultan. Tesbih, doğal taş, gümüş ve hediyelik.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --zumrut:#0c3a30;--zumrut2:#07271f;--yesil:#1c5a4b;
+    --tas:#edece6;--tas2:#dddcd3;--gumus:#b9c0bf;--gumus2:#7d8886;
+    --keh:#d98a1c;--keh2:#f3b64c;--murek:#14211d;--gri:#51605b;
+    --bas:"El Messiri",Georgia,serif;--met:"Source Sans 3",system-ui,sans-serif;
+    --g:54px; /* tesbihin indiği kenar boşluğu */
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:var(--met);font-size:18px;line-height:1.5;color:var(--murek);background:var(--tas);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit}
+  svg{display:block}
+  h1,h2,h3{font-family:var(--bas);font-weight:600;line-height:1.12;text-wrap:balance}
+  h2{font-size:clamp(31px,4.6vw,46px)}
+  :focus-visible{outline:2px solid var(--keh);outline-offset:3px}
+  .ik{width:20px;height:20px;flex:none}
+  .ornek{background:var(--gumus);color:var(--murek);text-align:center;font-size:14px;padding:7px 16px;line-height:1.35}
+
+  #sayfa{position:relative;overflow:hidden}
+  #dizi{position:absolute;left:0;top:0;z-index:2;pointer-events:none}
+  .ic{margin-left:var(--g);margin-right:20px;max-width:1040px}
+
+  .acilis{background:radial-gradient(90% 70% at 78% 40%,var(--yesil),var(--zumrut) 60%,var(--zumrut2));color:var(--tas);position:relative}
+  .cubuk{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:20px}
+  .cubuk nav{display:flex;gap:28px;font-size:17px}
+  .cubuk nav a:hover{color:var(--keh2)}
+  .cubuk .sokak{font-size:16px;color:var(--gumus)}
+  #dil{background:none;border:1px solid var(--gumus2);border-radius:22px;min-width:52px;height:42px;cursor:pointer;font-weight:600;font-size:16px}
+  #dil:hover{border-color:var(--keh2)}
+  .yazi{max-width:560px;padding-top:44px}
+  .yazi h1{font-size:clamp(54px,8vw,104px);line-height:.95;font-weight:700}
+  .yazi .soz{font-size:21px;line-height:1.45;color:#dfe5e1;margin:18px 0 18px;max-width:30ch}
+  .puan{display:inline-flex;align-items:center;gap:9px;padding:4px 0}
+  .puan .ik{color:var(--keh2)}
+  .puan:hover span{text-decoration:underline;text-underline-offset:4px}
+  .dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .dg{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:2px 24px 0;border-radius:27px;font-weight:600;border:1px solid transparent;transition:background .2s,color .2s}
+  .dg.keh{background:var(--keh2);color:var(--zumrut2)}
+  .dg.keh:hover{background:#ffcb70}
+  .dg.ci{border-color:currentColor}
+  .dg.ci:hover{background:var(--tas);color:var(--zumrut)}
+  .dg.ye{background:var(--zumrut);color:var(--tas)}
+  .dg.ye:hover{background:var(--yesil)}
+  .durum{margin-top:16px;font-size:17px;color:var(--gumus)}
+  .gerdan{height:290px}
+
+  section{padding:92px 0 0}
+  .son-bosluk{padding-bottom:92px}
+  .bas{margin-bottom:34px}
+  .bas .etiket{display:inline-block;margin-top:12px;font-size:16px;line-height:1.35;color:var(--zumrut);border:1px dashed var(--gumus2);border-radius:18px;padding:5px 15px}
+  .bas p{color:var(--gri);margin-top:10px;max-width:52ch}
+
+  /* askı: tesbihler gümüş çubukta asılı */
+  .aski{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0 18px;padding-top:9px;background:linear-gradient(#f6f8f7,#aab4b2 55%,#6f7a78) top/100% 9px no-repeat}
+  .aski svg{width:104px;height:226px;margin-top:-9px;transform-origin:50% 0;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+  .aski li:hover svg{transform:rotate(2.500deg)}
+  .aski h3,.tezgah h3{font-size:22px}
+  .aski h3{margin-top:14px}
+  .aski p,.tezgah p{font-size:17px;line-height:1.4;color:var(--gri);margin-top:3px}
+  .iste{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:600;color:var(--zumrut);text-decoration:underline;text-decoration-color:var(--keh);text-decoration-thickness:2px;text-underline-offset:5px}
+  .iste:hover{color:#8a5208}
+  .tezgah{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:54px;padding-top:34px;border-top:1px solid #c4c6be}
+  .tezgah li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:center}
+  .tezgah svg{width:92px;height:92px}
+
+  .foto-iste{background:var(--zumrut);color:var(--tas);margin-top:92px;padding:84px 0}
+  .foto-iste .ic{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .foto-iste .ic p{color:#dfe5e1;margin-top:14px;max-width:44ch}
+  .mesajlar{display:grid;gap:12px;justify-items:end}
+  .mesajlar small{font-size:16px;color:var(--gumus)}
+  .mesajlar a{background:var(--tas);color:var(--murek);border-radius:18px 18px 4px 18px;padding:14px 20px;max-width:400px;line-height:1.4;transition:background .2s}
+  .mesajlar a:hover{background:var(--keh2)}
+
+  .tepsiler{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .tepsi{background:var(--tas2);border:1px solid #c4c6be;border-radius:14px;padding:30px 14px 22px;text-align:center;font-size:16px;line-height:1.35;color:var(--gri);display:flex;flex-direction:column;align-items:center;gap:18px}
+  .tepsi svg{width:100%;max-width:170px;height:170px}
+
+  .iki{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .iki h2{margin-bottom:24px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th,td{padding:12px 0;border-bottom:1px solid #c9cbc2;text-align:left;font-weight:400}
+  td{text-align:right}
+  tr.bugun th,tr.bugun td{font-weight:600;color:var(--zumrut);border-bottom:2px solid var(--keh)}
+  tr.bugun th::before{content:"";display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:10px;background:radial-gradient(circle at 35% 30%,#ffe3a0,var(--keh) 60%,#8a4d08)}
+  .adres{border-left:0;font-size:20px}
+  .adres .tl{display:inline-block;font-family:var(--bas);font-weight:600;font-size:30px;color:var(--zumrut);padding:12px 0 4px}
+  #konum{padding-bottom:110px}
+
+  footer{background:var(--zumrut2);color:var(--gumus);font-size:16px;padding:30px 20px}
+  footer div{max-width:1040px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
+  .hizli{display:none}
+
+  @media (min-width:900px){
+    :root{--g:max(120px,calc((100vw - 1040px)/2 + 40px))}
+    .gerdan{height:210px}
+  }
+  @media (max-width:899px){
+    .cubuk nav{display:none}
+    .iki,.foto-iste .ic{grid-template-columns:minmax(0,1fr);gap:44px}
+    .aski{grid-template-columns:minmax(0,1fr);gap:0;padding:0;background:none}
+    .aski li{display:grid;grid-template-columns:74px minmax(0,1fr);column-gap:18px;align-items:center;padding:14px 0;border-top:1px solid #c4c6be}
+    .aski svg{width:74px;height:150px;margin:0}
+    .aski h3{margin:0}
+    .tezgah{grid-template-columns:minmax(0,1fr);gap:0;margin:0;padding:0;border-bottom:1px solid #c4c6be}
+    .tezgah li{grid-template-columns:74px minmax(0,1fr);padding:14px 0;border-bottom:0;border-top:0}
+    .tezgah li+li{border-top:1px solid #c4c6be}
+    .tezgah svg{width:74px;height:74px}
+  }
+  @media (max-width:600px){
+    .yazi{padding-top:22px}
+    .yazi h1{font-size:clamp(50px,16vw,68px)}
+    .yazi .soz{font-size:19px;margin:12px 0}
+    .dugmeler .dg{flex:1 1 auto;padding-inline:18px}
+    .gerdan{height:230px}
+    section{padding-top:68px}
+    .foto-iste{margin-top:68px;padding:64px 0}
+    .tepsiler{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .cubuk .sokak{font-size:15px}
+    .tepsi:first-child{grid-column:1/-1}
+    .tepsi:not(:first-child) svg{height:110px}
+    footer{padding-bottom:106px}
+    .hizli{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:6px;position:fixed;inset:auto 0 0;z-index:20;background:var(--tas);border-top:1px solid var(--gumus);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+    .hizli a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:24px;font-weight:600;font-size:16.5px;white-space:nowrap}
+    .hizli .y{background:var(--zumrut);color:var(--tas)}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.aski svg{transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="k1" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#fff0c4"/><stop offset=".22" stop-color="#f6bd55"/><stop offset=".62" stop-color="#d98a1c"/><stop offset="1" stop-color="#7c4306"/></radialGradient>
+    <radialGradient id="k2" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#ffe6a8"/><stop offset=".25" stop-color="#eaa234"/><stop offset=".65" stop-color="#c27312"/><stop offset="1" stop-color="#693604"/></radialGradient>
+    <radialGradient id="gm" cx=".36" cy=".28" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#ccd2d1"/><stop offset="1" stop-color="#697573"/></radialGradient>
+    <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#7f8b89"/><stop offset=".38" stop-color="#f3f6f5"/><stop offset="1" stop-color="#8a9694"/></linearGradient>
+  </defs>
+  <symbol id="puskul" viewBox="-20 0 40 124">
+    <path d="M-5 0H5L7 9 4 30 6 38H-6L-4 30-7 9Z" fill="url(#gl)" stroke="#6b7775" stroke-width=".7"/>
+    <circle cy="44" r="7" fill="url(#gm)"/>
+    <path d="M-6 50H6L15 118Q0 125-15 118Z" fill="url(#gl)"/>
+    <path d="M-4 52-10 119M-2 52-5 121M0 52V121M2 52 5 121M4 52 10 119" stroke="#66716f" stroke-width=".9" fill="none"/>
+    <path d="M-7 56H7" stroke="#5c6765" stroke-width="2"/>
+  </symbol>
+  <!-- asılı küçük tesbih: tane rengi currentColor -->
+  <symbol id="asili" viewBox="0 0 104 226">
+    <path id="ip" d="M52 6C20 6 12 44 14 82c2 34 22 48 38 62 16-14 36-28 38-62C92 44 84 6 52 6Z" fill="none" stroke="#8b9593" stroke-width="1.200"/>
+    <path d="M52 6C20 6 12 44 14 82c2 34 22 48 38 62 16-14 36-28 38-62C92 44 84 6 52 6Z" pathLength="330" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.010 11"/>
+    <path d="M50 4C18 4 10 42 12 80c2 34 22 48 38 62 16-14 36-28 38-62C90 42 82 4 50 4Z" pathLength="330" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.800" stroke-linecap="round" stroke-dasharray="0.010 11"/>
+  </symbol>
+</svg>
+
+<div class="ornek" data-tr="Bu sayfa Tesbihci Sinan için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Tesbihci Sinan.">Bu sayfa Tesbihci Sinan için hazırlanmış bir örnek tasarımdır.</div>
+
+<div id="sayfa">
+<svg id="dizi" aria-hidden="true"></svg>
+
+<header class="acilis" id="acilis">
+  <div class="ic">
+    <div class="cubuk">
+      <span class="sokak" data-tr="Kalenderhane Caddesi, Eyüpsultan" data-en="Kalenderhane Street, Eyüpsultan">Kalenderhane Caddesi, Eyüpsultan</span>
+      <nav aria-label="Bölümler / Sections">
+        <a href="#urunler" data-tr="Ürünler" data-en="Products">Ürünler</a>
+        <a href="#foto" data-tr="Fotoğraf isteyin" data-en="Ask for photos">Fotoğraf isteyin</a>
+        <a href="#konum" data-tr="Saatler ve adres" data-en="Hours and address">Saatler ve adres</a>
+      </nav>
+      <button id="dil" type="button" aria-label="Dil değiştir / Change language">EN</button>
+    </div>
+    <div class="yazi">
+      <h1>Tesbihci Sinan</h1>
+      <p class="soz" data-tr="Tesbih, doğal taş, gümüş ve hediyelik. Tane tane bakın, elinize yakışanı seçin." data-en="Prayer beads, natural stones, silver and gifts. Take your time, bead by bead, and choose the one that suits your hand.">Tesbih, doğal taş, gümüş ve hediyelik. Tane tane bakın, elinize yakışanı seçin.</p>
+      <a class="puan" href="https://maps.google.com/?cid=621333574937425130" target="_blank" rel="noopener"><svg class="ik" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.500l2.900 6.200 6.700.8-5 4.600 1.400 6.700-6-3.400-6 3.400 1.400-6.700-5-4.600 6.700-.8Z"/></svg><span data-tr="Google'da 4.9 puan · 38 yorum" data-en="4.9 on Google · 38 reviews">Google'da 4.9 puan · 38 yorum</span></a>
+      <div class="dugmeler">
+        <a class="dg keh" href="https://wa.me/905364970117?text=Merhaba%2C%20tesbihlerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rmek%20ve%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.2 8.2 0 1 1 8.300 19Z"/><path d="M8.500 11h7M8.500 14h4.500" stroke-linecap="round"/></svg><span data-tr="WhatsApp'tan fotoğraf isteyin" data-en="Ask for photos on WhatsApp">WhatsApp'tan fotoğraf isteyin</span></a>
+        <a class="dg ci" href="tel:+905364970117"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l1.700 4.500-2.200 1.600a12 12 0 0 0 5.400 5.400l1.600-2.200L20 15v4a1.500 1.500 0 0 1-1.600 1.500A15.500 15.500 0 0 1 3.500 5.600 1.500 1.500 0 0 1 5 4Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+      </div>
+      <p class="durum" id="durum" data-tr="Haftanın her günü açığız" data-en="Open every day of the week">Haftanın her günü açığız</p>
+    </div>
+  </div>
+  <div class="gerdan" id="gerdan"></div>
+</header>
+
+<main>
+  <section id="urunler">
+    <div class="ic">
+      <div class="bas">
+        <h2 class="dur" data-tr="Tesbihler ve hediyelikler" data-en="Prayer beads and gifts">Tesbihler ve hediyelikler</h2>
+        <span class="etiket" data-tr="Örnek liste — sizinle güncellenecek" data-en="Sample list — to be updated with you">Örnek liste — sizinle güncellenecek</span>
+      </div>
+      <ul class="aski">
+        <li><svg viewBox="0 0 104 226" style="color:#d98a1c" aria-hidden="true"><use href="#asili"/><path d="M48 142h8l2 20h-12Z" fill="#d98a1c"/><path d="M47 163h10l5 46q-10 5-20 0Z" fill="#d98a1c" opacity=".8"/><path d="M46 164h12" stroke="#c3cac9" stroke-width="4"/></svg><div><h3 data-tr="Kehribar tesbih" data-en="Amber prayer beads">Kehribar tesbih</h3><p data-tr="Bal renginden koyu konyağa." data-en="From honey to deep cognac.">Bal renginden koyu konyağa.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20kehribar%20tesbih%20modellerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+        <li><svg viewBox="0 0 104 226" style="color:#1b1c1d" aria-hidden="true"><use href="#asili"/><path d="M48 142h8l2 20h-12Z" fill="#1b1c1d"/><path d="M47 163h10l5 46q-10 5-20 0Z" fill="#1b1c1d" opacity=".8"/><path d="M46 164h12" stroke="#c3cac9" stroke-width="4"/></svg><div><h3 data-tr="Oltu taşı tesbih" data-en="Oltu stone prayer beads">Oltu taşı tesbih</h3><p data-tr="Siyah, parlak ve sade." data-en="Black, glossy and plain.">Siyah, parlak ve sade.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20oltu%20ta%C5%9F%C4%B1%20tesbih%20modellerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+        <li><svg viewBox="0 0 104 226" style="color:#6f4122" aria-hidden="true"><use href="#asili"/><path d="M48 142h8l2 20h-12Z" fill="#6f4122"/><path d="M47 163h10l5 46q-10 5-20 0Z" fill="#6f4122" opacity=".8"/><path d="M46 164h12" stroke="#c3cac9" stroke-width="4"/></svg><div><h3 data-tr="Kuka tesbih" data-en="Kuka prayer beads">Kuka tesbih</h3><p data-tr="Sıcak kahve tonlarında." data-en="In warm brown tones.">Sıcak kahve tonlarında.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20kuka%20tesbih%20modellerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+        <li><svg viewBox="0 0 104 226" style="color:#8c2a1d" aria-hidden="true"><use href="#asili"/><path d="M48 142h8l2 20h-12Z" fill="#8c2a1d"/><path d="M47 163h10l5 46q-10 5-20 0Z" fill="#8c2a1d" opacity=".8"/><path d="M46 164h12" stroke="#c3cac9" stroke-width="4"/></svg><div><h3 data-tr="Akik tesbih" data-en="Agate prayer beads">Akik tesbih</h3><p data-tr="Koyu kırmızı taş taneler." data-en="Deep red stone beads.">Koyu kırmızı taş taneler.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20akik%20tesbih%20modellerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+        <li><svg viewBox="0 0 104 226" style="color:#1c5a4b" aria-hidden="true"><use href="#asili"/><use href="#puskul" x="34" y="138" width="36" height="86"/></svg><div><h3 data-tr="Gümüş püsküllü tesbih" data-en="Prayer beads with a silver tassel">Gümüş püsküllü tesbih</h3><p data-tr="Püskülü ve imamesi öne çıkan." data-en="Where the tassel takes the lead.">Püskülü ve imamesi öne çıkan.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20g%C3%BCm%C3%BC%C5%9F%20p%C3%BCsk%C3%BCll%C3%BC%20tesbih%20modellerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+      </ul>
+      <ul class="tezgah">
+        <li><svg viewBox="0 0 92 92" aria-hidden="true"><g id="yuzuk"><ellipse cx="46" cy="56" rx="27" ry="28" fill="none" stroke="#6b7775" stroke-width="9"/><ellipse cx="46" cy="56" rx="27" ry="28" fill="none" stroke="url(#gl)" stroke-width="7"/><ellipse cx="46" cy="24" rx="19" ry="14" fill="url(#gl)" stroke="#6b7775"/><ellipse cx="46" cy="23" rx="13" ry="9" fill="#1c5a4b"/><path d="M37 21q5-5 12-4" stroke="#bfe0d5" stroke-width="2" fill="none" stroke-linecap="round"/></g></svg><div><h3 data-tr="Gümüş yüzük" data-en="Silver ring">Gümüş yüzük</h3><p data-tr="Taşlı ya da sade modeller." data-en="With a stone, or plain.">Taşlı ya da sade modeller.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20g%C3%BCm%C3%BC%C5%9F%20y%C3%BCz%C3%BCk%20modellerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+        <li><svg viewBox="0 0 92 92" aria-hidden="true"><g id="bilek"><circle cx="78.0" cy="46.0" r="6.200" fill="#1c5a4b"/><circle cx="76.0" cy="44.0" r="1.600" fill="#fff" opacity=".6"/><circle cx="75.6" cy="58.2" r="6.200" fill="#8c2a1d"/><circle cx="73.6" cy="56.2" r="1.600" fill="#fff" opacity=".6"/><circle cx="68.6" cy="68.6" r="6.200" fill="#d98a1c"/><circle cx="66.6" cy="66.6" r="1.600" fill="#fff" opacity=".6"/><circle cx="58.2" cy="75.6" r="6.200" fill="#8fa3a8"/><circle cx="56.2" cy="73.6" r="1.600" fill="#fff" opacity=".6"/><circle cx="46.0" cy="78.0" r="6.200" fill="#3f5d7a"/><circle cx="44.0" cy="76.0" r="1.600" fill="#fff" opacity=".6"/><circle cx="33.8" cy="75.6" r="6.200" fill="#6f4122"/><circle cx="31.8" cy="73.6" r="1.600" fill="#fff" opacity=".6"/><circle cx="23.4" cy="68.6" r="6.200" fill="#1c5a4b"/><circle cx="21.4" cy="66.6" r="1.600" fill="#fff" opacity=".6"/><circle cx="16.4" cy="58.2" r="6.200" fill="#8c2a1d"/><circle cx="14.4" cy="56.2" r="1.600" fill="#fff" opacity=".6"/><circle cx="14.0" cy="46.0" r="6.200" fill="#d98a1c"/><circle cx="12.0" cy="44.0" r="1.600" fill="#fff" opacity=".6"/><circle cx="16.4" cy="33.8" r="6.200" fill="#8fa3a8"/><circle cx="14.4" cy="31.8" r="1.600" fill="#fff" opacity=".6"/><circle cx="23.4" cy="23.4" r="6.200" fill="#3f5d7a"/><circle cx="21.4" cy="21.4" r="1.600" fill="#fff" opacity=".6"/><circle cx="33.8" cy="16.4" r="6.200" fill="#6f4122"/><circle cx="31.8" cy="14.4" r="1.600" fill="#fff" opacity=".6"/><circle cx="46.0" cy="14.0" r="6.200" fill="#1c5a4b"/><circle cx="44.0" cy="12.0" r="1.600" fill="#fff" opacity=".6"/><circle cx="58.2" cy="16.4" r="6.200" fill="#8c2a1d"/><circle cx="56.2" cy="14.4" r="1.600" fill="#fff" opacity=".6"/><circle cx="68.6" cy="23.4" r="6.200" fill="#d98a1c"/><circle cx="66.6" cy="21.4" r="1.600" fill="#fff" opacity=".6"/><circle cx="75.6" cy="33.8" r="6.200" fill="#8fa3a8"/><circle cx="73.6" cy="31.8" r="1.600" fill="#fff" opacity=".6"/></g></svg><div><h3 data-tr="Doğal taş bileklik" data-en="Natural stone bracelet">Doğal taş bileklik</h3><p data-tr="Renk renk taş dizileri." data-en="Strung stones in many colours.">Renk renk taş dizileri.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20do%C4%9Fal%20ta%C5%9F%20bilekliklerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+        <li><svg viewBox="0 0 92 92" aria-hidden="true"><path d="M10 40h72v40H10Z" fill="#0c3a30"/><path d="M6 28h80v14H6Z" fill="#1c5a4b"/><path d="M41 28h10v52H41Z" fill="url(#gl)"/><path d="M46 28C30 6 18 18 26 25c5 4 14 3 20 3 6 0 15 1 20-3 8-7-4-19-20 3Z" fill="none" stroke="#9ba6a4" stroke-width="4"/></svg><div><h3 data-tr="Hediyelik kutu" data-en="Gift box">Hediyelik kutu</h3><p data-tr="Seçtiğiniz ürün, kutusunda." data-en="Your chosen piece, in a box.">Seçtiğiniz ürün, kutusunda.</p><a class="iste" href="https://wa.me/905364970117?text=Merhaba%2C%20hediyelik%20kutu%20se%C3%A7eneklerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Fotoğraf isteyin" data-en="Ask for a photo">Fotoğraf isteyin</a></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="foto-iste" id="foto">
+    <div class="ic">
+      <div>
+        <h2 class="dur" data-tr="Önce fotoğrafını görün" data-en="See the photo first">Önce fotoğrafını görün</h2>
+        <p data-tr="Merak ettiğiniz ürünü yazın, fotoğrafını WhatsApp'tan isteyin. Beğenirseniz siparişinizi de aynı yerden konuşalım." data-en="Tell us which piece you are curious about and ask for its photo on WhatsApp. If you like it, we can talk about your order right there.">Merak ettiğiniz ürünü yazın, fotoğrafını WhatsApp'tan isteyin. Beğenirseniz siparişinizi de aynı yerden konuşalım.</p>
+      </div>
+      <div class="mesajlar">
+        <small data-tr="Örnek mesajlar, dokununca WhatsApp açılır" data-en="Sample messages, tap to open WhatsApp (sent in Turkish)">Örnek mesajlar, dokununca WhatsApp açılır</small>
+        <a href="https://wa.me/905364970117?text=Merhaba%2C%20kehribar%20tesbihlerinizin%20foto%C4%9Fraf%C4%B1n%C4%B1%20g%C3%B6nderir%20misiniz%3F" target="_blank" rel="noopener" data-tr="Kehribar tesbihlerinizin fotoğrafını gönderir misiniz?" data-en="Could you send photos of your amber prayer beads?">Kehribar tesbihlerinizin fotoğrafını gönderir misiniz?</a>
+        <a href="https://wa.me/905364970117?text=Merhaba%2C%20hediye%20i%C3%A7in%20bir%20tesbih%20ar%C4%B1yorum%2C%20yard%C4%B1mc%C4%B1%20olur%20musunuz%3F" target="_blank" rel="noopener" data-tr="Hediye için bir tesbih arıyorum, yardımcı olur musunuz?" data-en="I am looking for prayer beads as a gift. Can you help?">Hediye için bir tesbih arıyorum, yardımcı olur musunuz?</a>
+        <a href="https://wa.me/905364970117?text=Merhaba%2C%20g%C3%BCm%C3%BC%C5%9F%20y%C3%BCz%C3%BCk%20modellerinizi%20g%C3%B6rebilir%20miyim%3F" target="_blank" rel="noopener" data-tr="Gümüş yüzük modellerinizi görebilir miyim?" data-en="May I see your silver ring designs?">Gümüş yüzük modellerinizi görebilir miyim?</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="vitrin">
+    <div class="ic">
+      <div class="bas"><h2 class="dur" data-tr="Vitrinden" data-en="From the display">Vitrinden</h2></div>
+      <div class="tepsiler">
+        <div class="tepsi"><svg viewBox="0 0 170 170" aria-hidden="true"><circle cx="85" cy="85" r="66" pathLength="360" fill="none" stroke="#d98a1c" stroke-width="16" stroke-linecap="round" stroke-dasharray="0.010 14.400"/><circle cx="85" cy="85" r="42" pathLength="360" fill="none" stroke="#0c3a30" stroke-width="13" stroke-linecap="round" stroke-dasharray="0.010 18"/><circle cx="85" cy="85" r="20" pathLength="360" fill="none" stroke="#9ba6a4" stroke-width="10" stroke-linecap="round" stroke-dasharray="0.010 30"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="tepsi"><svg viewBox="0 0 92 92" aria-hidden="true"><use href="#yuzuk"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="tepsi"><svg viewBox="0 0 92 92" aria-hidden="true"><use href="#bilek"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="konum">
+    <div class="ic iki">
+      <div>
+        <h2 class="dur" data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h2>
+        <table aria-label="Çalışma saatleri / Opening hours"><tbody>
+          <tr data-gun="1" data-saat="11:00–20:00"><th scope="row" data-tr="Pazartesi" data-en="Monday">Pazartesi</th><td>11:00–20:00</td></tr>
+          <tr data-gun="2" data-saat="11:00–21:00"><th scope="row" data-tr="Salı" data-en="Tuesday">Salı</th><td>11:00–21:00</td></tr>
+          <tr data-gun="3" data-saat="11:00–21:00"><th scope="row" data-tr="Çarşamba" data-en="Wednesday">Çarşamba</th><td>11:00–21:00</td></tr>
+          <tr data-gun="4" data-saat="11:00–20:00"><th scope="row" data-tr="Perşembe" data-en="Thursday">Perşembe</th><td>11:00–20:00</td></tr>
+          <tr data-gun="5" data-saat="11:00–21:00"><th scope="row" data-tr="Cuma" data-en="Friday">Cuma</th><td>11:00–21:00</td></tr>
+          <tr data-gun="6" data-saat="11:00–21:00"><th scope="row" data-tr="Cumartesi" data-en="Saturday">Cumartesi</th><td>11:00–21:00</td></tr>
+          <tr data-gun="0" data-saat="11:00–21:00"><th scope="row" data-tr="Pazar" data-en="Sunday">Pazar</th><td>11:00–21:00</td></tr>
+        </tbody></table>
+      </div>
+      <div class="adres">
+        <h2 data-tr="Dükkânımız" data-en="Our shop">Dükkânımız</h2>
+        <p>Merkez Mh., Kalenderhane Cd. No:11<br>34050 Eyüpsultan / İstanbul</p>
+        <a class="tl" href="tel:+905364970117">0536 497 01 17</a>
+        <div class="dugmeler">
+          <a class="dg ye" href="https://maps.google.com/?cid=621333574937425130" target="_blank" rel="noopener"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21.500s6.500-6 6.500-11.500a6.500 6.500 0 1 0-13 0c0 5.500 6.500 11.500 6.500 11.500Z"/><circle cx="12" cy="10" r="2.300"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+          <a class="dg ci" href="tel:+905364970117"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l1.700 4.500-2.200 1.600a12 12 0 0 0 5.400 5.400l1.600-2.200L20 15v4a1.500 1.500 0 0 1-1.600 1.500A15.500 15.500 0 0 1 3.500 5.600 1.500 1.500 0 0 1 5 4Z"/></svg><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</div>
+
+<footer><div>
+  <span>Tesbihci Sinan · Kalenderhane Cd. No:11, Eyüpsultan</span>
+  <span data-tr="Bu sayfa Tesbihci Sinan için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Tesbihci Sinan.">Bu sayfa Tesbihci Sinan için hazırlanmış bir örnek tasarımdır.</span>
+</div></footer>
+
+<nav class="hizli" aria-label="Hızlı işlemler / Quick actions">
+  <a href="tel:+905364970117"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l1.700 4.500-2.200 1.600a12 12 0 0 0 5.400 5.400l1.600-2.200L20 15v4a1.500 1.500 0 0 1-1.600 1.500A15.500 15.500 0 0 1 3.500 5.600 1.500 1.500 0 0 1 5 4Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="y" href="https://wa.me/905364970117?text=Merhaba%2C%20tesbihlerinizin%20foto%C4%9Fraflar%C4%B1n%C4%B1%20g%C3%B6rmek%20ve%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8.2 8.2 0 1 1 8.300 19Z"/><path d="M8.500 11h7M8.500 14h4.500" stroke-linecap="round"/></svg><span>WhatsApp</span></a>
+  <a href="https://maps.google.com/?cid=621333574937425130" target="_blank" rel="noopener"><svg class="ik" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21.500s6.500-6 6.500-11.500a6.500 6.500 0 1 0-13 0c0 5.500 6.500 11.500 6.500 11.500Z"/><circle cx="12" cy="10" r="2.300"/></svg><span data-tr="Yol" data-en="Map">Yol</span></a>
+</nav>
+
+<script>
+  let dil = "tr";
+  const $ = s => document.querySelector(s);
+  const sayfa = $("#sayfa"), dizi = $("#dizi");
+
+  /* Tesbih: açılışta sağdan girer, kenar boşluğundan iner, imame ve püskülle biter. */
+  function diz() {
+    const S = sayfa.getBoundingClientRect(), W = S.width, H = S.height;
+    const y = el => el.getBoundingClientRect().top - S.top;
+    const genis = W >= 900, sol = $("#urunler .ic").getBoundingClientRect().left - S.left;
+    const x = sol - (genis ? 58 : 29), ust = y($("#gerdan")), boy = $("#gerdan").offsetHeight, alt = ust + boy;
+    const R = genis ? 19 : 14, r = genis ? 10.5 : 8;
+    const pb = genis ? 132 : 112, son = H - pb - 26;
+    let d = genis
+      ? `M${W + 30} ${ust - 330}C${W * .86} ${ust + 120} ${W * .56} ${ust + boy * .62} ${W * .4} ${ust + boy * .5}S${x} ${ust + boy * .3} ${x} ${alt + 30}`
+      : `M${W + 20} ${ust + 34}C${W * .8} ${ust + boy * .62} ${W * .56} ${ust + boy * .66} ${W * .4} ${ust + boy * .52}S${x} ${ust + boy * .38} ${x} ${alt + 20}`;
+    const n = Math.max(2, Math.round((son - alt) / 420)), adim = (son - alt - 30) / n, sal = genis ? 9 : 3;
+    for (let i = 0, yy = alt + (genis ? 30 : 20); i < n; i++) {
+      const s = i % 2 ? sal : -sal, y2 = i === n - 1 ? son : yy + adim;
+      d += `C${x + s} ${yy + adim * .33} ${x + s} ${yy + adim * .66} ${x} ${y2}`;
+      yy = y2;
+    }
+    dizi.setAttribute("width", W); dizi.setAttribute("height", H);
+    dizi.innerHTML = `<path d="${d}" fill="none" stroke="#9aa5a3" stroke-width="1.600"/>`;
+    const yol = dizi.firstChild, L = yol.getTotalLength();
+    const durak = [...document.querySelectorAll(".dur")].map(h => y(h) + parseFloat(getComputedStyle(h).fontSize) * .56);
+    let out = "", l = 0, i = 0;
+    while (l < L - r) {
+      const p = yol.getPointAtLength(l), q = yol.getPointAtLength(Math.min(L, l + 1));
+      const t = Math.min(1, l / (genis ? 1500 : 560)), c = R + (r - R) * t;
+      if (durak.length && p.y > alt && durak[0] - p.y < c * 1.6) {
+        const D = durak.shift();
+        out += `<ellipse cx="${p.x}" cy="${D}" rx="${r * 1.35}" ry="${r * .62}" fill="url(#gm)" stroke="#6b7775" stroke-width=".6"/>`;
+        l += D - p.y + r * 1.75;
+        continue;
+      }
+      const a = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI;
+      out += `<ellipse rx="${(c * .93).toFixed(1)}" ry="${c.toFixed(1)}" transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${a.toFixed(0)})" fill="url(#k${i++ % 5 === 2 ? 2 : 1})"/>`;
+      l += c * 1.93;
+    }
+    dizi.insertAdjacentHTML("beforeend", out + `<use href="#puskul" x="${x - (genis ? 22 : 18)}" y="${son - 2}" width="${genis ? 44 : 36}" height="${pb}"/>`);
+  }
+
+  function saat() {
+    const s = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const dk = s.getHours() * 60 + s.getMinutes();
+    document.querySelectorAll("[data-gun]").forEach(tr => {
+      const bugun = +tr.dataset.gun === s.getDay();
+      tr.classList.toggle("bugun", bugun);
+      if (!bugun) return;
+      const [a, b] = tr.dataset.saat.split("–").map(t => { const [h, m] = t.split(":"); return h * 60 + +m; });
+      const acik = dk >= a && dk < b;
+      $("#durum").textContent = (dil === "tr" ? (acik ? "Şu an açık" : "Şu an kapalı") : (acik ? "Open now" : "Closed now")) + " · " + (dil === "tr" ? "Bugün " : "Today ") + tr.dataset.saat;
+    });
+  }
+  $("#dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    $("#dil").textContent = dil === "tr" ? "EN" : "TR";
+    saat(); diz();
+  });
+  saat(); diz();
+  new ResizeObserver(diz).observe(sayfa);
+  if (document.fonts) document.fonts.ready.then(diz);
+</script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Adnan Kurt Barber's · Karagümrük, Fatih</title>
+<meta name="description" content="Adnan Kurt Barber's: Karagümrük Mh., Prof. Naci Şensoy Cd. No:32A, Fatih / İstanbul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ant:#1c1d1f;--ant2:#242528;--ant3:#2e3034;--cizgi:#3b3d42;
+    --bakir:#c8743f;--bakir2:#e08a52;--krem:#efe7dc;--gri:#9d9ea3;
+    --h:"Oswald","Arial Narrow",Arial,sans-serif;
+    --t:"Inter",system-ui,-apple-system,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--t);font-size:16px;line-height:1.6;background:var(--ant);color:var(--krem);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--bakir2);outline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .ust{font-family:var(--h);text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--bakir2)}
+
+  /* berber direği motifi: ince çapraz bakır çizgiler */
+  .ayrac{height:18px;border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);
+    background:repeating-linear-gradient(-45deg,transparent 0 9px,var(--bakir) 9px 10px,transparent 10px 13px,rgba(200,116,63,.45) 13px 14px)}
+  .ayrac.ince{height:8px;border:0;opacity:.7}
+
+  .ornek{background:#141516;color:var(--gri);font-size:12px;text-align:center;padding:7px 16px;letter-spacing:.02em}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 22px;max-width:1120px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--h);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:18px;line-height:1}
+  .logo small{display:block;font-weight:400;font-size:10px;letter-spacing:.32em;color:var(--gri);margin-top:4px}
+  .direk{width:12px;height:34px;border-radius:6px;border:1px solid var(--bakir);background:repeating-linear-gradient(-50deg,var(--bakir) 0 3px,transparent 3px 7px)}
+  header nav{display:flex;gap:26px;font-family:var(--h);text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:var(--gri)}
+  header nav a:hover{color:var(--krem)}
+  #dil{font-family:var(--h);letter-spacing:.14em;font-size:13px;border:1px solid var(--cizgi);padding:8px 14px;border-radius:2px}
+  #dil:hover{border-color:var(--bakir)}
+
+  /* hero */
+  .hero{position:relative;padding:44px 0 56px;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  .hero h1{font-family:var(--h);font-weight:600;text-transform:uppercase;line-height:.98;font-size:clamp(46px,8.6vw,104px);letter-spacing:.01em;margin:14px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--bakir2)}
+  .hero .lead{color:#cfc8bf;max-width:460px;font-size:17px}
+  .butonlar{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 24px;font-family:var(--h);text-transform:uppercase;letter-spacing:.1em;font-size:15px;border-radius:2px;transition:background .2s,color .2s,border-color .2s}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn.wa{background:var(--bakir);color:#1a1209}
+  .btn.wa:hover{background:var(--bakir2)}
+  .btn.cerc{border:1px solid var(--cizgi);color:var(--krem)}
+  .btn.cerc:hover{border-color:var(--bakir)}
+  .rozetler{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14px;color:#cfc8bf}
+  .rozetler > *{display:inline-flex;align-items:center;gap:8px}
+  .yildiz{color:var(--bakir2);letter-spacing:2px}
+  .durum::before{content:"";width:8px;height:8px;border-radius:50%;background:#7fc28a;box-shadow:0 0 0 4px rgba(127,194,138,.18)}
+  .durum.kapali::before{background:var(--gri);box-shadow:none}
+
+  /* direk illüstrasyonu */
+  .sahne{position:relative;height:420px;display:flex;justify-content:center}
+  .sahne svg{height:100%;width:auto}
+  .sahne .etk{position:absolute;bottom:-4px;right:0;font-size:11px;color:var(--gri);letter-spacing:.06em}
+
+  section{padding:72px 0}
+  h2{font-family:var(--h);font-weight:500;text-transform:uppercase;font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:.02em;margin-top:8px}
+  .bas{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;margin-bottom:34px}
+  .etiket{display:inline-block;border:1px dashed var(--bakir);color:var(--bakir2);font-size:12px;padding:6px 12px;border-radius:2px;letter-spacing:.02em}
+
+  /* hizmetler: koltuk sırası */
+  .hizmet{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+  .hizmet li{list-style:none;display:grid;grid-template-columns:46px 1fr;gap:4px 14px;padding:20px 0;border-bottom:1px solid var(--cizgi)}
+  .hizmet .no{font-family:var(--h);color:var(--bakir);font-size:15px;letter-spacing:.06em;padding-top:4px;grid-row:span 2}
+  .hizmet b{font-family:var(--h);font-weight:500;text-transform:uppercase;letter-spacing:.05em;font-size:21px;line-height:1.2}
+  .hizmet span{color:var(--gri);font-size:14px}
+  .hizmet .not{grid-column:1/-1;border:0;padding:24px 0 0;color:var(--gri);font-size:14px;display:block}
+
+  /* galeri */
+  .koyu{background:var(--ant2)}
+  .galeri{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}
+  .kutu{position:relative;min-height:240px;background:var(--ant3);border:1px solid var(--cizgi);display:flex;flex-direction:column;justify-content:space-between;padding:18px;overflow:hidden}
+  .kutu::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 22px,rgba(200,116,63,.07) 22px 23px)}
+  .kutu > *{position:relative}
+  .kutu svg{width:64px;height:64px;color:var(--bakir);opacity:.85}
+  .kutu.buyuk{grid-row:span 2;min-height:494px}
+  .kutu.buyuk svg{width:110px;height:110px}
+  .kutu p{font-family:var(--h);text-transform:uppercase;letter-spacing:.1em;font-size:15px}
+  .kutu small{display:block;font-size:12px;color:var(--gri);margin-top:2px}
+
+  /* ziyaret */
+  .iki{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .iki > *{min-width:0}
+  .kart{background:var(--ant2);border:1px solid var(--cizgi);padding:26px}
+  .kart h3{font-family:var(--h);font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:15px;color:var(--bakir2);margin-bottom:12px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  td{padding:11px 0;border-bottom:1px solid var(--cizgi);color:#c9c2b9;font-size:15px}
+  td+td{text-align:right}
+  tr:last-child td{border-bottom:0}
+  tr.bugun td{color:var(--krem);font-weight:600}
+  tr.bugun td:first-child{padding-left:12px;box-shadow:inset 3px 0 0 var(--bakir)}
+  tr.bugun td:first-child::after{content:attr(data-b);font-weight:400;font-size:11px;color:var(--bakir2);margin-left:8px;text-transform:uppercase;letter-spacing:.1em}
+  .adres{font-size:18px;line-height:1.55;margin-bottom:18px}
+  .adres small{display:block;color:var(--gri);font-size:14px;margin-top:6px}
+  .harita-sema{height:150px;margin:18px 0 20px;border:1px solid var(--cizgi);position:relative;overflow:hidden;
+    background:
+      linear-gradient(90deg,transparent 46%,var(--ant3) 46% 54%,transparent 54%),
+      linear-gradient(0deg,transparent 40%,var(--ant3) 40% 47%,transparent 47%),
+      linear-gradient(28deg,transparent 60%,rgba(255,255,255,.04) 60% 64%,transparent 64%),
+      var(--ant)}
+  .harita-sema i{position:absolute;left:50%;top:43%;width:18px;height:18px;margin:-18px 0 0 -9px;border-radius:50% 50% 50% 0;background:var(--bakir);transform:rotate(-45deg)}
+  .harita-sema i::after{content:"";position:absolute;inset:5px;border-radius:50%;background:var(--ant)}
+  .harita-sema span{position:absolute;left:12px;bottom:10px;font-size:11px;color:var(--gri);letter-spacing:.08em;text-transform:uppercase}
+  .kart .btn{width:100%}
+  .kart .btn + .btn{margin-top:10px}
+
+  /* puan */
+  .puan{text-align:center;padding:84px 0}
+  .puan .sayi{font-family:var(--h);font-weight:600;font-size:clamp(96px,20vw,180px);line-height:.9;color:var(--bakir2)}
+  .puan .yildiz{font-size:22px;letter-spacing:6px;display:block;margin:14px 0 10px}
+  .puan p{color:#cfc8bf}
+  .puan .btn{margin-top:26px}
+
+  footer{border-top:1px solid var(--cizgi);padding:28px 0 32px;color:var(--gri);font-size:13px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+  .mbar{display:none}
+
+  @media (max-width:900px){
+    header nav{display:none}
+    .hero .wrap{grid-template-columns:1fr}
+    .sahne{display:none}
+    .hizmet{grid-template-columns:1fr}
+    .galeri{grid-template-columns:1fr 1fr}
+    .kutu.buyuk{grid-column:1/-1;grid-row:auto;min-height:260px}
+    .iki{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    .hero{padding:30px 0 44px}
+    .hero .lead{font-size:16px}
+    .butonlar .btn{width:100%}
+    section{padding:56px 0}
+    .kutu{min-height:170px}
+    .kutu svg{width:48px;height:48px}
+    .kart{padding:20px}
+    footer{padding-bottom:96px}
+    .mbar{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(28,29,31,.97);border-top:1px solid var(--cizgi);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+    .mbar .btn{height:48px;padding:0 12px;font-size:14px}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek" data-tr="Bu sayfa Adnan Kurt Barber's için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Adnan Kurt Barber's.">Bu sayfa Adnan Kurt Barber's için hazırlanmış bir örnek tasarımdır.</div>
+
+<header>
+  <a class="logo" href="#" aria-label="Adnan Kurt Barber's"><span class="direk" aria-hidden="true"></span><span>Adnan Kurt<small>Barber's</small></span></a>
+  <nav aria-label="Bölümler">
+    <a href="#hizmetler" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+    <a href="#galeri" data-tr="Galeri" data-en="Gallery">Galeri</a>
+    <a href="#ziyaret" data-tr="Saatler &amp; konum" data-en="Hours &amp; location">Saatler &amp; konum</a>
+  </nav>
+  <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+</header>
+<div class="ayrac" aria-hidden="true"></div>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="ust" data-tr="Karagümrük · Prof. Naci Şensoy Caddesi" data-en="Karagümrük · Prof. Naci Şensoy Street">Karagümrük · Prof. Naci Şensoy Caddesi</p>
+        <h1 data-tr="Karagümrük'te <em>klasik</em> berber" data-en="A <em>classic</em> barber in Karagümrük">Karagümrük'te <em>klasik</em> berber</h1>
+        <p class="lead" data-tr="Saç, sakal, ustura. Koltuğunuzu önceden ayırtın, beklemeden oturun." data-en="Hair, beard, straight razor. Reserve your chair ahead and skip the wait.">Saç, sakal, ustura. Koltuğunuzu önceden ayırtın, beklemeden oturun.</p>
+        <div class="butonlar">
+          <a class="btn wa" href="https://wa.me/905393993810?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg><span data-tr="WhatsApp'tan randevu al" data-en="Book on WhatsApp">WhatsApp'tan randevu al</span></a>
+          <a class="btn cerc" href="tel:+905393993810"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+        </div>
+        <div class="rozetler">
+          <a href="https://maps.google.com/?cid=7005549557654849777" target="_blank" rel="noopener"><span class="yildiz" aria-hidden="true">★★★★★</span><span data-tr="Google'da 4.8 puan · 16 yorum" data-en="4.8 on Google · 16 reviews">Google'da 4.8 puan · 16 yorum</span></a>
+          <span class="durum" id="durum"><span>Şu an açık</span></span>
+          <span><span data-tr="Bugün" data-en="Today">Bugün</span>&nbsp;<b id="bugunSaat">09:00 – 21:00</b></span>
+        </div>
+      </div>
+      <div class="sahne" aria-hidden="true">
+        <svg viewBox="0 0 120 420" fill="none">
+          <defs>
+            <clipPath id="cam"><rect x="30" y="70" width="60" height="280" rx="30"/></clipPath>
+            <pattern id="serit" width="60" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+              <rect width="60" height="44" fill="#242528"/>
+              <rect width="60" height="9" fill="#c8743f"/>
+              <rect y="22" width="60" height="3" fill="#e08a52" opacity=".6"/>
+            </pattern>
+          </defs>
+          <rect x="24" y="28" width="72" height="20" rx="4" stroke="#c8743f" stroke-width="1.5"/>
+          <path d="M44 28c0-10 32-10 32 0" stroke="#c8743f" stroke-width="1.5"/>
+          <rect x="30" y="48" width="60" height="18" stroke="#3b3d42"/>
+          <g clip-path="url(#cam)"><rect x="30" y="70" width="60" height="280" fill="url(#serit)"/></g>
+          <rect x="30" y="70" width="60" height="280" rx="30" stroke="#c8743f" stroke-width="1.5"/>
+          <path d="M42 90v240" stroke="#efe7dc" stroke-opacity=".12" stroke-width="4" stroke-linecap="round"/>
+          <rect x="30" y="354" width="60" height="18" stroke="#3b3d42"/>
+          <rect x="24" y="372" width="72" height="20" rx="4" stroke="#c8743f" stroke-width="1.5"/>
+          <circle cx="60" cy="404" r="8" stroke="#c8743f" stroke-width="1.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="ayrac" aria-hidden="true"></div>
+
+  <section id="hizmetler">
+    <div class="wrap">
+      <div class="bas">
+        <div>
+          <p class="ust" data-tr="Koltukta neler var" data-en="In the chair">Koltukta neler var</p>
+          <h2 data-tr="Hizmetler" data-en="Services">Hizmetler</h2>
+        </div>
+        <span class="etiket" data-tr="Örnek liste — sizinle güncellenecek" data-en="Sample list — to be updated with you">Örnek liste — sizinle güncellenecek</span>
+      </div>
+      <ul class="hizmet">
+        <li><span class="no">01</span><b data-tr="Saç kesimi" data-en="Haircut">Saç kesimi</b><span data-tr="Makas ya da makine, isteğinize göre" data-en="Scissors or clippers, as you like">Makas ya da makine, isteğinize göre</span></li>
+        <li><span class="no">02</span><b data-tr="Sakal tıraşı &amp; şekillendirme" data-en="Beard trim &amp; shaping">Sakal tıraşı &amp; şekillendirme</b><span data-tr="Hat düzeltme ve form" data-en="Line-up and shape">Hat düzeltme ve form</span></li>
+        <li><span class="no">03</span><b data-tr="Ustura tıraşı" data-en="Straight razor shave">Ustura tıraşı</b><span data-tr="Sıcak havlu ve köpükle" data-en="With hot towel and lather">Sıcak havlu ve köpükle</span></li>
+        <li><span class="no">04</span><b data-tr="Çocuk saç kesimi" data-en="Kids' haircut">Çocuk saç kesimi</b><span data-tr="Sabırla, acele etmeden" data-en="Patiently, without rushing">Sabırla, acele etmeden</span></li>
+        <li><span class="no">05</span><b data-tr="Saç yıkama &amp; fön" data-en="Wash &amp; blow-dry">Saç yıkama &amp; fön</b><span data-tr="Kesime ek ya da tek başına" data-en="With a cut or on its own">Kesime ek ya da tek başına</span></li>
+        <li><span class="no">06</span><b data-tr="Cilt bakımı &amp; maske" data-en="Facial care &amp; mask">Cilt bakımı &amp; maske</b><span data-tr="Temizlik ve rahatlatma" data-en="Cleansing and soothing">Temizlik ve rahatlatma</span></li>
+        <li><span class="no">07</span><b data-tr="Kaş &amp; kulak ağdası" data-en="Brow &amp; ear waxing">Kaş &amp; kulak ağdası</b><span data-tr="Tıraşın son dokunuşu" data-en="The finishing touch">Tıraşın son dokunuşu</span></li>
+        <li class="not" data-tr="Fiyat ve süre bilgisi için WhatsApp'tan yazabilirsiniz." data-en="Message us on WhatsApp for prices and timing.">Fiyat ve süre bilgisi için WhatsApp'tan yazabilirsiniz.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="ayrac ince" aria-hidden="true"></div>
+
+  <section class="koyu" id="galeri">
+    <div class="wrap">
+      <div class="bas">
+        <div>
+          <p class="ust" data-tr="Dükkândan kareler" data-en="From the shop">Dükkândan kareler</p>
+          <h2 data-tr="Galeri" data-en="Gallery">Galeri</h2>
+        </div>
+        <span class="etiket" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+      </div>
+      <div class="galeri">
+        <div class="kutu buyuk">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="18" cy="46" r="8"/><circle cx="18" cy="18" r="8"/><path d="M24 22l32 22M24 42l32-22"/><circle cx="32" cy="32" r="1.6" fill="currentColor"/></svg>
+          <div><p data-tr="Kesim anı" data-en="The cut">Kesim anı</p><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        </div>
+        <div class="kutu">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 40l30-22 6 4-30 22z"/><path d="M38 18l14-8 4 4-12 12"/><path d="M14 44l-4 8"/></svg>
+          <div><p data-tr="Ustura" data-en="Razor">Ustura</p><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        </div>
+        <div class="kutu">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="10" y="26" width="44" height="10" rx="2"/><path d="M14 36v12M19 36v12M24 36v12M29 36v12M34 36v12M39 36v12M44 36v12M49 36v12"/></svg>
+          <div><p data-tr="Sakal" data-en="Beard">Sakal</p><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        </div>
+        <div class="kutu">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M16 50h32M22 50V34h20v16"/><path d="M18 34h28l-2-12H20z"/><path d="M24 22v-8h16v8"/></svg>
+          <div><p data-tr="Koltuk" data-en="The chair">Koltuk</p><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        </div>
+        <div class="kutu">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 54h48M12 54V22h40v32"/><path d="M10 22l4-10h36l4 10"/><rect x="18" y="30" width="12" height="24"/><rect x="36" y="30" width="12" height="12"/></svg>
+          <div><p data-tr="Dükkân önü" data-en="Shopfront">Dükkân önü</p><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ayrac" aria-hidden="true"></div>
+
+  <section id="ziyaret">
+    <div class="wrap">
+      <div class="bas">
+        <div>
+          <p class="ust" data-tr="Saatler &amp; konum" data-en="Hours &amp; location">Saatler &amp; konum</p>
+          <h2 data-tr="Ne zaman, nerede" data-en="When &amp; where">Ne zaman, nerede</h2>
+        </div>
+      </div>
+      <div class="iki">
+        <div class="kart">
+          <h3 data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h3>
+          <table><tbody id="saatler"></tbody></table>
+        </div>
+        <div class="kart">
+          <h3 data-tr="Adres" data-en="Address">Adres</h3>
+          <p class="adres">Karagümrük Mh., Prof. Naci Şensoy Cd. No:32A<small>34091 Fatih / İstanbul</small></p>
+          <div class="harita-sema" aria-hidden="true"><i></i><span>Karagümrük</span></div>
+          <a class="btn wa" href="https://maps.google.com/?cid=7005549557654849777" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+          <a class="btn cerc" href="tel:+905393993810"><span>0539 399 38 10</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="koyu puan">
+    <div class="wrap">
+      <p class="ust" data-tr="Google puanı" data-en="Google rating">Google puanı</p>
+      <p class="sayi">4.8</p>
+      <span class="yildiz" aria-hidden="true">★★★★★</span>
+      <p data-tr="Google'da 4.8 puan · 16 yorum" data-en="4.8 on Google · 16 reviews">Google'da 4.8 puan · 16 yorum</p>
+      <a class="btn cerc" href="https://maps.google.com/?cid=7005549557654849777" target="_blank" rel="noopener"><span data-tr="Yorumları Google'da oku" data-en="Read the reviews on Google">Yorumları Google'da oku</span></a>
+    </div>
+  </section>
+</main>
+
+<div class="ayrac ince" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <span>Adnan Kurt Barber's · Karagümrük Mh., Prof. Naci Şensoy Cd. No:32A, 34091 Fatih / İstanbul</span>
+    <span data-tr="Bu sayfa Adnan Kurt Barber's için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Adnan Kurt Barber's.">Bu sayfa Adnan Kurt Barber's için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a class="btn cerc" href="tel:+905393993810"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="btn wa" href="https://wa.me/905393993810?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><span data-tr="Randevu al" data-en="Book now">Randevu al</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"09:00–21:00","Salı":"09:00–21:00","Çarşamba":"09:00–21:00","Perşembe":"09:00–21:00","Cuma":"09:00–17:00","Cumartesi":"09:00–21:00","Pazar":"Kapalı"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+
+  function aralik(g) {
+    const s = SAATLER[TR[g]];
+    if (!s || s === "Kapalı") return null;
+    const [a, b] = s.split("–").map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; });
+    return [a, b <= a ? b + 1440 : b];
+  }
+  function saatleriCiz() {
+    const simdi = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours() * 60 + simdi.getMinutes();
+    const yazi = g => { const s = SAATLER[TR[g]]; return s === "Kapalı" ? (dil === "tr" ? "Kapalı" : "Closed") : s.replace("–", " – "); };
+    const etk = dil === "tr" ? "bugün" : "today";
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g =>
+      `<tr class="${g === bugun ? "bugun" : ""}"><td data-b="${etk}">${(dil === "tr" ? TR : EN)[g]}</td><td>${yazi(g)}</td></tr>`).join("");
+    document.getElementById("bugunSaat").textContent = yazi(bugun);
+    const bu = aralik(bugun), dun = aralik((bugun + 6) % 7);
+    const acik = (bu && dk >= bu[0] && dk < bu[1]) || (dun && dun[1] > 1440 && dk < dun[1] - 1440);
+    const d = document.getElementById("durum");
+    d.classList.toggle("kapali", !acik);
+    d.querySelector("span").textContent = acik ? (dil === "tr" ? "Şu an açık" : "Open now") : (dil === "tr" ? "Şu an kapalı" : "Closed now");
+  }
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+</script>
+</body>
+</html>

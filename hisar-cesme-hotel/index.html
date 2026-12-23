@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hisar Çeşme Hotel · Fatih, İstanbul</title>
+<meta name="description" content="Hisar Çeşme Hotel: Muhsine Hatun Mh., Fındıkkıran Sk. No:29, Fatih / İstanbul. Tarihi yarımadada 7 odalı küçük otel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --tas:#e8dfcf;--tas2:#d9ccb4;--tas3:#c6b597;--mermer:#f6f2ea;
+    --ant:#272a29;--ant2:#3a3e3c;--gri:#6d6a62;
+    --yesil:#4f8a7b;--yesil2:#2f6658;--bakir:#a5683f;
+    --d:"Marcellus",Georgia,serif;
+    --b:"Alegreya Sans","Segoe UI",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--b);font-size:17px;line-height:1.6;background:var(--tas);color:var(--ant);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--yesil);outline-offset:3px}
+  h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.12;letter-spacing:.01em}
+  .etk{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--yesil2)}
+  .sar{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* taş duvar dokusu */
+  .duvar{background-color:var(--tas2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='80'%3E%3Cg fill='none' stroke='%23b3a184' stroke-width='1.4'%3E%3Cpath d='M0 .7H160M0 40H160M80 0v40M0 40v40M160 40v40'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.10'%3E%3Crect x='3' y='3' width='74' height='34'/%3E%3Crect x='43' y='43' width='74' height='34'/%3E%3C/g%3E%3C/svg%3E");background-size:160px 80px}
+
+  .ornek{background:var(--ant);color:#d8d2c4;text-align:center;font-size:13px;padding:7px 16px}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;max-width:1120px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo svg{width:34px;height:40px;flex:none}
+  .logo b{display:block;font-family:var(--d);font-weight:400;font-size:21px;letter-spacing:.04em;line-height:1}
+  .logo small{display:block;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gri);margin-top:4px}
+  header nav{display:flex;gap:26px;font-weight:500;font-size:15px}
+  header nav a:hover{color:var(--yesil2)}
+  #dil{border:1.5px solid var(--ant);padding:7px 14px;font-weight:700;font-size:13px;letter-spacing:.12em}
+  #dil:hover{background:var(--ant);color:var(--tas)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;font-weight:700;font-size:16px;border:1.5px solid var(--ant);transition:background .2s,color .2s}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn.wa{background:var(--yesil2);border-color:var(--yesil2);color:#fff}
+  .btn.wa:hover{background:var(--ant);border-color:var(--ant)}
+  .btn.ac:hover{background:var(--ant);color:var(--tas)}
+
+  /* hero */
+  .hero{position:relative;padding:40px 0 0}
+  .hero .sar{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+  .hero h1{font-size:clamp(36px,5.6vw,66px);margin:14px 0 20px;max-width:13ch}
+  .hero h1 em{font-style:normal;color:var(--yesil2)}
+  .hero .lead{font-size:19px;max-width:30em;color:var(--ant2)}
+  .eylem{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+  .puanrozet{display:inline-flex;align-items:center;gap:12px;padding:10px 16px 10px 12px;background:var(--mermer);border:1px solid var(--tas3);font-size:15px}
+  .puanrozet .y{color:var(--bakir);letter-spacing:2px;font-size:15px}
+  .puanrozet b{font-family:var(--d);font-weight:400;font-size:22px;line-height:1}
+  .cesme{width:100%;max-width:420px;justify-self:center;display:block}
+  .hero-alt{height:44px;margin-top:-1px;border-top:2px solid var(--ant)}
+
+  /* bilgi blokları */
+  .bloklar{padding:0 0 72px}
+  .bloklar ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:-22px;position:relative}
+  .bloklar li{background:var(--mermer);border:1px solid var(--tas3);box-shadow:0 3px 0 var(--tas3);padding:22px 20px;display:flex;flex-direction:column;gap:8px}
+  .bloklar li:nth-child(even){background:#efe8da}
+  .bloklar svg{width:28px;height:28px;stroke:var(--yesil2)}
+  .bloklar b{font-family:var(--d);font-weight:400;font-size:21px;line-height:1.2}
+  .bloklar span{font-size:15px;color:var(--gri)}
+  .not{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14.5px;color:var(--gri)}
+  .not svg{width:18px;height:18px;flex:none;margin-top:2px;stroke:var(--bakir)}
+
+  section{scroll-margin-top:16px}
+  .bas{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:32px}
+  .bas h2{font-size:clamp(30px,4vw,46px);margin-top:6px}
+  .ornek-et{display:inline-block;font-size:13px;font-weight:500;padding:5px 12px;border:1px dashed var(--bakir);color:var(--bakir);background:rgba(255,255,255,.35)}
+
+  /* odalar */
+  .odalar{background:var(--mermer);padding:80px 0;border-top:1px solid var(--tas3);border-bottom:1px solid var(--tas3)}
+  .oda-liste{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .oda{background:#fff;border:1px solid var(--tas2)}
+  .oda .gor{position:relative;aspect-ratio:4/3;background:var(--tas);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+  .oda .gor::before{content:"";position:absolute;left:18%;right:18%;top:14%;bottom:0;border:1.5px solid var(--tas3);border-bottom:0;border-radius:50% 50% 0 0 / 34% 34% 0 0;background:linear-gradient(#efe7d9,#e2d6c1)}
+  .oda .gor span{position:relative;margin-bottom:12px;font-size:12px;letter-spacing:.06em;color:var(--gri);background:rgba(246,242,234,.9);padding:3px 10px}
+  .oda .ic{padding:20px 22px 24px}
+  .oda h3{font-size:23px;margin-bottom:6px}
+  .oda p{font-size:15.5px;color:var(--gri)}
+  .oda .oz{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .oda .oz i{font-style:normal;font-size:13px;padding:3px 10px;background:var(--tas);color:var(--ant2)}
+  .oda.genis{grid-column:span 1}
+
+  /* konaklama bilgisi */
+  .konak{padding:80px 0}
+  .konak .sar{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+  .kutu{background:var(--ant);color:#ece6da;padding:36px 32px;position:relative}
+  .kutu::before{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.14);pointer-events:none}
+  .kutu .etk{color:#8fc1b3}
+  .kutu h2{font-size:clamp(28px,3.4vw,38px);margin:8px 0 22px;color:#fff}
+  .saatler{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid rgba(255,255,255,.18)}
+  .saatler div{padding:18px 10px 4px 0}
+  .saatler small{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#a8a294}
+  .saatler b{font-family:var(--d);font-weight:400;font-size:30px;color:#fff;line-height:1.3}
+  .teyit{margin-top:22px;font-size:14.5px;color:#c9c2b3;display:flex;gap:8px;align-items:flex-start}
+  .teyit::before{content:"";flex:none;width:8px;height:8px;margin-top:7px;background:var(--bakir);transform:rotate(45deg)}
+  .yakin{padding:36px 32px;border:1.5px solid var(--ant)}
+  .yakin h2{font-size:clamp(28px,3.4vw,38px);margin:8px 0 18px}
+  .yakin ul{list-style:none}
+  .yakin li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px dashed var(--tas3);font-size:18px}
+  .yakin li b{font-family:var(--d);font-weight:400;color:var(--yesil2);white-space:nowrap}
+  .yakin p{margin-top:16px;font-size:15px;color:var(--gri)}
+
+  /* galeri */
+  .galeri{padding:0 0 80px}
+  .kemerler{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .kemer{aspect-ratio:3/4;position:relative;background:var(--tas2);border-radius:999px 999px 0 0;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;border:1px solid var(--tas3)}
+  .kemer::before{content:"";position:absolute;inset:10px 10px 0;border:1px solid rgba(255,255,255,.5);border-bottom:0;border-radius:999px 999px 0 0}
+  .kemer span{position:relative;font-size:12px;color:var(--ant2);background:rgba(246,242,234,.85);padding:3px 10px;margin-bottom:14px;text-align:center}
+  .kemer em{position:absolute;top:44%;left:0;right:0;text-align:center;font-style:normal;font-family:var(--d);font-size:19px;color:var(--ant2)}
+
+  /* adres + puan */
+  .yer{background:var(--ant);color:#ece6da;padding:80px 0}
+  .yer .sar{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .yer .etk{color:#8fc1b3}
+  .adres{background:var(--mermer);color:var(--ant);padding:34px 30px;border-top:6px solid var(--yesil)}
+  .adres h2{font-size:clamp(28px,3.6vw,40px);margin:8px 0 14px}
+  .adres p{font-size:18px;margin-bottom:6px}
+  .adres .semt{color:var(--gri);font-size:15.5px}
+  .adres .eylem{margin:24px 0 0}
+  .adres .btn.yt{background:var(--ant);color:#fff}
+  .adres .btn.yt:hover{background:var(--yesil2);border-color:var(--yesil2)}
+  .gp{text-align:center}
+  .gp .sayi{font-family:var(--d);font-size:clamp(96px,14vw,150px);line-height:1;color:#fff}
+  .gp .y{color:#d29a6e;letter-spacing:6px;font-size:22px}
+  .gp p{margin:10px 0 22px;color:#c9c2b3}
+  .gp a{display:inline-block;border-bottom:1px solid #8fc1b3;color:#8fc1b3;padding-bottom:2px;font-weight:500}
+
+  footer{padding:36px 24px 40px;text-align:center;font-size:14px;color:var(--gri)}
+  footer b{display:block;font-family:var(--d);font-weight:400;font-size:20px;color:var(--ant);margin-bottom:6px}
+
+  .mbar{display:none}
+
+  @media (max-width:900px){
+    header nav{display:none}
+    .hero .sar{grid-template-columns:1fr;gap:8px}
+    .cesme{max-width:300px;order:-1;margin-bottom:-8px}
+    .bloklar ul{grid-template-columns:1fr 1fr}
+    .oda-liste{grid-template-columns:1fr 1fr}
+    .konak .sar,.yer .sar{grid-template-columns:1fr}
+    .kemerler{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:600px){
+    body{font-size:16.5px}
+    header{padding:14px 18px}
+    .logo b{font-size:19px}
+    .sar{padding:0 18px}
+    .hero{padding-top:20px}
+    .cesme{max-width:180px}
+    .hero .lead{font-size:17.5px}
+    .eylem .btn{flex:1 1 100%}
+    .bloklar li{padding:18px 14px}
+    .bloklar b{font-size:18px}
+    .oda-liste{grid-template-columns:1fr}
+    .odalar,.konak,.yer{padding:60px 0}
+    .kutu,.yakin{padding:28px 22px}
+    .saatler b{font-size:24px}
+    .adres{padding:28px 22px}
+    footer{padding-bottom:100px}
+    .mbar{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--ant);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+    .mbar a{display:flex;align-items:center;justify-content:center;height:46px;font-weight:700;font-size:14.5px;color:#ece6da;border:1px solid rgba(255,255,255,.2)}
+    .mbar a.wa{background:var(--yesil2);border-color:var(--yesil2);color:#fff}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek"><span data-tr="Bu sayfa Hisar Çeşme Hotel için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Hisar Çeşme Hotel.">Bu sayfa Hisar Çeşme Hotel için hazırlanmış bir örnek tasarımdır.</span></div>
+
+<div class="duvar">
+<header>
+  <a class="logo" href="#" aria-label="Hisar Çeşme Hotel">
+    <svg viewBox="0 0 34 40" fill="none" stroke="#272a29" stroke-width="1.6" aria-hidden="true"><path d="M2 39V14h30v25M2 14l4-6h22l4 6"/><path d="M9 39V24q8-11 16 0v15"/><path d="M15 30h4M17 30v3" stroke="#4f8a7b"/><path d="M7 4h20"/></svg>
+    <span><b>Hisar Çeşme</b><small>Hotel · Fatih</small></span>
+  </a>
+  <nav aria-label="Bölümler">
+    <a href="#odalar" data-tr="Odalar" data-en="Rooms">Odalar</a>
+    <a href="#konaklama" data-tr="Konaklama" data-en="Your stay">Konaklama</a>
+    <a href="#galeri" data-tr="Galeri" data-en="Gallery">Galeri</a>
+    <a href="#konum" data-tr="Konum" data-en="Location">Konum</a>
+  </nav>
+  <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+</header>
+
+<section class="hero">
+  <div class="sar">
+    <div>
+      <p class="etk" data-tr="Tarihi yarımada · Fatih · İstanbul" data-en="Historic peninsula · Fatih · Istanbul">Tarihi yarımada · Fatih · İstanbul</p>
+      <h1 data-tr="Eski İstanbul'un taş sokaklarında <em>yedi odalı</em> küçük bir otel" data-en="A small <em>seven-room</em> hotel in the stone streets of old Istanbul">Eski İstanbul'un taş sokaklarında <em>yedi odalı</em> küçük bir otel</h1>
+      <p class="lead" data-tr="Kapalıçarşı'ya ve Sultanahmet'e yürüyerek yaklaşık 15 dakika. Tarihleriniz için müsaitliği WhatsApp'tan sorun, size dönelim." data-en="About a 15-minute walk to the Grand Bazaar and Sultanahmet. Message us on WhatsApp with your dates and we'll get back to you about availability.">Kapalıçarşı'ya ve Sultanahmet'e yürüyerek yaklaşık 15 dakika. Tarihleriniz için müsaitliği WhatsApp'tan sorun, size dönelim.</p>
+      <div class="eylem">
+        <a class="btn wa" href="https://wa.me/905355698096?text=Merhaba%2C%20%C5%9Fu%20tarihler%20i%C3%A7in%20m%C3%BCsaitlik%20var%20m%C4%B1%3F%0AGiri%C5%9F%3A%20%0A%C3%87%C4%B1k%C4%B1%C5%9F%3A%20%0AKi%C5%9Fi%20say%C4%B1s%C4%B1%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span data-tr="WhatsApp'tan müsaitlik sor" data-en="Ask availability on WhatsApp">WhatsApp'tan müsaitlik sor</span></a>
+        <a class="btn ac" href="tel:+905355698096"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span data-tr="Ara: 0535 569 80 96" data-en="Call: +90 535 569 80 96">Ara: 0535 569 80 96</span></a>
+      </div>
+      <a class="puanrozet" href="https://www.google.com/maps/search/?api=1&amp;query=Hisar+%C3%87e%C5%9Fme+Hotel+F%C4%B1nd%C4%B1kk%C4%B1ran+Sk.+No%3A29+Fatih" target="_blank" rel="noopener"><b>4.8</b><span class="y" aria-hidden="true">★★★★★</span><span data-tr="Google'da 4.8 puan · 35 yorum" data-en="4.8 on Google · 35 reviews">Google'da 4.8 puan · 35 yorum</span></a>
+    </div>
+
+    <!-- mermer çeşme -->
+    <svg class="cesme" viewBox="0 0 320 380" aria-hidden="true">
+      <defs>
+        <linearGradient id="mm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf8f2"/><stop offset="1" stop-color="#ebe3d4"/></linearGradient>
+        <linearGradient id="su" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6aa392"/><stop offset="1" stop-color="#4f8a7b" stop-opacity=".2"/></linearGradient>
+      </defs>
+      <!-- saçak -->
+      <path d="M14 46h292l-14-22H28z" fill="#3a3e3c"/>
+      <path d="M22 46h276v8H22z" fill="#272a29"/>
+      <!-- gövde -->
+      <rect x="34" y="54" width="252" height="306" fill="url(#mm)" stroke="#272a29" stroke-width="2"/>
+      <g fill="none" stroke="#c6b597" stroke-width="1"><path d="M60 120c30 10 50-8 80 4M190 300c22-8 40 6 70-2M48 250c14 6 22 2 30 10"/></g>
+      <!-- kitabe -->
+      <rect x="70" y="68" width="180" height="40" fill="none" stroke="#272a29" stroke-width="1.5"/>
+      <rect x="76" y="74" width="168" height="28" fill="none" stroke="#a5683f" stroke-width="1"/>
+      <g stroke="#6d6a62" stroke-width="1.6" stroke-linecap="round"><path d="M92 84h40M144 84h24M180 84h48M100 93h56M168 93h52"/></g>
+      <!-- kemer -->
+      <path d="M78 352V214Q78 152 160 122Q242 152 242 214v138" fill="#e2d6c1" stroke="#272a29" stroke-width="2"/>
+      <path d="M94 352V218Q94 170 160 142Q226 170 226 218v134" fill="#d9ccb4" stroke="#a89878" stroke-width="1.2"/>
+      <!-- ayna taşı rozeti -->
+      <circle cx="160" cy="206" r="26" fill="#f6f2ea" stroke="#272a29" stroke-width="1.5"/>
+      <g fill="none" stroke="#4f8a7b" stroke-width="1.4"><path d="M160 184l6 14 15 2-11 10 3 15-13-7-13 7 3-15-11-10 15-2z"/></g>
+      <!-- lüle -->
+      <rect x="150" y="242" width="20" height="8" fill="#4f8a7b" stroke="#2f6658"/>
+      <path d="M156 250h8v10h-8z" fill="#4f8a7b" stroke="#2f6658"/>
+      <path d="M160 262v50" stroke="url(#su)" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- tekne -->
+      <path d="M96 312h128l-8 30H104z" fill="#f6f2ea" stroke="#272a29" stroke-width="1.6"/>
+      <path d="M118 320q42 8 84 0" fill="none" stroke="#6aa392" stroke-width="2"/>
+      <!-- sütunçeler -->
+      <g fill="#f6f2ea" stroke="#272a29" stroke-width="1.4"><rect x="46" y="200" width="20" height="152"/><rect x="254" y="200" width="20" height="152"/><rect x="42" y="192" width="28" height="10"/><rect x="250" y="192" width="28" height="10"/></g>
+      <!-- seki -->
+      <rect x="24" y="352" width="272" height="20" fill="#c6b597" stroke="#272a29" stroke-width="1.6"/>
+    </svg>
+  </div>
+  <div class="hero-alt"></div>
+</section>
+</div>
+
+<section class="bloklar">
+  <div class="sar">
+    <ul>
+      <li><svg viewBox="0 0 28 28" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M4 24V11h20v13M4 18h20M8 11V7h12v4"/></svg><b data-tr="7 oda" data-en="7 rooms">7 oda</b><span data-tr="Küçük ve samimi bir otel" data-en="A small, friendly hotel">Küçük ve samimi bir otel</span></li>
+      <li><svg viewBox="0 0 28 28" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M14 3v22M5 8l18 12M23 8L5 20M11 5l3 3 3-3M11 23l3-3 3 3"/></svg><b data-tr="Klimalı odalar" data-en="Air-conditioned">Klimalı odalar</b><span data-tr="Yaz kış konfor" data-en="Comfortable all year">Yaz kış konfor</span></li>
+      <li><svg viewBox="0 0 28 28" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M3 11a16 16 0 0 1 22 0M7 15a10 10 0 0 1 14 0M11 19a4 4 0 0 1 6 0"/><circle cx="14" cy="22.5" r="1.2"/></svg><b data-tr="Ücretsiz Wi-Fi" data-en="Free Wi-Fi">Ücretsiz Wi-Fi</b><span data-tr="Tüm misafirler için" data-en="For all guests">Tüm misafirler için</span></li>
+      <li><svg viewBox="0 0 28 28" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="14" cy="14" r="10"/><path d="M14 8v6l4 3"/></svg><b data-tr="24 saat resepsiyon" data-en="24-hour reception">24 saat resepsiyon</b><span data-tr="Geç saatte gelseniz de" data-en="Even if you arrive late">Geç saatte gelseniz de</span></li>
+    </ul>
+    <p class="not"><svg viewBox="0 0 18 18" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="9" cy="9" r="7.5"/><path d="M9 8v5M9 5.2v.1"/></svg><span data-tr="Tarihi binamızda asansör bulunmuyor; odalara merdivenle çıkılıyor." data-en="Our historic building has no lift; rooms are reached by stairs.">Tarihi binamızda asansör bulunmuyor; odalara merdivenle çıkılıyor.</span></p>
+  </div>
+</section>
+
+<section class="odalar" id="odalar">
+  <div class="sar">
+    <div class="bas">
+      <div><p class="etk" data-tr="Konaklama" data-en="Stay">Konaklama</p><h2 data-tr="Odalarımız" data-en="Our rooms">Odalarımız</h2></div>
+      <span class="ornek-et" data-tr="Örnek oda tipleri — sizinle güncellenecek" data-en="Sample room types — to be updated with you">Örnek oda tipleri — sizinle güncellenecek</span>
+    </div>
+    <div class="oda-liste">
+      <article class="oda"><div class="gor"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div><div class="ic"><h3 data-tr="Çift kişilik oda" data-en="Double room">Çift kişilik oda</h3><p data-tr="İki kişi için, çift kişilik yataklı oda." data-en="For two guests, with a double bed.">İki kişi için, çift kişilik yataklı oda.</p><div class="oz"><i data-tr="Klima" data-en="Air conditioning">Klima</i><i>Wi-Fi</i></div></div></article>
+      <article class="oda"><div class="gor"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div><div class="ic"><h3 data-tr="İki yataklı oda" data-en="Twin room">İki yataklı oda</h3><p data-tr="Arkadaşlar ve iş seyahatleri için iki ayrı yatak." data-en="Two separate beds, for friends or business trips.">Arkadaşlar ve iş seyahatleri için iki ayrı yatak.</p><div class="oz"><i data-tr="Klima" data-en="Air conditioning">Klima</i><i>Wi-Fi</i></div></div></article>
+      <article class="oda"><div class="gor"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div><div class="ic"><h3 data-tr="Üç kişilik / aile odası" data-en="Triple / family room">Üç kişilik / aile odası</h3><p data-tr="Aileler ve küçük gruplar için daha geniş oda." data-en="A larger room for families and small groups.">Aileler ve küçük gruplar için daha geniş oda.</p><div class="oz"><i data-tr="Klima" data-en="Air conditioning">Klima</i><i>Wi-Fi</i></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="konak" id="konaklama">
+  <div class="sar">
+    <div class="kutu">
+      <p class="etk" data-tr="Konaklama bilgisi" data-en="Stay details">Konaklama bilgisi</p>
+      <h2 data-tr="Giriş ve çıkış" data-en="Check-in &amp; check-out">Giriş ve çıkış</h2>
+      <div class="saatler">
+        <div><small data-tr="Giriş" data-en="Check-in">Giriş</small><b>14:00</b></div>
+        <div><small data-tr="Çıkış" data-en="Check-out">Çıkış</small><b>12:00</b></div>
+        <div><small data-tr="Resepsiyon" data-en="Reception">Resepsiyon</small><b data-tr="24 saat" data-en="24 h">24 saat</b></div>
+      </div>
+      <p class="teyit" data-tr="Giriş 14:00 · Çıkış 12:00 · 24 saat resepsiyon — sizinle teyit edilecek." data-en="Check-in 14:00 · Check-out 12:00 · 24-hour reception — to be confirmed with you.">Giriş 14:00 · Çıkış 12:00 · 24 saat resepsiyon — sizinle teyit edilecek.</p>
+    </div>
+    <div class="yakin">
+      <p class="etk" data-tr="Yürüme mesafesi" data-en="Walking distance">Yürüme mesafesi</p>
+      <h2 data-tr="Şehri yürüyerek gezin" data-en="Explore the city on foot">Şehri yürüyerek gezin</h2>
+      <ul>
+        <li><span data-tr="Kapalıçarşı" data-en="Grand Bazaar">Kapalıçarşı</span><b data-tr="~15 dk yürüme" data-en="~15 min walk">~15 dk yürüme</b></li>
+        <li><span>Sultanahmet</span><b data-tr="~15 dk yürüme" data-en="~15 min walk">~15 dk yürüme</b></li>
+      </ul>
+      <p data-tr="Otel, Kumkapı ile Laleli arasındaki Muhsine Hatun Mahallesi'nde, bir ara sokakta." data-en="The hotel is on a side street in the Muhsine Hatun quarter, between Kumkapı and Laleli.">Otel, Kumkapı ile Laleli arasındaki Muhsine Hatun Mahallesi'nde, bir ara sokakta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="galeri" id="galeri">
+  <div class="sar">
+    <div class="bas">
+      <div><p class="etk" data-tr="Galeri" data-en="Gallery">Galeri</p><h2 data-tr="Otelden kareler" data-en="Around the hotel">Otelden kareler</h2></div>
+      <span class="ornek-et" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+    </div>
+    <div class="kemerler">
+      <div class="kemer"><em data-tr="Giriş" data-en="Entrance">Giriş</em><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      <div class="kemer"><em data-tr="Odalar" data-en="Rooms">Odalar</em><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      <div class="kemer"><em data-tr="Resepsiyon" data-en="Reception">Resepsiyon</em><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      <div class="kemer"><em data-tr="Sokağımız" data-en="Our street">Sokağımız</em><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="yer" id="konum">
+  <div class="sar">
+    <div class="adres">
+      <p class="etk" data-tr="Adres" data-en="Address">Adres</p>
+      <h2>Fındıkkıran Sk. No:29</h2>
+      <p>Muhsine Hatun Mh., Fındıkkıran Sk. No:29<br>34130 Fatih / İstanbul</p>
+      <p class="semt" data-tr="Kumkapı / Laleli tarafı · Tarihi yarımada" data-en="Kumkapı / Laleli area · Historic peninsula">Kumkapı / Laleli tarafı · Tarihi yarımada</p>
+      <p class="semt"><a href="tel:+905355698096">0535 569 80 96</a></p>
+      <div class="eylem">
+        <a class="btn yt" href="https://www.google.com/maps/search/?api=1&amp;query=Hisar+%C3%87e%C5%9Fme+Hotel+F%C4%B1nd%C4%B1kk%C4%B1ran+Sk.+No%3A29+Fatih" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+        <a class="btn wa" href="https://wa.me/905355698096?text=Merhaba%2C%20%C5%9Fu%20tarihler%20i%C3%A7in%20m%C3%BCsaitlik%20var%20m%C4%B1%3F%0AGiri%C5%9F%3A%20%0A%C3%87%C4%B1k%C4%B1%C5%9F%3A%20%0AKi%C5%9Fi%20say%C4%B1s%C4%B1%3A%20" target="_blank" rel="noopener"><span data-tr="Müsaitlik sor" data-en="Ask availability">Müsaitlik sor</span></a>
+      </div>
+    </div>
+    <div class="gp">
+      <p class="etk" data-tr="Misafir puanı" data-en="Guest rating">Misafir puanı</p>
+      <p class="sayi">4.8</p>
+      <p class="y" aria-hidden="true">★★★★★</p>
+      <p data-tr="Google'da 4.8 puan · 35 yorum" data-en="4.8 on Google · 35 reviews">Google'da 4.8 puan · 35 yorum</p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Hisar+%C3%87e%C5%9Fme+Hotel+F%C4%B1nd%C4%B1kk%C4%B1ran+Sk.+No%3A29+Fatih" target="_blank" rel="noopener" data-tr="Yorumları Google'da okuyun" data-en="Read the reviews on Google">Yorumları Google'da okuyun</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>Hisar Çeşme Hotel</b>
+  <p>Muhsine Hatun Mh., Fındıkkıran Sk. No:29, 34130 Fatih / İstanbul · <a href="tel:+905355698096">0535 569 80 96</a></p>
+  <p data-tr="Bu sayfa Hisar Çeşme Hotel için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Hisar Çeşme Hotel.">Bu sayfa Hisar Çeşme Hotel için hazırlanmış bir örnek tasarımdır.</p>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a href="tel:+905355698096"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa" href="https://wa.me/905355698096?text=Merhaba%2C%20%C5%9Fu%20tarihler%20i%C3%A7in%20m%C3%BCsaitlik%20var%20m%C4%B1%3F%0AGiri%C5%9F%3A%20%0A%C3%87%C4%B1k%C4%B1%C5%9F%3A%20%0AKi%C5%9Fi%20say%C4%B1s%C4%B1%3A%20" target="_blank" rel="noopener"><span data-tr="Müsaitlik sor" data-en="Availability">Müsaitlik sor</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Hisar+%C3%87e%C5%9Fme+Hotel+F%C4%B1nd%C4%B1kk%C4%B1ran+Sk.+No%3A29+Fatih" target="_blank" rel="noopener"><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</nav>
+
+<script>
+  const TEL = "905355698096";
+  const MESAJ = {
+    tr: "Merhaba, şu tarihler için müsaitlik var mı?\nGiriş: \nÇıkış: \nKişi sayısı: ",
+    en: "Hello, do you have availability for these dates?\nCheck-in: \nCheck-out: \nGuests: "
+  };
+  let dil = "tr";
+  function waGuncelle() {
+    const url = "https://wa.me/" + TEL + "?text=" + encodeURIComponent(MESAJ[dil]);
+    document.querySelectorAll("a.wa").forEach(a => { a.href = url; });
+  }
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    waGuncelle();
+  });
+  waGuncelle();
+</script>
+</body>
+</html>

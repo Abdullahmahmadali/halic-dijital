@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Old City Pansiyon · Fatih, İstanbul</title>
+<meta name="description" content="Old City Pansiyon, Sarayiçi Sokak, Fatih. Mutfaklı ve balkonlu odalar; Kapalıçarşı ve Sultanahmet'e yürüyerek yaklaşık 10 dakika. Google'da 4.4 puan.">
+<meta name="theme-color" content="#1d4f91">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --badana:#fbfaf6; --kirec:#f1eee6; --beyaz:#ffffff;
+    --cini:#1d4f91; --cini2:#163d72; --cini-acik:#e4ecf7; --firuze:#2a9d9a; --mercan:#c8553d;
+    --yazi:#1c2433; --yazi2:#55607a; --cizgi:#dcd8cd;
+    --serif:"DM Serif Display",Georgia,serif;
+    --sans:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+    --kemer:999px 999px 18px 18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--badana);color:var(--yazi);font-family:var(--sans);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  svg{flex:none}
+  :focus-visible{outline:3px solid var(--firuze);outline-offset:3px;border-radius:10px}
+  .kap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .gizli{position:absolute;left:-9999px}
+  .gizli:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:30px}
+
+  .ornek{background:var(--cini);color:#fff;text-align:center;font-size:13px;padding:8px 16px}
+
+  /* çini bordür */
+  .bordur{height:22px;background:
+    radial-gradient(circle at 11px 11px,var(--mercan) 0 3px,transparent 3.5px),
+    radial-gradient(circle at 11px 11px,transparent 0 6px,var(--cini) 6.5px 8px,transparent 8.5px),
+    linear-gradient(var(--cini-acik),var(--cini-acik));
+    background-size:22px 22px;border-top:2px solid var(--cini);border-bottom:2px solid var(--cini)}
+
+  .ust{position:sticky;top:0;z-index:20;background:rgba(251,250,246,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--cizgi)}
+  .ust .kap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px}
+  .marka{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px;color:var(--cini2)}
+  .marka svg{width:30px;height:30px}
+  .ust nav{display:none;gap:24px;font-weight:700;font-size:14.5px;color:var(--yazi2)}
+  .ust nav a:hover{color:var(--cini)}
+  .dil{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:30px;border:1.5px solid var(--cini);background:#fff;color:var(--cini);font-weight:800;font-size:13px;cursor:pointer}
+  .dil:hover{background:var(--cini);color:#fff}
+  .dil svg{width:16px;height:16px}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 24px;border-radius:40px;font-weight:800;font-size:15.5px;transition:background .2s,transform .2s}
+  .btn svg{width:20px;height:20px}
+  .btn.wa{background:var(--cini);color:#fff;box-shadow:0 8px 20px rgba(29,79,145,.25)}
+  .btn.wa:hover{background:var(--cini2)}
+  .btn.bos{background:#fff;color:var(--cini);border:1.5px solid var(--cini)}
+  .btn.bos:hover{background:var(--cini-acik)}
+
+  /* kahraman */
+  .kahraman{padding:34px 0 50px}
+  .kahraman .kap{display:grid;gap:34px;align-items:center}
+  .ust-not{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--firuze)}
+  .ust-not::before{content:"";width:22px;height:2px;background:var(--firuze)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,10.5vw,68px);line-height:1.04;margin:12px 0 0;color:var(--cini2);letter-spacing:-.01em}
+  h1 em{color:var(--mercan)}
+  .giris{font-size:18px;color:var(--yazi2);margin:16px 0 0;max-width:520px}
+  .eylem{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .eylem .btn{flex:1 1 220px}
+  .puan{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:15px;color:var(--yazi2)}
+  .puan b{font-family:var(--serif);font-size:30px;color:var(--cini2);font-weight:400;line-height:1}
+  .puan .y{color:#e0a326;letter-spacing:1px}
+  .pencere{position:relative;max-width:440px;width:100%;margin:0 auto}
+  .pencere svg{width:100%;height:auto;display:block}
+  .pencere .not{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);white-space:nowrap;background:rgba(255,255,255,.92);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:700;color:var(--yazi2)}
+
+  /* bilgi şeridi */
+  .serit{background:var(--kirec);padding:26px 0}
+  .serit ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .serit li{display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:14px;border:1px solid var(--cizgi)}
+  .serit li svg{width:30px;height:30px;color:var(--cini)}
+  .serit b{display:block;font-size:15.5px;line-height:1.25}
+  .serit small{color:var(--yazi2);font-size:13px}
+
+  .bolum{padding:62px 0}
+  .bas{max-width:640px;margin-bottom:30px}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,8vw,46px);line-height:1.08;margin:8px 0 0;color:var(--cini2)}
+  .alt-baslik{color:var(--yazi2);margin:10px 0 0;font-size:17px}
+  .etiket{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:5px 12px;border-radius:20px;background:#fff4e6;color:#8a4a12;border:1px dashed #d9a066;font-size:13px;font-weight:700}
+
+  /* giriş-çıkış */
+  .giris-cikis{display:grid;gap:16px;background:#fff;border:2px solid var(--cini);border-radius:24px;padding:24px 20px;position:relative}
+  .gc{display:flex;gap:14px;align-items:center}
+  .gc .ik{width:54px;height:54px;border-radius:50%;background:var(--cini-acik);display:grid;place-items:center;color:var(--cini)}
+  .gc .ik svg{width:26px;height:26px}
+  .gc small{display:block;font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--yazi2)}
+  .gc b{font-family:var(--serif);font-size:26px;font-weight:400;color:var(--cini2);line-height:1.15}
+  .giris-cikis .etiket{margin-top:2px;justify-self:start}
+
+  /* odalar - kemer kartlar */
+  .odalar{display:grid;gap:20px}
+  .oda{background:#fff;border-radius:var(--kemer);border:1px solid var(--cizgi);padding:12px 12px 22px;box-shadow:0 10px 26px rgba(28,36,51,.06)}
+  .oda .gorsel{border-radius:var(--kemer);aspect-ratio:4/3.4;background:var(--cini-acik);display:grid;place-items:center;position:relative;overflow:hidden}
+  .oda .gorsel svg{width:72%;height:auto}
+  .oda .gorsel span{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;background:rgba(255,255,255,.92);border-radius:20px;padding:3px 10px;font-size:11.5px;font-weight:700;color:var(--yazi2)}
+  .oda .ic{padding:18px 10px 0;text-align:center}
+  .oda .rozet{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mercan)}
+  .oda h3{font-family:var(--serif);font-weight:400;font-size:26px;margin:4px 0 6px;color:var(--cini2)}
+  .oda p{margin:0;color:var(--yazi2);font-size:15.5px}
+
+  /* yakın */
+  .mavi{background:var(--cini);color:#fff;position:relative}
+  .mavi h2{color:#fff}
+  .mavi .alt-baslik{color:rgba(255,255,255,.8)}
+  .yakin{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .yakin li{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+  .yakin li svg{width:34px;height:34px;color:#cfe0f5}
+  .yakin b{display:block;font-size:17.5px}
+  .yakin small{color:rgba(255,255,255,.72);font-size:14px}
+  .yakin .sure{margin-left:auto;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:#fff;color:var(--cini2);border-radius:20px;padding:5px 12px;font-weight:800;font-size:14px}
+  .yakin .sure svg{width:16px;height:16px;color:var(--cini)}
+
+  /* galeri */
+  .galeri{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .kutu{border-radius:var(--kemer);aspect-ratio:3/4;background:repeating-linear-gradient(45deg,var(--kirec) 0 12px,#f6f3ec 12px 24px);border:1px solid var(--cizgi);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:14px}
+  .kutu svg{width:30px;height:30px;color:var(--cini)}
+  .kutu b{font-size:15px}
+  .kutu small{font-size:11.5px;color:var(--yazi2);font-weight:700}
+
+  /* konum */
+  .konum{display:grid;gap:20px}
+  .adres-kart{background:#fff;border-radius:24px;border:1px solid var(--cizgi);padding:26px 22px;box-shadow:0 10px 26px rgba(28,36,51,.06)}
+  .satir{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--cizgi)}
+  .satir:last-of-type{border-bottom:0}
+  .satir .ik{width:44px;height:44px;border-radius:50%;background:var(--cini-acik);display:grid;place-items:center;color:var(--cini)}
+  .satir .ik svg{width:22px;height:22px}
+  .satir small{display:block;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--yazi2)}
+  .satir p{margin:2px 0 0;font-size:17px;font-weight:600}
+  .adres-kart .eylem{margin-top:18px}
+  .yorum{background:var(--cini-acik);border-radius:24px;padding:28px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .yorum .sayi{font-family:var(--serif);font-size:72px;line-height:1;color:var(--cini2)}
+  .yorum .y{color:#e0a326;font-size:22px;letter-spacing:3px}
+  .yorum p{margin:8px 0 18px;color:var(--yazi2)}
+
+  footer{background:var(--cini2);color:rgba(255,255,255,.82);padding:40px 0 120px}
+  footer .kap{display:grid;gap:22px}
+  footer .marka{color:#fff}
+  footer h3{margin:0 0 6px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#cfe0f5}
+  footer p{margin:0;font-size:15px}
+  footer .son-not{font-size:13px;border-top:1px solid rgba(255,255,255,.2);padding-top:18px;color:rgba(255,255,255,.7)}
+
+  .alt-bar{position:fixed;left:10px;right:10px;bottom:10px;z-index:30;display:grid;grid-template-columns:auto 1fr;gap:8px;padding:8px;background:rgba(255,255,255,.96);border-radius:40px;box-shadow:0 10px 30px rgba(28,36,51,.2)}
+  .alt-bar a{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:30px;font-weight:800;font-size:15px}
+  .alt-bar .ara{width:48px;border:1.5px solid var(--cini);color:var(--cini)}
+  .alt-bar .wa{background:var(--cini);color:#fff}
+  .alt-bar svg{width:20px;height:20px}
+
+  @media (min-width:700px){
+    .serit ul{grid-template-columns:repeat(4,1fr)}
+    .giris-cikis{grid-template-columns:1fr 1fr}
+    .giris-cikis .etiket{grid-column:1/-1}
+    .odalar{grid-template-columns:repeat(3,1fr)}
+    .galeri{grid-template-columns:repeat(4,1fr)}
+    footer .kap{grid-template-columns:2fr 1fr 1fr}
+    footer .son-not{grid-column:1/-1}
+  }
+  @media (min-width:940px){
+    .ust nav{display:flex}
+    .kahraman .kap{grid-template-columns:1.15fr 1fr}
+    .yakin-ic{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+    .konum{grid-template-columns:1.4fr 1fr}
+    .alt-bar{display:none}
+    footer{padding-bottom:40px}
+  }
+  @media (max-width:380px){ .yakin .sure{font-size:12.5px;padding:4px 9px} .serit li{padding:12px 10px} }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="gizli" href="#odalar" data-tr="İçeriğe geç" data-en="Skip to content">İçeriğe geç</a>
+<div class="ornek" data-tr="Bu sayfa Old City Pansiyon için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Old City Pansiyon.">Bu sayfa Old City Pansiyon için hazırlanmış bir örnek tasarımdır.</div>
+
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 29V15a11 11 0 0 1 22 0v14Z" fill="#1d4f91"/><path d="M10 29V16a6 6 0 0 1 12 0v13Z" fill="#fbfaf6"/><circle cx="16" cy="17" r="2.2" fill="#c8553d"/><path d="M3 29h26" stroke="#1d4f91" stroke-width="2"/></svg>Old City Pansiyon</a>
+    <nav aria-label="Bölümler">
+      <a href="#odalar" data-tr="Odalar" data-en="Rooms">Odalar</a>
+      <a href="#yakin" data-tr="Çevre" data-en="Nearby">Çevre</a>
+      <a href="#konum" data-tr="Konum" data-en="Location">Konum</a>
+    </nav>
+    <button class="dil" id="dil" type="button" aria-label="Dil değiştir / Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span id="dil-yaz">English</span></button>
+  </div>
+</header>
+
+<main>
+  <section class="kahraman">
+    <div class="kap">
+      <div>
+        <span class="ust-not" data-tr="Tarihi yarımada · Fatih" data-en="Historic Peninsula · Fatih">Tarihi yarımada · Fatih</span>
+        <h1 data-tr="Eski şehirde, &lt;em&gt;kendi mutfağınız&lt;/em&gt; ve balkonunuzla." data-en="Your own &lt;em&gt;kitchen&lt;/em&gt; and balcony in Istanbul's Old City.">Eski şehirde, <em>kendi mutfağınız</em> ve balkonunuzla.</h1>
+        <p class="giris" data-tr="Şehsuvar Bey Mahallesi'nde, Kumkapı tarafında küçük bir pansiyon. Kapalıçarşı ve Sultanahmet yürüyerek yaklaşık 10 dakika." data-en="A small guesthouse in the Şehsuvar Bey neighbourhood, on the Kumkapı side of the Old City. The Grand Bazaar and Sultanahmet are each about a 10-minute walk away.">Şehsuvar Bey Mahallesi'nde, Kumkapı tarafında küçük bir pansiyon. Kapalıçarşı ve Sultanahmet yürüyerek yaklaşık 10 dakika.</p>
+        <div class="eylem">
+          <a class="btn wa" href="https://wa.me/905558817163?text=Merhaba%2C%20%C5%9Fu%20tarihler%20i%C3%A7in%20m%C3%BCsaitlik%20var%20m%C4%B1%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Müsaitlik sor" data-en="Check availability">Müsaitlik sor</span></a>
+          <a class="btn bos" href="tel:+905558817163"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+        </div>
+        <a class="puan" href="#yorumlar"><b>4.4</b><span><span class="y" aria-hidden="true">★★★★☆</span><br><span data-tr="Google'da 4.4 puan · 102 yorum" data-en="4.4 on Google · 102 reviews">Google'da 4.4 puan · 102 yorum</span></span></a>
+      </div>
+      <div class="pencere" role="img" aria-label="Kemerli pencere çizimi / Illustration of an arched window">
+        <svg viewBox="0 0 400 460" aria-hidden="true">
+          <defs>
+            <pattern id="cini" width="40" height="40" patternUnits="userSpaceOnUse">
+              <rect width="40" height="40" fill="#e4ecf7"/>
+              <path d="M20 4c6 6 6 10 0 16-6-6-6-10 0-16ZM20 36c6-6 6-10 0-16-6 6-6 10 0 16ZM4 20c6-6 10-6 16 0-6 6-10 6-16 0ZM36 20c-6-6-10-6-16 0 6 6 10 6 16 0Z" fill="#1d4f91"/>
+              <circle cx="20" cy="20" r="3" fill="#c8553d"/>
+              <circle cx="0" cy="0" r="4" fill="#2a9d9a"/><circle cx="40" cy="0" r="4" fill="#2a9d9a"/><circle cx="0" cy="40" r="4" fill="#2a9d9a"/><circle cx="40" cy="40" r="4" fill="#2a9d9a"/>
+            </pattern>
+            <clipPath id="kemer"><path d="M70 440V190a130 130 0 0 1 260 0v250Z"/></clipPath>
+          </defs>
+          <path d="M40 450V188a160 160 0 0 1 320 0v262Z" fill="url(#cini)"/>
+          <path d="M40 450V188a160 160 0 0 1 320 0v262Z" fill="none" stroke="#1d4f91" stroke-width="4"/>
+          <g clip-path="url(#kemer)">
+            <rect x="60" y="40" width="280" height="420" fill="#cfe3f3"/>
+            <circle cx="262" cy="150" r="26" fill="#fff6d8"/>
+            <!-- silüet -->
+            <g fill="#8fb0d3">
+              <path d="M70 330h260v130H70Z"/>
+              <path d="M120 330c0-40 26-62 50-62s50 22 50 62Z"/>
+              <rect x="108" y="230" width="6" height="100"/><path d="M106 230l5-16 5 16Z"/>
+              <rect x="228" y="240" width="6" height="90"/><path d="M226 240l5-16 5 16Z"/>
+              <path d="M250 330c0-22 14-34 28-34s28 12 28 34Z"/>
+            </g>
+            <path d="M70 352h260" stroke="#6d93bd" stroke-width="2"/>
+            <!-- balkon -->
+            <rect x="60" y="384" width="280" height="10" fill="#1d4f91"/>
+            <g stroke="#1d4f91" stroke-width="4"><path d="M84 394v56M112 394v56M140 394v56M168 394v56M196 394v56M224 394v56M252 394v56M280 394v56M308 394v56"/></g>
+            <!-- saksı -->
+            <path d="M92 384l4-20h28l4 20Z" fill="#c8553d"/>
+            <g fill="#2a9d9a"><circle cx="102" cy="356" r="9"/><circle cx="116" cy="352" r="10"/><circle cx="110" cy="342" r="8"/></g>
+          </g>
+          <path d="M70 440V190a130 130 0 0 1 260 0v250" fill="none" stroke="#fff" stroke-width="10"/>
+          <path d="M200 60v380" stroke="#fff" stroke-width="6"/>
+          <rect x="20" y="440" width="360" height="16" rx="4" fill="#163d72"/>
+        </svg>
+        <span class="not" data-tr="Çizim · fotoğrafınız eklenecek" data-en="Illustration · your photo goes here">Çizim · fotoğrafınız eklenecek</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="bordur" aria-hidden="true"></div>
+
+  <section class="serit" aria-label="Öne çıkanlar / Highlights">
+    <div class="kap">
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-6h6v6"/></svg><span><b data-tr="4 birim" data-en="4 units">4 birim</b><small data-tr="Küçük bir pansiyon" data-en="A small guesthouse">Küçük bir pansiyon</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M8 6h.01M11 6h.01"/><circle cx="12" cy="15" r="3"/></svg><span><b data-tr="Mutfak" data-en="Kitchen">Mutfak</b><small data-tr="Odalarda" data-en="In the rooms">Odalarda</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 13V8a6 6 0 0 1 12 0v5"/><path d="M3 13h18M5 13v8M9 13v8M13 13v8M17 13v8M21 13v8"/></svg><span><b data-tr="Balkon" data-en="Balcony">Balkon</b><small data-tr="Odalarda" data-en="In the rooms">Odalarda</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M13 7l-3 6 3 3v5M10 13l-3 2M13 10l4 2M13 16l-3 5"/></svg><span><b data-tr="~10 dk yürüme" data-en="~10 min walk">~10 dk yürüme</b><small data-tr="Kapalıçarşı · Sultanahmet" data-en="Grand Bazaar · Sultanahmet">Kapalıçarşı · Sultanahmet</small></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bolum" id="giris">
+    <div class="kap">
+      <div class="bas">
+        <h2 data-tr="Giriş ve çıkış" data-en="Check-in &amp; check-out">Giriş ve çıkış</h2>
+        <p class="alt-baslik" data-tr="Varış saatinizi WhatsApp'tan önceden yazmanız yeterli." data-en="Just send us your arrival time on WhatsApp in advance.">Varış saatinizi WhatsApp'tan önceden yazmanız yeterli.</p>
+      </div>
+      <div class="giris-cikis">
+        <div class="gc"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5M15 12H3"/></svg></span><div><small data-tr="Giriş" data-en="Check-in">Giriş</small><b data-tr="14:00'ten itibaren" data-en="From 14:00">14:00'ten itibaren</b></div></div>
+        <div class="gc"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg></span><div><small data-tr="Çıkış" data-en="Check-out">Çıkış</small><b data-tr="12:30'a kadar" data-en="Until 12:30">12:30'a kadar</b></div></div>
+        <span class="etiket" data-tr="Saatler sizinle teyit edilecek" data-en="Times to be confirmed with you">Saatler sizinle teyit edilecek</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="odalar" style="padding-top:10px">
+    <div class="kap">
+      <div class="bas">
+        <h2 data-tr="Odalar" data-en="Rooms">Odalar</h2>
+        <p class="alt-baslik" data-tr="Mutfaklı ve balkonlu, kendi düzeninizi kurabileceğiniz odalar." data-en="Rooms with a kitchen and a balcony, so you can settle in at your own pace.">Mutfaklı ve balkonlu, kendi düzeninizi kurabileceğiniz odalar.</p>
+        <span class="etiket" data-tr="Örnek — oda tipleri sizinle güncellenecek" data-en="Sample — room types to be updated with you">Örnek — oda tipleri sizinle güncellenecek</span>
+      </div>
+      <div class="odalar">
+        <article class="oda">
+          <div class="gorsel"><svg viewBox="0 0 160 110" fill="none" aria-hidden="true"><rect x="20" y="50" width="120" height="34" rx="6" fill="#fff" stroke="#1d4f91" stroke-width="2.5"/><rect x="20" y="34" width="120" height="22" rx="6" fill="#1d4f91"/><rect x="34" y="44" width="38" height="14" rx="6" fill="#fff"/><rect x="88" y="44" width="38" height="14" rx="6" fill="#fff"/><path d="M24 84v12M136 84v12" stroke="#1d4f91" stroke-width="3"/><path d="M20 70h120" stroke="#c8553d" stroke-width="2.5"/></svg><span data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</span></div>
+          <div class="ic"><span class="rozet" data-tr="Örnek" data-en="Sample">Örnek</span><h3 data-tr="İki kişilik oda" data-en="Double room">İki kişilik oda</h3><p data-tr="Mutfak ve balkon" data-en="Kitchen and balcony">Mutfak ve balkon</p></div>
+        </article>
+        <article class="oda">
+          <div class="gorsel"><svg viewBox="0 0 160 110" fill="none" aria-hidden="true"><rect x="10" y="56" width="80" height="28" rx="6" fill="#fff" stroke="#1d4f91" stroke-width="2.5"/><rect x="10" y="42" width="80" height="18" rx="6" fill="#1d4f91"/><rect x="20" y="50" width="26" height="12" rx="5" fill="#fff"/><rect x="54" y="50" width="26" height="12" rx="5" fill="#fff"/><rect x="100" y="62" width="50" height="22" rx="6" fill="#fff" stroke="#1d4f91" stroke-width="2.5"/><rect x="100" y="50" width="50" height="16" rx="6" fill="#2a9d9a"/><rect x="110" y="56" width="30" height="10" rx="5" fill="#fff"/><path d="M14 84v12M86 84v12M104 84v12M146 84v12" stroke="#1d4f91" stroke-width="3"/></svg><span data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</span></div>
+          <div class="ic"><span class="rozet" data-tr="Örnek" data-en="Sample">Örnek</span><h3 data-tr="Aile odası" data-en="Family room">Aile odası</h3><p data-tr="Mutfak ve balkon" data-en="Kitchen and balcony">Mutfak ve balkon</p></div>
+        </article>
+        <article class="oda">
+          <div class="gorsel"><svg viewBox="0 0 160 110" fill="none" aria-hidden="true"><rect x="22" y="30" width="56" height="66" rx="4" fill="#fff" stroke="#1d4f91" stroke-width="2.5"/><path d="M22 52h56" stroke="#1d4f91" stroke-width="2.5"/><circle cx="38" cy="41" r="5" stroke="#1d4f91" stroke-width="2.5"/><circle cx="60" cy="41" r="5" stroke="#1d4f91" stroke-width="2.5"/><path d="M34 70h32" stroke="#c8553d" stroke-width="2.5"/><path d="M96 26v70" stroke="#1d4f91" stroke-width="2.5"/><path d="M96 26a20 20 0 0 1 40 0v70" stroke="#1d4f91" stroke-width="2.5"/><path d="M92 74h48" stroke="#1d4f91" stroke-width="2.5"/><path d="M100 74v22M110 74v22M120 74v22M130 74v22" stroke="#1d4f91" stroke-width="2"/><circle cx="116" cy="44" r="6" fill="#2a9d9a"/></svg><span data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</span></div>
+          <div class="ic"><span class="rozet" data-tr="Örnek" data-en="Sample">Örnek</span><h3 data-tr="Üç kişilik oda" data-en="Triple room">Üç kişilik oda</h3><p data-tr="Mutfak ve balkon" data-en="Kitchen and balcony">Mutfak ve balkon</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum mavi" id="yakin">
+    <div class="kap yakin-ic">
+      <div class="bas">
+        <h2 data-tr="Yakındaki yerler" data-en="What's nearby">Yakındaki yerler</h2>
+        <p class="alt-baslik" data-tr="Tarihi yarımadanın içindesiniz; birçok yere yürüyerek gidebilirsiniz." data-en="You're right inside the Historic Peninsula, with many sights within walking distance.">Tarihi yarımadanın içindesiniz; birçok yere yürüyerek gidebilirsiniz.</p>
+      </div>
+      <ul class="yakin">
+        <li><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 32V16h28v16"/><path d="M4 16c0-6 6-10 14-10s14 4 14 10"/><path d="M10 32v-8a4 4 0 0 1 8 0v8M18 32v-8a4 4 0 0 1 8 0v8"/></svg><div><b data-tr="Kapalıçarşı" data-en="Grand Bazaar">Kapalıçarşı</b><small data-tr="Tarihi çarşı" data-en="Historic covered market">Tarihi çarşı</small></div><span class="sure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M13 7l-3 6 3 3v5M10 13l-3 2M13 10l4 2"/></svg><span data-tr="~10 dk" data-en="~10 min">~10 dk</span></span></li>
+        <li><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 32V20a10 10 0 0 1 20 0v12"/><path d="M6 32h24"/><path d="M18 10V6M17 6h2"/><path d="M3 32V12M33 32V12M2 12l1-4 1 4M32 12l1-4 1 4"/></svg><div><b>Sultanahmet</b><small data-tr="Sultanahmet Meydanı ve çevresi" data-en="Sultanahmet Square and around">Sultanahmet Meydanı ve çevresi</small></div><span class="sure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M13 7l-3 6 3 3v5M10 13l-3 2M13 10l4 2"/></svg><span data-tr="~10 dk" data-en="~10 min">~10 dk</span></span></li>
+        <li><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 24c4 3 8 3 12 0s8-3 12 0 5 2 6 1"/><path d="M3 30c4 3 8 3 12 0s8-3 12 0 5 2 6 1"/><path d="M10 18h16l-3-8H13Z"/></svg><div><b>Kumkapı</b><small data-tr="Mahallenin hemen yanı, sahil tarafı" data-en="Right next door, towards the shore">Mahallenin hemen yanı, sahil tarafı</small></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bolum" id="galeri">
+    <div class="kap">
+      <div class="bas">
+        <h2 data-tr="Fotoğraflar" data-en="Photos">Fotoğraflar</h2>
+        <span class="etiket" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+      </div>
+      <div class="galeri">
+        <div class="kutu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><b data-tr="Oda" data-en="Room">Oda</b><small data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</small></div>
+        <div class="kutu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><b data-tr="Mutfak" data-en="Kitchen">Mutfak</b><small data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</small></div>
+        <div class="kutu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><b data-tr="Balkon" data-en="Balcony">Balkon</b><small data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</small></div>
+        <div class="kutu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><b data-tr="Bina ve sokak" data-en="Building &amp; street">Bina ve sokak</b><small data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="konum" style="background:var(--kirec)">
+    <div class="kap">
+      <div class="bas"><h2 data-tr="Konum ve iletişim" data-en="Location &amp; contact">Konum ve iletişim</h2></div>
+      <div class="konum">
+        <div class="adres-kart">
+          <div class="satir"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small data-tr="Adres" data-en="Address">Adres</small><p>Şehsuvar Bey Mh., Sarayiçi Sk. No:35<br>34126 Fatih / İstanbul</p></div></div>
+          <div class="satir"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><div><small data-tr="Telefon · WhatsApp" data-en="Phone · WhatsApp">Telefon · WhatsApp</small><p><a href="tel:+905558817163">+90 555 881 71 63</a></p></div></div>
+          <div class="eylem">
+            <a class="btn wa" href="https://www.google.com/maps/search/?api=1&amp;query=Old+City+Pansiyon+Saray%C4%B1i%C3%A7i+Sk.+No%3A35+Fatih" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+            <a class="btn bos" href="https://wa.me/905558817163?text=Merhaba%2C%20%C5%9Fu%20tarihler%20i%C3%A7in%20m%C3%BCsaitlik%20var%20m%C4%B1%3F" target="_blank" rel="noopener"><span data-tr="Müsaitlik sor" data-en="Check availability">Müsaitlik sor</span></a>
+          </div>
+        </div>
+        <div class="yorum" id="yorumlar">
+          <div class="sayi">4.4</div>
+          <div class="y" aria-label="5 üzerinden 4.4">★★★★☆</div>
+          <p data-tr="Google'da 102 yorum. Misafirlerin yazdıklarını Google'da okuyabilirsiniz." data-en="102 reviews on Google. You can read what guests have written there.">Google'da 102 yorum. Misafirlerin yazdıklarını Google'da okuyabilirsiniz.</p>
+          <a class="btn bos" href="https://www.google.com/maps/search/?api=1&amp;query=Old+City+Pansiyon+Saray%C4%B1i%C3%A7i+Sk.+No%3A35+Fatih" target="_blank" rel="noopener"><span data-tr="Yorumları oku" data-en="Read the reviews">Yorumları oku</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="bordur" aria-hidden="true"></div>
+<footer>
+  <div class="kap">
+    <div>
+      <div class="marka"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 29V15a11 11 0 0 1 22 0v14Z" fill="#fff"/><path d="M10 29V16a6 6 0 0 1 12 0v13Z" fill="#163d72"/><circle cx="16" cy="17" r="2.2" fill="#c8553d"/></svg>Old City Pansiyon</div>
+      <p style="margin-top:8px" data-tr="Mutfaklı ve balkonlu odalar. Tarihi yarımada, Fatih." data-en="Rooms with kitchen and balcony. Historic Peninsula, Fatih.">Mutfaklı ve balkonlu odalar. Tarihi yarımada, Fatih.</p>
+    </div>
+    <div>
+      <h3 data-tr="Adres" data-en="Address">Adres</h3>
+      <p>Şehsuvar Bey Mh., Sarayiçi Sk. No:35<br>34126 Fatih / İstanbul</p>
+    </div>
+    <div>
+      <h3 data-tr="İletişim" data-en="Contact">İletişim</h3>
+      <p><a href="tel:+905558817163">+90 555 881 71 63</a><br><a href="https://wa.me/905558817163?text=Merhaba%2C%20%C5%9Fu%20tarihler%20i%C3%A7in%20m%C3%BCsaitlik%20var%20m%C4%B1%3F" target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <p class="son-not" data-tr="Bu sayfa Old City Pansiyon için hazırlanmış bir örnek tasarımdır. © Old City Pansiyon" data-en="This page is a sample design prepared for Old City Pansiyon. © Old City Pansiyon">Bu sayfa Old City Pansiyon için hazırlanmış bir örnek tasarımdır. © Old City Pansiyon</p>
+  </div>
+</footer>
+
+<nav class="alt-bar" aria-label="Hızlı işlemler / Quick actions">
+  <a class="ara" href="tel:+905558817163" aria-label="Ara / Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></a>
+  <a class="wa" href="https://wa.me/905558817163?text=Merhaba%2C%20%C5%9Fu%20tarihler%20i%C3%A7in%20m%C3%BCsaitlik%20var%20m%C4%B1%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="WhatsApp'tan müsaitlik sor" data-en="Ask availability on WhatsApp">WhatsApp'tan müsaitlik sor</span></a>
+</nav>
+
+<script>
+  let dil = "tr";
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil-yaz").textContent = dil === "tr" ? "English" : "Türkçe";
+  });
+</script>
+</body>
+</html>

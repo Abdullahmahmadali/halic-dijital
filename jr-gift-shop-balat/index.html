@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>J&amp;R Gift Shop Balat · Hediyelik eşya</title>
+<meta name="description" content="J&amp;R Gift Shop Balat: Ayvansaray Mh., Ayvansaray Kuyusu Sk. No:5 D:1, Fatih / İstanbul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--lacivert:#1F2F4A;--gece:#17233A;--hardal:#E0A82E;--hardal-koyu:#B98414;--krem:#FBF4E2;--kraft:#E6D6B1;--kirmizi:#C2452D;--yazi:#1B2434;--soluk:#5F6779}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Karla",system-ui,sans-serif;background:var(--krem);color:var(--yazi);font-size:16.5px;line-height:1.55;padding-bottom:70px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+svg{display:block}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05}
+.sar{width:min(1060px,100% - 36px);margin-inline:auto}
+
+.ornek{background:var(--hardal);color:var(--gece);font-size:12.5px;font-weight:700;text-align:center;padding:7px 12px}
+
+/* üst + kahraman */
+.gok{background:var(--lacivert);color:var(--krem);position:relative;overflow:hidden;background-image:repeating-linear-gradient(-45deg,transparent 0 22px,rgba(251,244,226,.025) 22px 23px)}
+.ust{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.marka{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"DM Serif Display",serif;font-size:20px}
+.marka .daire{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--hardal);box-shadow:inset 0 0 0 3px var(--lacivert),inset 0 0 0 4px var(--hardal);display:grid;place-items:center;font-size:15px;color:var(--hardal);flex:none}
+.marka small{display:block;font:500 11px "Karla",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#B9C2D4;margin-top:2px}
+#dil{font:700 13px "Karla",sans-serif;letter-spacing:.08em;color:var(--krem);background:none;border:1.5px dashed rgba(251,244,226,.6);border-radius:999px;padding:8px 14px;cursor:pointer}
+#dil:hover{background:var(--krem);color:var(--lacivert)}
+
+.kahraman{padding:26px 0 104px}
+.rota{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--hardal)}
+.rota i{flex:none;width:38px;border-top:2px dashed var(--hardal)}
+h1{font-size:clamp(42px,12vw,78px);margin:16px 0 16px}
+h1 em{color:var(--hardal)}
+.kahraman p.ac{color:#D5DBE8;max-width:29em;font-size:17.5px;margin-bottom:26px}
+.dugmeler{display:flex;flex-wrap:wrap;gap:10px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent}
+.bt svg{width:20px;height:20px;flex:none}
+.bt.sari{background:var(--hardal);color:var(--gece);flex:1 1 230px}
+.bt.sari:hover{background:#EDB944}
+.bt.bos{border-color:rgba(251,244,226,.55);color:var(--krem)}
+.bt.koyu{background:var(--lacivert);color:var(--krem)}
+.bt.cizgi{border-color:var(--lacivert);color:var(--lacivert)}
+.puan{margin-top:22px;display:inline-flex;align-items:center;gap:10px;font-size:15px;color:#D5DBE8;border-top:1px dashed rgba(251,244,226,.3);padding-top:16px}
+.puan b{font-family:"DM Serif Display",serif;font-size:26px;color:var(--hardal);line-height:1}
+
+/* pul */
+.pul{background:radial-gradient(circle,transparent 3.6px,var(--krem) 4.1px) -6px -6px/12px 12px round;padding:8px;filter:drop-shadow(0 8px 10px rgba(10,16,30,.28))}
+.pul>.ici{background:var(--krem);padding:7px;height:100%}
+.pul>.ici>.cer{border:1.5px solid var(--lacivert);height:100%}
+
+.sahne{position:relative;margin:44px auto 0;width:min(300px,82%)}
+.buyuk-pul{transform:rotate(-4deg)}
+.buyuk-pul svg{width:100%;height:auto}
+.damga{position:absolute;right:-12%;bottom:-13%;width:62%;transform:rotate(14deg);opacity:.93}
+.sahne small{position:absolute;left:0;right:0;bottom:-58px;text-align:center;font-size:12px;color:#B9C2D4;font-style:italic}
+
+/* ürün pulları */
+.bolum{padding:62px 0}
+.bas{margin-bottom:30px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+h2{font-size:clamp(32px,8vw,48px)}
+.bas p{color:var(--soluk);max-width:32em}
+.etk{display:inline-block;font-size:12.5px;font-weight:700;background:var(--krem);color:var(--kirmizi);border:1.5px solid var(--kirmizi);border-radius:4px;padding:5px 10px;transform:rotate(-1.5deg);letter-spacing:.02em}
+.koleksiyon{background:var(--kraft)}
+.pullar{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}
+.pullar .pul:nth-child(odd){transform:rotate(-1.4deg)}
+.pullar .pul:nth-child(even){transform:rotate(1.1deg)}
+.pullar .pul:nth-child(3n){transform:rotate(.4deg)}
+.kalem{display:flex;flex-direction:column;align-items:center;text-align:center;padding:14px 8px 12px;min-height:168px;position:relative}
+.kalem .sira{position:absolute;top:6px;right:8px;font-family:"DM Serif Display",serif;font-size:14px;color:var(--hardal-koyu)}
+.kalem svg{width:54px;height:54px;color:var(--lacivert);margin:8px 0 10px}
+.kalem h3{font-size:19px;line-height:1.1}
+.kalem p{font-size:13px;color:var(--soluk);margin-top:5px;line-height:1.35}
+.sor{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;border-top:2px dashed rgba(31,47,74,.45);padding-top:24px}
+.sor p{font-family:"DM Serif Display",serif;font-size:22px;flex:1 1 230px}
+
+/* kartpostal fotoğraf alanları */
+.kartlar{display:grid;gap:22px}
+.kart{background:#fff;border:1px solid #E3D9BF;padding:10px;box-shadow:0 10px 18px -12px rgba(23,35,58,.45);display:grid;grid-template-columns:1.2fr 1fr;gap:12px;min-height:170px}
+.kart:nth-child(1){transform:rotate(-1deg)}
+.kart:nth-child(2){transform:rotate(1.2deg)}
+.kart:nth-child(3){transform:rotate(-.6deg)}
+.kart .foto{background:repeating-linear-gradient(45deg,#DCE3EE 0 9px,#E6EBF3 9px 18px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:8px}
+.kart .foto svg{width:28px;height:28px;color:var(--lacivert)}
+.kart .foto span{font-size:11.5px;font-weight:700;background:#fff;padding:3px 7px;color:var(--lacivert);line-height:1.3}
+.kart .arka{border-left:1.5px solid #D5CDB7;padding-left:12px;display:flex;flex-direction:column;justify-content:space-between}
+.kart .arka i{align-self:flex-end;width:34px;height:42px;border:1.5px dashed var(--hardal-koyu)}
+.kart .arka b{font-family:"DM Serif Display",serif;font-weight:400;font-size:19px;line-height:1.15}
+.kart .arka u{display:block;height:1px;background:#D5CDB7;margin-top:9px}
+
+/* saatler: bilet */
+.gece{background:var(--lacivert);color:var(--krem)}
+.gece h2 em{color:var(--hardal)}
+.ikili{display:grid;gap:46px}
+.bilet{background:var(--krem);color:var(--yazi);border-radius:14px;padding:6px 20px 14px;position:relative;margin-top:22px}
+.bilet::before,.bilet::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--lacivert);margin-top:-11px}
+.bilet::before{left:-11px}.bilet::after{right:-11px}
+table.saat{width:100%;border-collapse:collapse}
+table.saat td{padding:11px 0;border-bottom:1.5px dashed #D5CDB7;font-size:16px}
+table.saat tr:last-child td{border-bottom:0}
+table.saat td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+table.saat tr.bugun td{color:var(--kirmizi)}
+table.saat tr.bugun td:first-child::after{content:attr(data-b);margin-left:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1.5px solid var(--kirmizi);border-radius:3px;padding:1px 5px;vertical-align:1px}
+.durum{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:700;font-size:14.5px}
+.durum i{width:9px;height:9px;border-radius:50%;background:#6FCF8E}
+.durum.kapali i{background:var(--kirmizi)}
+
+/* bagaj etiketi */
+.bagaj{position:relative;background:var(--hardal);color:var(--gece);padding:58px 22px 24px;clip-path:polygon(34px 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%,0 34px);margin-top:26px}
+.bagaj::before{content:"";position:absolute;left:50%;top:16px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--lacivert);box-shadow:0 0 0 5px rgba(23,35,58,.25)}
+.ip{display:block;width:2px;height:30px;margin:0 auto -42px;background:var(--krem);position:relative;z-index:2;opacity:.85}
+.bagaj small{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.bagaj address{font-style:normal;font-family:"DM Serif Display",serif;font-size:25px;line-height:1.2;margin:8px 0 14px;padding-bottom:14px;border-bottom:2px dashed rgba(23,35,58,.45)}
+.bagaj .tel{font-size:16px;margin-bottom:18px}
+.bagaj .tel a{font-weight:700}
+.bagaj .bt{flex:1 1 150px}
+
+.yorum{text-align:center;padding:56px 0}
+.yorum .halka{width:132px;height:132px;margin:0 auto 16px;border-radius:50%;border:2px solid var(--lacivert);box-shadow:inset 0 0 0 5px var(--krem),inset 0 0 0 6.5px var(--lacivert);display:grid;place-items:center;transform:rotate(-8deg)}
+.yorum .halka b{font-family:"DM Serif Display",serif;font-size:46px;line-height:1;font-weight:400}
+.yorum .halka span{display:block;font-size:11px;font-weight:700;letter-spacing:.2em}
+.yorum p{color:var(--soluk);max-width:27em;margin:0 auto 16px}
+.yorum a{font-weight:700;color:var(--lacivert)}
+
+footer{background:var(--gece);color:#B9C2D4;font-size:14.5px;padding:32px 0 26px}
+footer b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:22px;color:var(--krem);margin-bottom:8px}
+footer p+p{margin-top:6px}
+footer .not{margin-top:18px;padding-top:14px;border-top:1px dashed rgba(251,244,226,.25);font-size:12.5px}
+
+.alt{position:fixed;left:10px;right:10px;bottom:10px;z-index:30;display:flex;gap:6px;background:var(--gece);border-radius:999px;padding:6px;box-shadow:0 10px 24px rgba(10,16,30,.4)}
+.alt a{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14.5px;color:var(--krem)}
+.alt a svg{width:18px;height:18px;flex:none}
+.alt a.ana{flex:1.7;background:var(--hardal);color:var(--gece)}
+
+@media (min-width:780px){
+  body{padding-bottom:0}
+  .alt{display:none}
+  .kahraman .sar{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+  .kahraman{padding:44px 0 96px}
+  .sahne{margin-top:0;width:min(320px,90%)}
+  .bt.sari{flex:0 1 auto}
+  .pullar{grid-template-columns:repeat(4,1fr);gap:26px 22px}
+  .kartlar{grid-template-columns:repeat(3,1fr)}
+  .kart{grid-template-columns:1fr;grid-template-rows:170px auto}
+  .kart .arka{border-left:0;padding-left:0;flex-direction:row;align-items:flex-start;gap:10px}
+  .kart .arka i{order:2}
+  .kart .arka div{flex:1}
+  .ikili{grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  .bolum{padding:86px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="ornek" data-tr="Bu sayfa J&amp;amp;R Gift Shop Balat için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for J&amp;amp;R Gift Shop Balat.">Bu sayfa J&amp;R Gift Shop Balat için hazırlanmış bir örnek tasarımdır.</div>
+
+<div class="gok">
+  <header class="sar ust">
+    <a class="marka" href="#"><span class="daire" aria-hidden="true">J&amp;R</span><span>J&amp;R Gift Shop<small>Balat</small></span></a>
+    <button id="dil" type="button" aria-label="Dil değiştir / Change language">EN</button>
+  </header>
+
+  <section class="kahraman">
+    <div class="sar">
+      <div>
+        <span class="rota"><span data-tr="Ayvansaray" data-en="Ayvansaray">Ayvansaray</span><i></i><span data-tr="Balat" data-en="Balat">Balat</span></span>
+        <h1 data-tr="Balat&#x27;tan bir &lt;em&gt;hatıra,&lt;/em&gt; valize sığar." data-en="A &lt;em&gt;keepsake&lt;/em&gt; from Balat, sized for your suitcase.">Balat'tan bir <em>hatıra,</em> valize sığar.</h1>
+        <p class="ac" data-tr="Ayvansaray Kuyusu Sokağı&#x27;nda hediyelik eşya dükkânı. Her gün 09:00–18:00 arası açığız; sormak istediğiniz ürünü WhatsApp&#x27;tan yazabilirsiniz." data-en="A gift shop on Ayvansaray Kuyusu Street. Open every day 09:00–18:00; message us on WhatsApp about any item.">Ayvansaray Kuyusu Sokağı'nda hediyelik eşya dükkânı. Her gün 09:00–18:00 arası açığız; sormak istediğiniz ürünü WhatsApp'tan yazabilirsiniz.</p>
+        <div class="dugmeler">
+          <a class="bt sari" href="https://wa.me/905357270135?text=Merhaba%2C%20J%26R%20Gift%20Shop%20Balat%27taki%20%C3%BCr%C3%BCnler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.7.9c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg><span data-tr="WhatsApp&#x27;tan bilgi al" data-en="Ask us on WhatsApp">WhatsApp'tan bilgi al</span></a>
+          <a class="bt bos" href="tel:+905357270135"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+        </div>
+        <div class="puan"><b>5.0</b><span data-tr="Google&#x27;da 5.0 puan · 16 yorum" data-en="5.0 on Google · 16 reviews">Google'da 5.0 puan · 16 yorum</span></div>
+      </div>
+
+      <div class="sahne" role="img" aria-label="Posta pulu ve damga çizimi / Illustration of a postage stamp and postmark">
+        <div class="pul buyuk-pul"><div class="ici"><div class="cer">
+          <svg viewBox="0 0 220 270" aria-hidden="true">
+            <rect width="220" height="270" fill="#1F2F4A"/>
+            <circle cx="110" cy="112" r="74" fill="#2B4FA0"/>
+            <circle cx="110" cy="112" r="52" fill="#FBF4E2"/>
+            <circle cx="110" cy="112" r="33" fill="#6FB3E0"/>
+            <circle cx="110" cy="112" r="15" fill="#17233A"/>
+            <circle cx="104" cy="106" r="4" fill="#FBF4E2"/>
+            <path d="M110 22v-12" stroke="#E0A82E" stroke-width="3"/><circle cx="110" cy="9" r="5" fill="none" stroke="#E0A82E" stroke-width="3"/>
+            <path d="M20 214h180" stroke="#E0A82E" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <text x="110" y="246" text-anchor="middle" font-family="'DM Serif Display',Georgia,serif" font-size="27" fill="#FBF4E2" letter-spacing="5">BALAT</text>
+          </svg>
+        </div></div></div>
+        <svg class="damga" viewBox="0 0 200 130" fill="none" stroke="#E0A82E" aria-hidden="true">
+          <defs><path id="yay" d="M65 65m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs>
+          <circle cx="65" cy="65" r="58" stroke-width="2.5"/><circle cx="65" cy="65" r="34" stroke-width="1.5"/>
+          <text font-family="Karla,Arial,sans-serif" font-weight="700" font-size="11.5" letter-spacing="2.2" fill="#E0A82E" stroke="none"><textPath href="#yay" startOffset="2%">AYVANSARAY · BALAT · İSTANBUL ·</textPath></text>
+          <text x="65" y="72" text-anchor="middle" font-family="'DM Serif Display',Georgia,serif" font-size="21" fill="#E0A82E" stroke="none">J&amp;R</text>
+          <g stroke-width="2.5" stroke-linecap="round"><path d="M128 40c12-7 20 7 32 0s20 7 32 0"/><path d="M130 57c12-7 20 7 32 0s20 7 32 0"/><path d="M130 74c12-7 20 7 32 0s20 7 32 0"/><path d="M128 91c12-7 20 7 32 0s20 7 32 0"/></g>
+        </svg>
+        <small data-tr="Çizim temsilidir" data-en="Illustration only">Çizim temsilidir</small>
+      </div>
+    </div>
+  </section>
+</div>
+
+<main>
+<section class="bolum koleksiyon" id="urunler">
+  <div class="sar">
+    <div class="bas">
+      <span class="etk" data-tr="Örnek ürün listesi — sizinle güncellenecek" data-en="Sample product list — to be updated with you">Örnek ürün listesi — sizinle güncellenecek</span>
+      <h2 data-tr="Hatıra koleksiyonu" data-en="The keepsake collection">Hatıra koleksiyonu</h2>
+      <p data-tr="Küçük bir hatıradan sevdiklerinize götüreceğiniz hediyeye." data-en="From a small keepsake to a gift for someone back home.">Küçük bir hatıradan sevdiklerinize götüreceğiniz hediyeye.</p>
+    </div>
+    <div class="pullar">
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">1</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 8h8v16a4 4 0 0 0 8 0V8h8v16a12 12 0 0 1-24 0Z"/><path d="M12 15h8M28 15h8"/></svg><h3 data-tr="Magnet" data-en="Magnets">Magnet</h3><p data-tr="İstanbul ve Balat temalı" data-en="Istanbul and Balat themes">İstanbul ve Balat temalı</p></div></div></div>
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">2</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="24" cy="26" r="15"/><circle cx="24" cy="26" r="8"/><circle cx="24" cy="26" r="2.5" fill="currentColor"/><path d="M24 11V4"/></svg><h3 data-tr="Nazar boncuğu" data-en="Evil eye beads">Nazar boncuğu</h3><p data-tr="Farklı boylarda" data-en="In various sizes">Farklı boylarda</p></div></div></div>
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">3</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 20h36a18 18 0 0 1-36 0Z"/><path d="M17 38h14M12 27c5 3 8-3 12 0s8-3 12 0"/></svg><h3 data-tr="Seramik kâse" data-en="Ceramic bowls">Seramik kâse</h3><p data-tr="Desenli, renkli" data-en="Patterned and colourful">Desenli, renkli</p></div></div></div>
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">4</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="15" cy="15" r="8"/><path d="M21 21l19 19M32 32l5-5M27 27l4-4"/></svg><h3 data-tr="Anahtarlık" data-en="Keyrings">Anahtarlık</h3><p data-tr="Küçük ve hafif hatıralar" data-en="Small, light keepsakes">Küçük ve hafif hatıralar</p></div></div></div>
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">5</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="5" y="11" width="38" height="26"/><path d="M24 11v26M29 20h9M29 26h9"/><path d="M9 31l5-7 4 4 3-3"/></svg><h3 data-tr="Kartpostal" data-en="Postcards">Kartpostal</h3><p data-tr="Yazıp göndermek için" data-en="To write and send">Yazıp göndermek için</p></div></div></div>
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">6</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M11 20h20v6a10 10 0 0 1-20 0Z"/><path d="M31 22h4a4 4 0 0 1 0 8h-5M6 40h32M17 8c-2 3 2 4 0 7M24 8c-2 3 2 4 0 7"/></svg><h3 data-tr="Türk kahvesi fincan takımı" data-en="Turkish coffee cup sets">Türk kahvesi fincan takımı</h3><p data-tr="Kutulu setler" data-en="Boxed sets">Kutulu setler</p></div></div></div>
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">7</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 18h36v22H6Z"/><path d="M6 18l6-9h24l6 9"/><rect x="12" y="24" width="7" height="7"/><rect x="21" y="24" width="7" height="7"/><rect x="30" y="24" width="7" height="7"/></svg><h3 data-tr="Lokum kutusu" data-en="Turkish delight boxes">Lokum kutusu</h3><p data-tr="Hediyelik kutularda" data-en="In gift boxes">Hediyelik kutularda</p></div></div></div>
+      <div class="pul"><div class="ici"><div class="cer kalem"><span class="sira">8</span><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18h30l-3 24H12Z"/><path d="M17 18V12a7 7 0 0 1 14 0v6"/></svg><h3 data-tr="Bez çanta" data-en="Tote bags">Bez çanta</h3><p data-tr="Baskılı, katlanıp valize girer" data-en="Printed, folds into a suitcase">Baskılı, katlanıp valize girer</p></div></div></div>
+    </div>
+    <div class="sor">
+      <p data-tr="Aradığınız bir ürün mü var? Bize yazın." data-en="Looking for a particular item? Message us.">Aradığınız bir ürün mü var? Bize yazın.</p>
+      <a class="bt koyu" href="https://wa.me/905357270135?text=Merhaba%2C%20J%26R%20Gift%20Shop%20Balat%27taki%20%C3%BCr%C3%BCnler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><span data-tr="WhatsApp&#x27;tan sor" data-en="Ask on WhatsApp">WhatsApp'tan sor</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="fotograflar">
+  <div class="sar">
+    <div class="bas">
+      <h2 data-tr="Dükkândan kartpostallar" data-en="Postcards from the shop">Dükkândan kartpostallar</h2>
+    </div>
+    <div class="kartlar">
+      <div class="kart"><div class="foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.500" r="3.500"/><path d="M8 6l1.500-2h5L16 6"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div><div class="arka"><i></i><div><b data-tr="Vitrin" data-en="Shop window">Vitrin</b><u></u><u></u></div></div></div>
+      <div class="kart"><div class="foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.500" r="3.500"/><path d="M8 6l1.500-2h5L16 6"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div><div class="arka"><i></i><div><b data-tr="Raflar" data-en="Shelves">Raflar</b><u></u><u></u></div></div></div>
+      <div class="kart"><div class="foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.500" r="3.500"/><path d="M8 6l1.500-2h5L16 6"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div><div class="arka"><i></i><div><b data-tr="Ürünlerden seçmeler" data-en="A few of the items">Ürünlerden seçmeler</b><u></u><u></u></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bolum gece" id="saatler-bolum">
+  <div class="sar ikili">
+    <div>
+      <h2 data-tr="Haftanın &lt;em&gt;yedi günü&lt;/em&gt; açık" data-en="Open &lt;em&gt;seven days&lt;/em&gt; a week">Haftanın <em>yedi günü</em> açık</h2>
+      <div class="bilet"><table class="saat" id="saatler" aria-label="Çalışma saatleri / Opening hours"></table></div>
+      <span class="durum" id="durum"><i></i><span></span></span>
+    </div>
+    <div id="konum">
+      <h2 data-tr="Bizi &lt;em&gt;bulun&lt;/em&gt;" data-en="&lt;em&gt;Find&lt;/em&gt; us">Bizi <em>bulun</em></h2>
+      <span class="ip" aria-hidden="true"></span>
+      <div class="bagaj">
+        <small data-tr="Varış noktası" data-en="Destination">Varış noktası</small>
+        <address>Ayvansaray Mh., Ayvansaray Kuyusu Sk. No:5 D:1<br>34087 Fatih / İstanbul</address>
+        <p class="tel"><span data-tr="Telefon:" data-en="Phone:">Telefon:</span> <a href="tel:+905357270135">0535 727 01 35</a></p>
+        <div class="dugmeler">
+          <a class="bt koyu" href="https://maps.google.com/?cid=2878952207327359282" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+          <a class="bt cizgi" href="tel:+905357270135"><span data-tr="Ara" data-en="Call">Ara</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="yorum">
+  <div class="sar">
+    <div class="halka"><div><b>5.0</b><span>GOOGLE</span></div></div>
+    <p data-tr="Google&#x27;da 5.0 puan · 16 yorum. Ziyaretçilerin yazdıklarını Google&#x27;da okuyabilirsiniz." data-en="5.0 on Google · 16 reviews. You can read what visitors have written on Google.">Google'da 5.0 puan · 16 yorum. Ziyaretçilerin yazdıklarını Google'da okuyabilirsiniz.</p>
+    <a href="https://maps.google.com/?cid=2878952207327359282" target="_blank" rel="noopener" data-tr="Yorumları Google&#x27;da oku" data-en="Read the reviews on Google">Yorumları Google'da oku</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="sar">
+    <b>J&amp;R Gift Shop Balat</b>
+    <p>Ayvansaray Mh., Ayvansaray Kuyusu Sk. No:5 D:1, 34087 Fatih / İstanbul</p>
+    <p><a href="tel:+905357270135">0535 727 01 35</a> · <a href="https://wa.me/905357270135?text=Merhaba%2C%20J%26R%20Gift%20Shop%20Balat%27taki%20%C3%BCr%C3%BCnler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="not" data-tr="Bu sayfa J&amp;amp;R Gift Shop Balat için hazırlanmış bir örnek tasarımdır. Ürün listesi ve görseller temsilidir." data-en="This page is a sample design prepared for J&amp;amp;R Gift Shop Balat. The product list and visuals are placeholders.">Bu sayfa J&amp;R Gift Shop Balat için hazırlanmış bir örnek tasarımdır. Ürün listesi ve görseller temsilidir.</p>
+  </div>
+</footer>
+
+<nav class="alt" aria-label="Hızlı işlemler / Quick actions">
+  <a href="tel:+905357270135"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="ana" href="https://wa.me/905357270135?text=Merhaba%2C%20J%26R%20Gift%20Shop%20Balat%27taki%20%C3%BCr%C3%BCnler%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.7.9c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg><span data-tr="Bilgi al" data-en="Ask us">Bilgi al</span></a>
+  <a href="https://maps.google.com/?cid=2878952207327359282" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"09:00–18:00","Salı":"09:00–18:00","Çarşamba":"09:00–18:00","Perşembe":"09:00–18:00","Cuma":"09:00–18:00","Cumartesi":"09:00–18:00","Pazar":"09:00–18:00"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+
+  function aralik(gun) {
+    const s = SAATLER[TR[gun]];
+    if (!s || s === "Kapalı") return null;
+    const [a, b] = s.split("–").map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; });
+    return [a, b <= a ? b + 1440 : b];
+  }
+
+  function saatleriCiz() {
+    const simdi = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours() * 60 + simdi.getMinutes();
+    const yazi = g => { const s = SAATLER[TR[g]]; return (!s || s === "Kapalı") ? (dil === "tr" ? "Kapalı" : "Closed") : s.replace("–", " – "); };
+    const bugunYazi = dil === "tr" ? "Bugün" : "Today";
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g =>
+      `<tr class="${g === bugun ? "bugun" : ""}"><td data-b="${bugunYazi}">${(dil === "tr" ? TR : EN)[g]}</td><td>${yazi(g)}</td></tr>`
+    ).join("");
+    const bu = aralik(bugun);
+    const acik = !!bu && dk >= bu[0] && dk < bu[1];
+    const d = document.getElementById("durum");
+    d.classList.toggle("kapali", !acik);
+    d.querySelector("span").textContent = acik
+      ? (dil === "tr" ? "Şu an açık" : "Open now")
+      : (dil === "tr" ? "Şu an kapalı" : "Closed now");
+  }
+
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+</script>
+</body>
+</html>

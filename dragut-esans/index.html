@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Dragut Esans · Esans ve parfümeri, Balat</title>
+<meta name="description" content="Dragut Esans, Balat İsmailağa Sokağı'nda esans ve parfümeri dükkânı. Koku ve sipariş bilgisi için WhatsApp'tan yazın.">
+<meta name="theme-color" content="#0b2620">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gece:#0b2620; --zumrut:#103a30; --yosun:#17493c; --derin:#071a16;
+    --altin:#d2a24e; --amber:#e8bf73; --soluk:rgba(210,162,78,.38);
+    --fil:#f2e9d6; --fil2:#c9c3b0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:"Karla",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--fil);background:var(--gece);overflow-x:hidden}
+  h1,h2,h3,.mar{font-family:"Marcellus",Georgia,serif;font-weight:400}
+  a{color:inherit;text-decoration:none}
+  svg{display:block}
+  .sar{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  .ornek{background:var(--derin);color:var(--fil2);font-size:12.5px;letter-spacing:.05em;text-align:center;padding:8px 14px;border-bottom:1px solid var(--soluk)}
+
+  header{display:flex;align-items:center;justify-content:space-between;max-width:1000px;margin:0 auto;padding:18px 22px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:"Marcellus",serif;font-size:19px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+  .logo svg{width:14px;height:20px}
+  .logo small{font-family:"Karla",sans-serif;font-size:10.5px;letter-spacing:.34em;color:var(--fil2)}
+  .ust{display:flex;align-items:center;gap:22px}
+  .ust nav{display:none;gap:24px;font-size:14.5px;color:var(--fil2)}
+  .ust nav a:hover{color:var(--amber)}
+  #dil{font:700 12px "Karla",sans-serif;letter-spacing:.16em;color:var(--amber);background:none;border:1px solid var(--altin);border-radius:50%;width:40px;height:40px;cursor:pointer}
+
+  /* Kahraman: altın çerçeveli niş */
+  .hero{padding:6px 14px 0}
+  .cerceve{position:relative;max-width:1000px;margin:0 auto;border:1px solid var(--altin);border-radius:180px 180px 4px 4px;padding:58px 22px 0;text-align:center;background:radial-gradient(120% 70% at 50% 0%,var(--yosun) 0%,var(--zumrut) 45%,var(--gece) 100%);overflow:hidden}
+  .cerceve::before{content:"";position:absolute;inset:7px;border:1px solid var(--soluk);border-radius:174px 174px 2px 2px;pointer-events:none}
+  .kunye{font-size:11.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--altin)}
+  h1{font-size:clamp(40px,12.5vw,84px);line-height:1;letter-spacing:.02em;color:var(--fil);margin:18px 0 6px}
+  h1 span{display:block;font-size:.42em;letter-spacing:.42em;color:var(--amber);margin-top:12px;padding-left:.42em}
+  .damla-ayrac{width:120px;margin:20px auto 18px;color:var(--altin)}
+  .giris{max-width:27em;margin:0 auto;color:#ddd5c1}
+  .puan{display:inline-flex;align-items:center;gap:9px;margin-top:22px;font-size:15px;color:var(--fil);border-top:1px solid var(--soluk);border-bottom:1px solid var(--soluk);padding:9px 4px}
+  .puan svg{width:16px;height:16px;color:var(--amber)}
+  .puan b{font-family:"Marcellus",serif;font-weight:400;font-size:20px;color:var(--amber)}
+  .dugmeler{display:flex;flex-direction:column;gap:10px;margin:26px auto 0;max-width:380px;position:relative;z-index:1}
+  .dugme{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:40px;font-weight:700;font-size:15.5px;letter-spacing:.02em}
+  .dugme svg{width:20px;height:20px;flex:none}
+  .dugme.wa{background:linear-gradient(180deg,var(--amber),var(--altin));color:#1a1407}
+  .dugme.cizgi{border:1px solid var(--altin);color:var(--amber)}
+  .raf{margin:34px -22px 0}
+  .raf svg{width:100%;height:auto}
+
+  section{padding:72px 0 0}
+  .bas{text-align:center;margin-bottom:30px}
+  .bas .kunye{display:block;margin-bottom:10px}
+  h2{font-size:clamp(28px,8vw,42px);line-height:1.12;color:var(--fil)}
+  .etiket{display:inline-block;margin-top:14px;font-size:13px;color:var(--amber);border:1px dashed var(--altin);border-radius:30px;padding:5px 14px}
+
+  /* Koku listesi */
+  .kokular{list-style:none;border-top:1px solid var(--soluk)}
+  .kokular li{display:grid;grid-template-columns:34px 1fr;gap:4px 14px;align-items:start;padding:20px 2px;border-bottom:1px solid var(--soluk)}
+  .kokular svg{width:20px;height:28px;margin-top:3px;color:var(--altin);grid-row:span 2}
+  .kokular h3{font-size:22px;color:var(--fil);line-height:1.2}
+  .kokular p{font-size:15.5px;color:var(--fil2);line-height:1.45}
+
+  /* Nasıl sorulur */
+  .sor{margin-top:72px;background:var(--derin);border-top:1px solid var(--soluk);border-bottom:1px solid var(--soluk)}
+  .sor .sar{padding-top:56px;padding-bottom:60px}
+  .sorular{display:grid;gap:14px;margin-top:6px}
+  .balon{border:1px solid var(--soluk);border-radius:4px 22px 22px 22px;padding:16px 20px;font-family:"Marcellus",serif;font-size:19px;line-height:1.35;color:var(--fil);background:rgba(16,58,48,.5)}
+  .balon:nth-child(2){border-radius:22px 4px 22px 22px;margin-left:26px}
+  .balon:nth-child(3){margin-right:26px}
+  .sor .alt{text-align:center;color:var(--fil2);max-width:28em;margin:26px auto 0}
+  .sor .dugme{max-width:380px;margin:22px auto 0}
+
+  /* Galeri: nişler */
+  .nisler{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .nis{aspect-ratio:3/4;border:1px solid var(--altin);border-radius:200px 200px 3px 3px;background:linear-gradient(180deg,var(--yosun),var(--zumrut));display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 12px 16px;text-align:center;position:relative;overflow:hidden}
+  .nis::before{content:"";position:absolute;inset:6px;border:1px solid var(--soluk);border-radius:194px 194px 2px 2px}
+  .nis svg{width:42%;margin-bottom:auto;margin-top:34%;color:var(--amber);opacity:.85}
+  .nis b{font-family:"Marcellus",serif;font-weight:400;font-size:17px;color:var(--fil)}
+  .nis small{font-size:11.5px;line-height:1.3;color:var(--fil2);margin-top:3px}
+
+  /* Saat + konum */
+  .iki{display:grid;gap:16px}
+  .kutu{border:1px solid var(--altin);border-radius:4px;padding:30px 24px;position:relative;background:var(--zumrut);text-align:center}
+  .kutu::before{content:"";position:absolute;inset:6px;border:1px solid var(--soluk);border-radius:2px;pointer-events:none}
+  .kutu>*{position:relative}
+  .kutu h3{font-family:"Karla",sans-serif;font-weight:700;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--altin);margin-bottom:14px}
+  .kutu .buyuk{font-family:"Marcellus",serif;font-size:22px;line-height:1.3;color:var(--fil)}
+  .kutu .kucuk{color:var(--fil2);font-size:15.5px;margin-top:8px}
+  .kutu .dugme{margin-top:20px}
+  .kutu .saat-ikon{width:44px;height:44px;margin:0 auto 14px;color:var(--amber)}
+  .tel a{color:var(--amber);font-weight:700;border-bottom:1px solid var(--soluk)}
+
+  footer{margin-top:72px;padding:34px 22px 108px;text-align:center;font-size:13.5px;color:var(--fil2);border-top:1px solid var(--soluk)}
+  footer b{display:block;font-family:"Marcellus",serif;font-weight:400;font-size:17px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+  footer p+p{margin-top:8px}
+
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(7,26,22,.96);border-top:1px solid var(--altin)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;height:46px;border-radius:30px;font-weight:700;font-size:13.5px;color:var(--amber);border:1px solid var(--soluk)}
+  .mbar a.wa{background:linear-gradient(180deg,var(--amber),var(--altin));color:#1a1407;border:0}
+  .mbar svg{width:17px;height:17px}
+
+  @media (min-width:640px){
+    .dugmeler{flex-direction:row;max-width:none;justify-content:center}
+    .kokular{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;border-top:0}
+    .kokular li{border-top:1px solid var(--soluk);border-bottom:0}
+    .nisler{grid-template-columns:repeat(4,1fr)}
+    .sorular{grid-template-columns:repeat(3,1fr)}
+    .balon:nth-child(2),.balon:nth-child(3){margin:0}
+    .iki{grid-template-columns:1fr 1fr}
+  }
+  @media (min-width:900px){
+    body{font-size:18px}
+    .ust nav{display:flex}
+    .cerceve{padding-top:84px;border-radius:420px 420px 4px 4px}
+    .cerceve::before{border-radius:414px 414px 2px 2px}
+    .raf{margin:44px 0 0}
+    .mbar{display:none}
+    footer{padding-bottom:44px}
+    section{padding-top:100px}
+    .sor{margin-top:100px}
+    .kutu{padding:44px 34px}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek" data-tr="Bu sayfa Dragut Esans için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Dragut Esans.">Bu sayfa Dragut Esans için hazırlanmış bir örnek tasarımdır.</div>
+
+<header>
+  <a class="logo" href="#" aria-label="Dragut Esans">
+    <svg viewBox="0 0 14 20" fill="currentColor" aria-hidden="true"><path d="M7 0C7 0 0 8.600 0 13a7 7 0 0 0 14 0C14 8.600 7 0 7 0Z"/></svg>
+    Dragut <small>Esans</small>
+  </a>
+  <div class="ust">
+    <nav aria-label="Bölümler">
+      <a href="#kokular" data-tr="Kokular" data-en="Scents">Kokular</a>
+      <a href="#sor" data-tr="Koku sor" data-en="Ask a scent">Koku sor</a>
+      <a href="#konum" data-tr="Konum" data-en="Location">Konum</a>
+    </nav>
+    <button id="dil" type="button" aria-label="Dili değiştir / Change language">EN</button>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="cerceve">
+      <p class="kunye" data-tr="Balat · İsmailağa Sokağı" data-en="Balat · İsmailağa Street">Balat · İsmailağa Sokağı</p>
+      <h1>Dragut<span>Esans</span></h1>
+      <svg class="damla-ayrac" viewBox="0 0 120 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 9h46M74 9h46"/><path d="M60 1s-6 7.500-6 11a6 6 0 0 0 12 0c0-3.500-6-11-6-11Z" fill="currentColor" stroke="none"/></svg>
+      <p class="giris" data-tr="Esans, parfüm ve oda kokuları. Aklınızdaki kokuyu yazın; birlikte bulalım." data-en="Essences, perfumes and home scents. Tell us the scent you have in mind and we will find it together.">Esans, parfüm ve oda kokuları. Aklınızdaki kokuyu yazın; birlikte bulalım.</p>
+
+      <div class="puan">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.500 2.900 6.100 6.600.900-4.800 4.600 1.200 6.600L12 17.500l-5.900 3.200 1.200-6.600L2.500 9.500l6.600-.900L12 2.500Z"/></svg>
+        <b>4.4</b>
+        <span data-tr="Google'da 4.4 puan · 32 yorum" data-en="Rated 4.4 on Google · 32 reviews">Google'da 4.4 puan · 32 yorum</span>
+      </div>
+
+      <div class="dugmeler">
+        <a class="dugme wa" href="https://wa.me/905322971779?text=Merhaba%2C%20kokular%20ve%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg>
+          <span data-tr="WhatsApp'tan koku sor" data-en="Ask about scents on WhatsApp">WhatsApp'tan koku sor</span>
+        </a>
+        <a class="dugme cizgi" href="tel:+905322971779">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+          <span data-tr="Ara · 0532 297 17 79" data-en="Call · 0532 297 17 79">Ara · 0532 297 17 79</span>
+        </a>
+      </div>
+
+      <div class="raf" aria-hidden="true">
+        <svg viewBox="0 0 720 210" fill="none">
+          <defs>
+            <linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8bf73" stop-opacity=".1"/><stop offset="1" stop-color="#d2a24e" stop-opacity=".7"/></linearGradient>
+          </defs>
+          <!-- şişe 1: uzun boyunlu -->
+          <g stroke="#d2a24e" stroke-width="1.6">
+            <rect x="92" y="30" width="16" height="12" rx="2" fill="#d2a24e"/>
+            <path d="M95 42v34c-16 8-26 24-26 46v48h62v-48c0-22-10-38-26-46V42Z"/>
+            <path d="M70 130h60v40H70Z" fill="url(#sv)" stroke="none"/>
+          </g>
+          <!-- şişe 2: kare -->
+          <g stroke="#d2a24e" stroke-width="1.6">
+            <rect x="204" y="74" width="24" height="14" rx="2" fill="#d2a24e"/>
+            <path d="M210 88v12h12V88"/>
+            <rect x="176" y="100" width="80" height="70" rx="5"/>
+            <rect x="177" y="126" width="78" height="43" rx="4" fill="url(#sv)" stroke="none"/>
+            <rect x="196" y="120" width="40" height="26" fill="#0b2620" stroke-width="1"/>
+          </g>
+          <!-- şişe 3: yuvarlak, büyük -->
+          <g stroke="#e8bf73" stroke-width="1.8">
+            <circle cx="360" cy="34" r="11" fill="#e8bf73"/>
+            <path d="M353 45v16h14V45"/>
+            <circle cx="360" cy="116" r="55"/>
+            <path d="M308 126a52 52 0 0 0 104 0Z" fill="url(#sv)" stroke="none"/>
+            <path d="M360 86s-12 15-12 23a12 12 0 0 0 24 0c0-8-12-23-12-23Z" fill="#0b2620" stroke-width="1.2"/>
+          </g>
+          <!-- şişe 4: ince damlalıklı -->
+          <g stroke="#d2a24e" stroke-width="1.6">
+            <path d="M488 26c0-8 16-8 16 0v20h-16Z" fill="#d2a24e"/>
+            <rect x="484" y="46" width="24" height="10" rx="2"/>
+            <path d="M478 56h36v114h-36Z"/>
+            <path d="M479 104h34v65h-34Z" fill="url(#sv)" stroke="none"/>
+          </g>
+          <!-- şişe 5: basık, geniş -->
+          <g stroke="#d2a24e" stroke-width="1.6">
+            <rect x="604" y="92" width="20" height="14" rx="2" fill="#d2a24e"/>
+            <path d="M606 106v8c-22 2-40 14-40 32v24h96v-24c0-18-18-30-40-32v-8Z"/>
+            <path d="M567 148h94v22h-94Z" fill="url(#sv)" stroke="none"/>
+          </g>
+          <!-- raf -->
+          <path d="M30 171h660" stroke="#e8bf73" stroke-width="2"/>
+          <path d="M30 178h660" stroke="#d2a24e" stroke-opacity=".4"/>
+          <path d="M70 178v22M650 178v22" stroke="#d2a24e" stroke-opacity=".4"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <section id="kokular">
+    <div class="sar">
+      <div class="bas">
+        <span class="kunye" data-tr="Raftakiler" data-en="On the shelf">Raftakiler</span>
+        <h2 data-tr="Koku aileleri" data-en="Scent families">Koku aileleri</h2>
+        <span class="etiket" data-tr="Örnek liste — sizinle güncellenecek" data-en="Sample list — to be updated with you">Örnek liste — sizinle güncellenecek</span>
+      </div>
+      <ul class="kokular">
+        <li><svg viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1.500S1 13 1 18.500a9 9 0 0 0 18 0C19 13 10 1.500 10 1.500Z"/></svg><h3 data-tr="Çiçeksi esanslar" data-en="Floral essences">Çiçeksi esanslar</h3><p data-tr="Hafif, ferah, bahar havasında" data-en="Light, fresh, with a spring feel">Hafif, ferah, bahar havasında</p></li>
+        <li><svg viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1.500S1 13 1 18.500a9 9 0 0 0 18 0C19 13 10 1.500 10 1.500Z"/></svg><h3 data-tr="Odunsu esanslar" data-en="Woody essences">Odunsu esanslar</h3><p data-tr="Sıcak ve derin notalar" data-en="Warm, deep notes">Sıcak ve derin notalar</p></li>
+        <li><svg viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1.500S1 13 1 18.500a9 9 0 0 0 18 0C19 13 10 1.500 10 1.500Z"/></svg><h3 data-tr="Misk ve amber" data-en="Musk &amp; amber">Misk ve amber</h3><p data-tr="Yumuşak, tene yakın kokular" data-en="Soft scents that stay close to the skin">Yumuşak, tene yakın kokular</p></li>
+        <li><svg viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1.500S1 13 1 18.500a9 9 0 0 0 18 0C19 13 10 1.500 10 1.500Z"/></svg><h3 data-tr="Gül esansı" data-en="Rose essence">Gül esansı</h3><p data-tr="Bilinen, sevilen bir klasik" data-en="A familiar, well-loved classic">Bilinen, sevilen bir klasik</p></li>
+        <li><svg viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1.500S1 13 1 18.500a9 9 0 0 0 18 0C19 13 10 1.500 10 1.500Z"/></svg><h3 data-tr="Oda kokusu" data-en="Home scents">Oda kokusu</h3><p data-tr="Ev ve iş yeri için" data-en="For home and workplace">Ev ve iş yeri için</p></li>
+        <li><svg viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1.500S1 13 1 18.500a9 9 0 0 0 18 0C19 13 10 1.500 10 1.500Z"/></svg><h3 data-tr="Hediye seti" data-en="Gift sets">Hediye seti</h3><p data-tr="Sevdiklerinize götürmek için" data-en="To take to someone you care about">Sevdiklerinize götürmek için</p></li>
+        <li><svg viewBox="0 0 20 28" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 1.500S1 13 1 18.500a9 9 0 0 0 18 0C19 13 10 1.500 10 1.500Z"/></svg><h3 data-tr="Tütsü ve buhur" data-en="Incense &amp; bakhoor">Tütsü ve buhur</h3><p data-tr="Yakmalık kokular" data-en="Scents for burning">Yakmalık kokular</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="sor" id="sor">
+    <div class="sar">
+      <div class="bas">
+        <span class="kunye" data-tr="WhatsApp" data-en="WhatsApp">WhatsApp</span>
+        <h2 data-tr="Kokuyu anlatmanız yeterli" data-en="Just describe the scent">Kokuyu anlatmanız yeterli</h2>
+      </div>
+      <div class="sorular">
+        <p class="balon" data-tr="“Hafif, çiçeksi bir koku arıyorum.”" data-en="“I am looking for a light, floral scent.”">“Hafif, çiçeksi bir koku arıyorum.”</p>
+        <p class="balon" data-tr="“Hediye için ne önerirsiniz?”" data-en="“What would you suggest as a gift?”">“Hediye için ne önerirsiniz?”</p>
+        <p class="balon" data-tr="“Sipariş vermek istiyorum.”" data-en="“I would like to place an order.”">“Sipariş vermek istiyorum.”</p>
+      </div>
+      <p class="alt" data-tr="Bu tür sorularınızı WhatsApp'tan yazabilir ya da doğrudan arayabilirsiniz." data-en="You can send questions like these on WhatsApp or simply call.">Bu tür sorularınızı WhatsApp'tan yazabilir ya da doğrudan arayabilirsiniz.</p>
+      <a class="dugme wa" href="https://wa.me/905322971779?text=Merhaba%2C%20kokular%20ve%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><span data-tr="WhatsApp'tan yaz" data-en="Message on WhatsApp">WhatsApp'tan yaz</span></a>
+    </div>
+  </div>
+
+  <section id="galeri">
+    <div class="sar">
+      <div class="bas">
+        <span class="kunye" data-tr="Dükkândan" data-en="From the shop">Dükkândan</span>
+        <h2 data-tr="Fotoğraflar" data-en="Photos">Fotoğraflar</h2>
+      </div>
+      <div class="nisler">
+        <div class="nis">
+          <svg viewBox="0 0 60 80" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="24" y="4" width="12" height="10" rx="2"/><path d="M26 14v14C16 32 10 42 10 54v22h40V54c0-12-6-22-16-26V14"/></svg>
+          <b data-tr="Raflar" data-en="Shelves">Raflar</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small>
+        </div>
+        <div class="nis">
+          <svg viewBox="0 0 60 80" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="30" cy="10" r="6"/><path d="M26 16v8h8v-8"/><circle cx="30" cy="50" r="26"/></svg>
+          <b data-tr="Şişeler" data-en="Bottles">Şişeler</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small>
+        </div>
+        <div class="nis">
+          <svg viewBox="0 0 60 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="30" width="44" height="44" rx="2"/><path d="M4 20h52v10H4ZM30 20v54"/><path d="M30 20c-6-14-20-8-10 0M30 20c6-14 20-8 10 0"/></svg>
+          <b data-tr="Hediye setleri" data-en="Gift sets">Hediye setleri</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small>
+        </div>
+        <div class="nis">
+          <svg viewBox="0 0 60 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 74h48M12 74V34h36v40M8 34l6-14h32l6 14Z"/><rect x="24" y="50" width="12" height="24"/></svg>
+          <b data-tr="Dükkân" data-en="The shop">Dükkân</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="konum">
+    <div class="sar">
+      <div class="bas">
+        <span class="kunye" data-tr="Ziyaret" data-en="Visit">Ziyaret</span>
+        <h2 data-tr="Saatler ve konum" data-en="Hours and location">Saatler ve konum</h2>
+      </div>
+      <div class="iki">
+        <div class="kutu">
+          <h3 data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h3>
+          <svg class="saat-ikon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="22" r="19"/><path d="M22 10v12l8 5"/></svg>
+          <p class="buyuk" data-tr="Çalışma saatleri sizinle teyit edilecek" data-en="Opening hours will be confirmed with you">Çalışma saatleri sizinle teyit edilecek</p>
+          <p class="kucuk" data-tr="Gelmeden önce arayabilir ya da WhatsApp'tan sorabilirsiniz." data-en="You can call or ask on WhatsApp before you come.">Gelmeden önce arayabilir ya da WhatsApp'tan sorabilirsiniz.</p>
+        </div>
+        <div class="kutu">
+          <h3 data-tr="Adres" data-en="Address">Adres</h3>
+          <p class="buyuk">Balat Mh., İsmailağa Sk. No:12/C</p>
+          <p class="kucuk">34087 Fatih / İstanbul</p>
+          <a class="dugme cizgi" href="https://www.google.com/maps/search/?api=1&amp;query=Dragut+Esans+%C4%B0smaila%C4%9Fa+Sok.+No%3A12+Balat" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+            <span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span>
+          </a>
+          <p class="kucuk tel"><span data-tr="Telefon:" data-en="Phone:">Telefon:</span> <a href="tel:+905322971779">0532 297 17 79</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <b>Dragut Esans</b>
+  <p>Balat Mh., İsmailağa Sk. No:12/C, 34087 Fatih / İstanbul</p>
+  <p data-tr="Bu sayfa Dragut Esans için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Dragut Esans.">Bu sayfa Dragut Esans için hazırlanmış bir örnek tasarımdır.</p>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a href="tel:+905322971779"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa" href="https://wa.me/905322971779?text=Merhaba%2C%20kokular%20ve%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Koku sor" data-en="Ask a scent">Koku sor</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Dragut+Esans+%C4%B0smaila%C4%9Fa+Sok.+No%3A12+Balat" target="_blank" rel="noopener"><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</nav>
+
+<script>
+  let dil = "tr";
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+  });
+</script>
+</body>
+</html>

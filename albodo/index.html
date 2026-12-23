@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Albodo Dondurma &amp; Kafe · Balat, İstanbul</title>
+<meta name="description" content="Albodo Dondurma &amp; Kafe: Balat Mh., Ayan Cd. No:70, Fatih / İstanbul.">
+<meta name="theme-color" content="#fbf3e2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --krem:#fbf3e2;--krem2:#f5e8cc;--fistik:#c9d9a8;--fistik-k:#5f7a3f;--cilek:#f4c3c8;--cilek-k:#c25a6a;
+    --kakao:#4a2e24;--kakao2:#7a5546;--limon:#f3e49a;--beyaz:#fffaf1;
+    --b:"Nunito",system-ui,-apple-system,sans-serif;
+    --h:"Fraunces",Georgia,serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--b);font-size:16px;line-height:1.6;background:var(--krem);color:var(--kakao);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--cilek-k);outline-offset:3px;border-radius:6px}
+  h1,h2,h3,.logo{font-family:var(--h);font-variation-settings:"SOFT" 100;font-weight:600;letter-spacing:-.01em;line-height:1.05}
+  .w{max-width:1080px;margin:0 auto;padding:0 22px}
+  .etiket{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:5px 12px;border-radius:99px;background:var(--beyaz);border:1px dashed var(--kakao2);color:var(--kakao2)}
+
+  .ornek{background:var(--kakao);color:var(--krem);text-align:center;font-size:12.5px;padding:7px 16px}
+
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;max-width:1080px;margin:0 auto}
+  .logo{font-size:28px;display:flex;flex-direction:column;line-height:1}
+  .logo small{font-family:var(--b);font-weight:700;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--kakao2);margin-top:4px}
+  header nav{display:flex;gap:26px;font-weight:700;font-size:14px}
+  header nav a:hover{color:var(--cilek-k)}
+  #dil{font-weight:700;font-size:13px;border:1.5px solid var(--kakao);border-radius:99px;padding:7px 14px}
+  #dil:hover{background:var(--kakao);color:var(--krem)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:99px;padding:15px 24px;font-weight:700;font-size:15px;transition:transform .15s,background .2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn.wa{background:var(--kakao);color:var(--krem)}
+  .btn.wa:hover{background:#2f1c15}
+  .btn.ic{border:1.5px solid var(--kakao)}
+  .btn.ic:hover{background:var(--beyaz)}
+
+  /* hero */
+  .hero{padding:22px 0 30px}
+  .hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+  .ust{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--fistik-k);margin-bottom:14px}
+  .hero h1{font-size:clamp(42px,7vw,82px)}
+  .hero h1 em{font-style:italic;color:var(--cilek-k)}
+  .hero .lead{font-size:18px;max-width:460px;margin:18px 0 26px;color:var(--kakao2)}
+  .eylem{display:flex;flex-wrap:wrap;gap:12px}
+  .puan-cip{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--beyaz);border-radius:99px;padding:8px 16px 8px 10px;font-weight:700;font-size:14px;box-shadow:0 1px 0 var(--krem2)}
+  .yildiz{display:flex;gap:2px}
+  .yildiz svg{width:15px;height:15px;fill:#e0a43a}
+  .kulah{width:100%;max-width:360px;justify-self:center}
+
+  /* waves */
+  .dalga{display:block;width:100%;height:56px}
+
+  /* flavors */
+  .lezzet{background:var(--fistik);padding:30px 0 56px}
+  .bas{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:30px}
+  .bas h2{font-size:clamp(34px,5vw,54px)}
+  .bas p{max-width:420px;color:var(--kakao2)}
+  .toplar{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .toplar li{background:var(--beyaz);border-radius:28px;padding:20px 20px 20px 18px;display:flex;gap:16px;align-items:center}
+  .top{width:58px;height:58px;flex:none;border-radius:50% 50% 46% 46%;position:relative;box-shadow:inset -6px -8px 0 rgba(0,0,0,.06)}
+  .top::after{content:"";position:absolute;left:12px;top:10px;width:14px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);transform:rotate(-20deg)}
+  .toplar h3{font-size:21px}
+  .toplar p{font-size:14px;color:var(--kakao2)}
+
+  /* cafe */
+  .kafe{background:var(--cilek);padding:30px 0 60px}
+  .fincan{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--kakao)}
+  .fincan li{padding:22px 18px 22px 0;border-bottom:1px solid rgba(74,46,36,.25)}
+  .fincan li+li{padding-left:18px;border-left:1px solid rgba(74,46,36,.25)}
+  .fincan h3{font-size:24px;margin-bottom:4px}
+  .fincan p{font-size:14.5px;color:var(--kakao2)}
+
+  /* gallery */
+  .galeri{background:var(--krem);padding:30px 0 60px}
+  .kutular{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+  .kutu{position:relative;aspect-ratio:4/5;border-radius:30px;overflow:hidden;display:flex;align-items:flex-end;padding:14px}
+  .kutu:nth-child(1){background:repeating-linear-gradient(-45deg,var(--fistik) 0 14px,#d3e0b6 14px 28px)}
+  .kutu:nth-child(2){background:repeating-linear-gradient(-45deg,var(--cilek) 0 14px,#f7d0d4 14px 28px)}
+  .kutu:nth-child(3){background:repeating-linear-gradient(-45deg,var(--krem2) 0 14px,#f9eed8 14px 28px)}
+  .kutu span{background:var(--beyaz);border-radius:99px;font-size:12px;font-weight:700;padding:6px 12px}
+
+  /* visit */
+  .ziyaret{background:var(--kakao);color:var(--krem);padding:30px 0 60px}
+  .ziyaret .bas p{color:#e6d5c3}
+  .iki{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+  .kart{background:#5a3a2e;border-radius:30px;padding:28px}
+  .kart .k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--fistik);margin-bottom:8px}
+  .adres{font-family:var(--h);font-variation-settings:"SOFT" 100;font-size:clamp(26px,3.4vw,34px);line-height:1.2;margin-bottom:6px}
+  .kart .alt{color:#e6d5c3;margin-bottom:22px}
+  .kart .eylem .btn.wa{background:var(--krem);color:var(--kakao)}
+  .kart .eylem .btn.ic{border-color:var(--krem)}
+  .kart .eylem .btn.ic:hover{background:#6b4637}
+  .saat-not{display:flex;gap:14px;align-items:flex-start;margin-top:4px}
+  .saat-not svg{width:34px;height:34px;flex:none;stroke:var(--limon)}
+  .saat-not p{color:#e6d5c3}
+  .saat-not b{display:block;color:var(--krem);font-size:18px;margin-bottom:4px}
+  .tel-satir{margin-top:22px;padding-top:18px;border-top:1px solid rgba(251,243,226,.18)}
+  .tel-satir a{font-weight:700;font-size:20px}
+
+  /* rating */
+  .puan{background:var(--krem);padding:30px 0 56px;text-align:center}
+  .puan .sayi{font-family:var(--h);font-variation-settings:"SOFT" 100;font-weight:700;font-size:clamp(96px,18vw,180px);line-height:1;color:var(--cilek-k)}
+  .puan .yildiz{justify-content:center;margin:6px 0 10px}
+  .puan .yildiz svg{width:24px;height:24px}
+  .puan p{font-weight:700;font-size:18px;margin-bottom:22px}
+
+  footer{background:var(--krem2);padding:26px 22px 30px;text-align:center;font-size:13.5px;color:var(--kakao2)}
+  footer b{color:var(--kakao)}
+
+  .mbar{display:none}
+
+  @media (max-width:860px){
+    header nav{display:none}
+    .hero .w{grid-template-columns:1fr;gap:6px}
+    .kulah{order:-1;max-width:150px;margin-bottom:-4px}
+    .toplar{grid-template-columns:1fr 1fr}
+    .fincan{grid-template-columns:1fr}
+    .fincan li+li{padding-left:0;border-left:0}
+    .iki{grid-template-columns:1fr}
+    .kutular{grid-template-columns:1fr 1fr}
+    .kutu:nth-child(1){grid-column:1/-1;aspect-ratio:16/10}
+  }
+  @media (max-width:560px){
+    .hero h1{font-size:44px}
+    .hero .lead{font-size:16.5px}
+    .eylem .btn{flex:1 1 100%}
+    .toplar{grid-template-columns:1fr;gap:10px}
+    .toplar li{border-radius:22px;padding:14px 16px}
+    .top{width:48px;height:48px}
+    .kart{padding:22px;border-radius:24px}
+    .dalga{height:36px}
+    body{padding-bottom:72px}
+    .mbar{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--beyaz);border-top:1px solid var(--krem2);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+    .mbar a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:99px;font-weight:700;font-size:14px;border:1.5px solid var(--kakao)}
+    .mbar a.wa{background:var(--kakao);color:var(--krem)}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek"><span data-tr="Bu sayfa Albodo Dondurma &amp; Kafe için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Albodo Dondurma &amp; Kafe.">Bu sayfa Albodo Dondurma &amp; Kafe için hazırlanmış bir örnek tasarımdır.</span></div>
+
+<header>
+  <a class="logo" href="#" aria-label="Albodo Dondurma &amp; Kafe">Albodo<small data-tr="Dondurma &amp; Kafe" data-en="Ice Cream &amp; Café">Dondurma &amp; Kafe</small></a>
+  <nav aria-label="Bölümler">
+    <a href="#lezzetler" data-tr="Lezzetler" data-en="Flavours">Lezzetler</a>
+    <a href="#kafe" data-tr="Kafe" data-en="Café">Kafe</a>
+    <a href="#ziyaret" data-tr="Konum" data-en="Location">Konum</a>
+  </nav>
+  <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="w">
+      <div>
+        <p class="ust" data-tr="Ayan Caddesi · Balat" data-en="Ayan Street · Balat">Ayan Caddesi · Balat</p>
+        <h1 data-tr="Balat'ta bir külah &lt;em&gt;serinlik.&lt;/em&gt;" data-en="A cone of &lt;em&gt;cool&lt;/em&gt; in Balat.">Balat'ta bir külah <em>serinlik.</em></h1>
+        <p class="lead" data-tr="Dondurma, kahve ve tatlı molası için Ayan Caddesi No:70'e uğrayın. Bilgi ve paket sipariş için WhatsApp'tan yazın." data-en="Stop by Ayan Street No:70 for ice cream, coffee and a sweet break. Message us on WhatsApp for info and takeaway orders.">Dondurma, kahve ve tatlı molası için Ayan Caddesi No:70'e uğrayın. Bilgi ve paket sipariş için WhatsApp'tan yazın.</p>
+        <div class="eylem">
+          <a class="btn wa" href="https://wa.me/905455886871?text=Merhaba%2C%20dondurma%20ve%20paket%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span data-tr="WhatsApp'tan yazın" data-en="Message on WhatsApp">WhatsApp'tan yazın</span></a>
+          <a class="btn ic" href="tel:+905455886871"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+        </div>
+        <a class="puan-cip" href="https://www.google.com/maps/search/?api=1&amp;query=Albodo+Dondurma+%26+Kafe+Ayan+Cd.+No%3A70+Balat" target="_blank" rel="noopener">
+          <span class="yildiz" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg></span>
+          <span data-tr="Google'da 5.0 puan · 71 yorum" data-en="5.0 on Google · 71 reviews">Google'da 5.0 puan · 71 yorum</span>
+        </a>
+      </div>
+      <svg class="kulah" viewBox="0 0 320 400" aria-hidden="true">
+        <ellipse cx="160" cy="388" rx="70" ry="8" fill="#4a2e24" opacity=".08"/>
+        <!-- cone -->
+        <path d="M92 206 L160 380 L228 206 Z" fill="#d9a066"/>
+        <path d="M92 206 L160 380 L228 206 Z" fill="none" stroke="#b97f48" stroke-width="2" stroke-linejoin="round"/>
+        <g stroke="#b97f48" stroke-width="2" opacity=".7" fill="none">
+          <path d="M108 222 L190 330 M134 214 L206 304 M164 210 L218 278 M196 210 L222 238"/>
+          <path d="M212 222 L130 330 M186 214 L114 304 M156 210 L102 278 M124 210 L98 238"/>
+        </g>
+        <!-- bottom scoop: vanilla -->
+        <path d="M78 206c-8-36 20-64 52-62 10-18 52-20 64 0 34-4 58 26 50 62-6 4-14-4-20 2-6 8-14 2-20 6-8 6-4 18-14 18s-6-14-16-16c-10-2-14 8-24 6s-8-14-18-12c-8 2-12 10-22 6-8-4-4-12-12-14-8 0-14 8-20 4Z" fill="#fbf0d4"/>
+        <path d="M118 196c-4 10 4 22 0 32" stroke="#efdcae" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <!-- middle scoop: pistachio -->
+        <path d="M96 148c-6-34 22-58 50-54 12-14 40-14 52 2 26 2 40 26 30 52-8 2-12-6-20 0-6 6-2 14-12 16-10 0-8-12-18-12s-10 10-20 10-8-10-18-10-12 8-22 4c-8-4-12-10-22-8Z" fill="#c9d9a8"/>
+        <circle cx="142" cy="118" r="3" fill="#7e9a58"/><circle cx="178" cy="112" r="2.6" fill="#7e9a58"/><circle cx="196" cy="132" r="3" fill="#7e9a58"/><circle cx="122" cy="138" r="2.4" fill="#7e9a58"/>
+        <!-- top scoop: strawberry -->
+        <path d="M112 92c-4-30 20-54 48-52 28 0 50 22 46 50-6 6-12-2-18 4s-2 14-12 14-8-10-16-10-8 10-18 10-8-10-16-10c-6 0-8 6-14 2Z" fill="#f4c3c8"/>
+        <ellipse cx="140" cy="62" rx="10" ry="5" fill="#fff" opacity=".55" transform="rotate(-25 140 62)"/>
+        <path d="M160 40c-2-10 6-20 16-18" stroke="#4a2e24" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="179" cy="21" r="9" fill="#c25a6a"/>
+      </svg>
+    </div>
+  </section>
+
+  <svg class="dalga" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C120 0 240 0 360 30s240 30 360 0 240-30 360 0 240 30 360 0V60H0Z" fill="#c9d9a8"/></svg>
+  <section class="lezzet" id="lezzetler">
+    <div class="w">
+      <div class="bas">
+        <div>
+          <span class="etiket" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</span>
+          <h2 style="margin-top:12px" data-tr="Örnek lezzetler" data-en="Sample flavours">Örnek lezzetler</h2>
+        </div>
+        <p data-tr="Vitrindeki çeşitler güne göre değişebilir; o günün lezzetlerini WhatsApp'tan sorabilirsiniz." data-en="The selection may change day by day; ask on WhatsApp what's in the case today.">Vitrindeki çeşitler güne göre değişebilir; o günün lezzetlerini WhatsApp'tan sorabilirsiniz.</p>
+      </div>
+      <ul class="toplar">
+        <li><span class="top" style="background:#b5cc8c"></span><div><h3 data-tr="Fıstıklı" data-en="Pistachio">Fıstıklı</h3><p data-tr="Yeşilin en sevileni" data-en="The favourite green">Yeşilin en sevileni</p></div></li>
+        <li><span class="top" style="background:#6b4434"></span><div><h3 data-tr="Çikolatalı" data-en="Chocolate">Çikolatalı</h3><p data-tr="Koyu ve yoğun" data-en="Dark and rich">Koyu ve yoğun</p></div></li>
+        <li><span class="top" style="background:#f6ead0"></span><div><h3 data-tr="Vanilyalı" data-en="Vanilla">Vanilyalı</h3><p data-tr="Sade bir klasik" data-en="A simple classic">Sade bir klasik</p></div></li>
+        <li><span class="top" style="background:#efa7b0"></span><div><h3 data-tr="Çilekli" data-en="Strawberry">Çilekli</h3><p data-tr="Meyveli ve ferah" data-en="Fruity and fresh">Meyveli ve ferah</p></div></li>
+        <li><span class="top" style="background:#f3e49a"></span><div><h3 data-tr="Limonlu sorbe" data-en="Lemon sorbet">Limonlu sorbe</h3><p data-tr="Hafif ve serinletici" data-en="Light and cooling">Hafif ve serinletici</p></div></li>
+        <li><span class="top" style="background:#fffaf1;box-shadow:inset -6px -8px 0 rgba(0,0,0,.06),0 0 0 1.5px #e8dcc2"></span><div><h3 data-tr="Maraş usulü sade" data-en="Maraş-style plain">Maraş usulü sade</h3><p data-tr="Uzayan, dövme kıvamı" data-en="Stretchy, pounded texture">Uzayan, dövme kıvamı</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <svg class="dalga" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:#c9d9a8"><path d="M0 30C180 60 360 60 540 30S900 0 1080 30s270 30 360 15V60H0Z" fill="#f4c3c8"/></svg>
+  <section class="kafe" id="kafe">
+    <div class="w">
+      <div class="bas">
+        <div>
+          <span class="etiket" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</span>
+          <h2 style="margin-top:12px" data-tr="Kafe köşesi" data-en="The café corner">Kafe köşesi</h2>
+        </div>
+        <p data-tr="Dondurmanın yanına sıcak bir şey de olsun diyenler için." data-en="For when you'd like something warm alongside your ice cream.">Dondurmanın yanına sıcak bir şey de olsun diyenler için.</p>
+      </div>
+      <ul class="fincan">
+        <li><h3 data-tr="Türk kahvesi" data-en="Turkish coffee">Türk kahvesi</h3><p data-tr="Bol köpüklü, yanında bir bardak suyla" data-en="Foamy, served with a glass of water">Bol köpüklü, yanında bir bardak suyla</p></li>
+        <li><h3 data-tr="Çay" data-en="Tea">Çay</h3><p data-tr="İnce belli bardakta, taze demlenmiş" data-en="Freshly brewed, in a tulip glass">İnce belli bardakta, taze demlenmiş</p></li>
+        <li><h3 data-tr="Waffle" data-en="Waffle">Waffle</h3><p data-tr="Meyve ve çikolatayla; isterseniz bir top dondurma" data-en="With fruit and chocolate; add a scoop if you like">Meyve ve çikolatayla; isterseniz bir top dondurma</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <svg class="dalga" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:#f4c3c8"><path d="M0 30C120 0 240 0 360 30s240 30 360 0 240-30 360 0 240 30 360 0V60H0Z" fill="#fbf3e2"/></svg>
+  <section class="galeri">
+    <div class="w">
+      <div class="bas"><h2 data-tr="Vitrinden kareler" data-en="From the counter">Vitrinden kareler</h2></div>
+      <div class="kutular">
+        <div class="kutu"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kutu"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kutu"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="dalga" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C180 60 360 60 540 30S900 0 1080 30s270 30 360 15V60H0Z" fill="#4a2e24"/></svg>
+  <section class="ziyaret" id="ziyaret">
+    <div class="w">
+      <div class="bas">
+        <h2 data-tr="Bizi bulun" data-en="Find us">Bizi bulun</h2>
+        <p data-tr="Balat'ın içinde, Ayan Caddesi üzerinde." data-en="In the heart of Balat, on Ayan Street.">Balat'ın içinde, Ayan Caddesi üzerinde.</p>
+      </div>
+      <div class="iki">
+        <div class="kart">
+          <p class="k" data-tr="Adres" data-en="Address">Adres</p>
+          <p class="adres">Ayan Cd. No:70</p>
+          <p class="alt">Balat Mh., 34087 Fatih / İstanbul</p>
+          <div class="eylem">
+            <a class="btn wa" href="https://www.google.com/maps/search/?api=1&amp;query=Albodo+Dondurma+%26+Kafe+Ayan+Cd.+No%3A70+Balat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+            <a class="btn ic" href="tel:+905455886871"><span data-tr="Ara" data-en="Call">Ara</span></a>
+          </div>
+          <div class="tel-satir"><p class="k" data-tr="Telefon" data-en="Phone">Telefon</p><a href="tel:+905455886871">0545 588 68 71</a></div>
+        </div>
+        <div class="kart">
+          <p class="k" data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</p>
+          <div class="saat-not">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <p><b data-tr="Çalışma saatleri sizinle teyit edilecek" data-en="Opening hours to be confirmed with you">Çalışma saatleri sizinle teyit edilecek</b><span data-tr="Gelmeden önce açık olup olmadığımızı WhatsApp'tan ya da telefonla sorabilirsiniz." data-en="Before you come, you can check whether we're open via WhatsApp or by phone.">Gelmeden önce açık olup olmadığımızı WhatsApp'tan ya da telefonla sorabilirsiniz.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="dalga" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:#4a2e24"><path d="M0 30C120 0 240 0 360 30s240 30 360 0 240-30 360 0 240 30 360 0V60H0Z" fill="#fbf3e2"/></svg>
+  <section class="puan" id="yorumlar">
+    <div class="w">
+      <p class="ust" data-tr="Google puanı" data-en="Google rating">Google puanı</p>
+      <p class="sayi">5.0</p>
+      <div class="yildiz" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg><svg viewBox="0 0 20 20"><path d="m10 1.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8Z"/></svg></div>
+      <p data-tr="Google'da 71 yorum" data-en="71 reviews on Google">Google'da 71 yorum</p>
+      <a class="btn ic" href="https://www.google.com/maps/search/?api=1&amp;query=Albodo+Dondurma+%26+Kafe+Ayan+Cd.+No%3A70+Balat" target="_blank" rel="noopener"><span data-tr="Yorumları Google'da okuyun" data-en="Read the reviews on Google">Yorumları Google'da okuyun</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><b>Albodo Dondurma &amp; Kafe</b> · Balat Mh., Ayan Cd. No:70, 34087 Fatih / İstanbul · <a href="tel:+905455886871">0545 588 68 71</a></p>
+  <p style="margin-top:6px" data-tr="Bu sayfa Albodo Dondurma &amp; Kafe için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Albodo Dondurma &amp; Kafe.">Bu sayfa Albodo Dondurma &amp; Kafe için hazırlanmış bir örnek tasarımdır.</p>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a href="tel:+905455886871"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa" href="https://wa.me/905455886871?text=Merhaba%2C%20dondurma%20ve%20paket%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Albodo+Dondurma+%26+Kafe+Ayan+Cd.+No%3A70+Balat" target="_blank" rel="noopener"><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</nav>
+
+<script>
+  let dil = "tr";
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+  });
+</script>
+</body>
+</html>

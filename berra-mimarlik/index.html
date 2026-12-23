@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Berra Mimarlık Gayrimenkul · Balat, İstanbul</title>
+<meta name="description" content="Berra Mimarlık Gayrimenkul: Balat Mh., Bekri Mustafa Sk. No:1, Fatih / İstanbul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --kagit:#f5f2ec;--kagit2:#ece7de;--grafit:#2a2c2e;--grafit2:#55585b;--cizgi:#c9c3b8;
+    --terra:#b4553a;--terra2:#9a4530;--izgara:rgba(42,44,46,.055);
+    --s:"Cormorant Garamond",Georgia,serif;--g:"Manrope",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--g);font-size:15.5px;line-height:1.6;color:var(--grafit);background:var(--kagit);
+    background-image:linear-gradient(var(--izgara) 1px,transparent 1px),linear-gradient(90deg,var(--izgara) 1px,transparent 1px),
+    linear-gradient(rgba(42,44,46,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(42,44,46,.03) 1px,transparent 1px);
+    background-size:96px 96px,96px 96px,24px 24px,24px 24px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+  .k{max-width:1120px;margin:0 auto;padding:0 22px}
+  .etiket{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--grafit2)}
+  .ornek{background:var(--grafit);color:var(--kagit);text-align:center;font-size:12px;padding:7px 14px;letter-spacing:.03em}
+
+  header{border-bottom:1px solid var(--grafit)}
+  .ust{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+  .logo{display:flex;align-items:center;gap:10px}
+  .logo svg{width:30px;height:30px;flex:none}
+  .logo b{font-family:var(--s);font-weight:600;font-size:21px;line-height:1;letter-spacing:.01em}
+  .logo small{display:block;font-size:9.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terra);margin-top:3px}
+  nav.m{display:none;gap:26px;font-size:13px;font-weight:500}
+  nav.m a:hover{color:var(--terra)}
+  #dil{border:1px solid var(--grafit);padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:.12em}
+  #dil:hover{background:var(--grafit);color:var(--kagit)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;font-weight:700;font-size:14px;letter-spacing:.02em;border:1.5px solid var(--grafit);transition:background .2s,color .2s}
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn.wa{background:var(--terra);border-color:var(--terra);color:#fff}
+  .btn.wa:hover{background:var(--terra2);border-color:var(--terra2)}
+  .btn.ac:hover{background:var(--grafit);color:var(--kagit)}
+
+  /* hero */
+  .hero{padding:34px 0 0;border-bottom:1px solid var(--grafit)}
+  .hero .k{display:grid;gap:26px}
+  .koord{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.12em;color:var(--grafit2);font-variant-numeric:tabular-nums}
+  h1{font-family:var(--s);font-weight:500;font-size:clamp(40px,9.6vw,78px);line-height:1.02;letter-spacing:-.01em}
+  h1 em{color:var(--terra);font-style:italic}
+  .lead{font-size:16.5px;color:var(--grafit2);max-width:460px;margin-top:14px}
+  .eylem{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+  .guven{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:13.5px}
+  .guven .yildiz{display:flex;gap:2px;color:var(--terra)}
+  .guven .yildiz svg{width:14px;height:14px}
+  .guven a{border-bottom:1px solid var(--cizgi)}
+  .cephe{position:relative;border:1px solid var(--grafit);border-bottom:0;background:rgba(245,242,236,.7)}
+  .cephe svg{display:block;width:100%;height:auto}
+  .cephe .not{position:absolute;left:12px;top:10px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--grafit2)}
+  .cephe .olcek{position:absolute;right:12px;top:10px;font-size:10px;letter-spacing:.12em;color:var(--terra)}
+
+  /* sections */
+  section.b{padding:64px 0;border-bottom:1px solid var(--grafit)}
+  .bas{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 18px;margin-bottom:28px}
+  .bas .no{font-family:var(--s);font-style:italic;font-size:22px;color:var(--terra)}
+  h2{font-family:var(--s);font-weight:500;font-size:clamp(32px,6.4vw,50px);line-height:1.05}
+  .rozet{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--terra);border:1px dashed var(--terra);padding:4px 9px;background:var(--kagit)}
+
+  /* services as drawing sheet index */
+  .pafta{border:1px solid var(--grafit);background:var(--kagit)}
+  .pafta li{list-style:none;display:grid;grid-template-columns:58px 1fr;border-bottom:1px solid var(--cizgi)}
+  .pafta li:last-child{border-bottom:0}
+  .pafta .kod{border-right:1px solid var(--cizgi);display:flex;align-items:flex-start;justify-content:center;padding-top:19px;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--terra);font-variant-numeric:tabular-nums}
+  .pafta .ic{padding:16px 18px 17px}
+  .pafta h3{font-family:var(--s);font-weight:600;font-size:22px;line-height:1.2}
+  .pafta p{font-size:14px;color:var(--grafit2);margin-top:3px}
+
+  /* approach */
+  .adim{display:grid;gap:0;counter-reset:a;border-top:1px solid var(--grafit)}
+  .adim div{counter-increment:a;padding:20px 0 20px 54px;position:relative;border-bottom:1px solid var(--cizgi)}
+  .adim div::before{content:counter(a,decimal-leading-zero);position:absolute;left:0;top:17px;width:38px;height:38px;border:1px solid var(--grafit);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+  .adim h3{font-size:15px;font-weight:700}
+  .adim p{font-size:14px;color:var(--grafit2)}
+
+  /* gallery */
+  .galeri{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .kare{position:relative;aspect-ratio:4/5;border:1px solid var(--grafit);background:var(--kagit2);overflow:hidden}
+  .kare:first-child{grid-column:1/-1;aspect-ratio:16/9}
+  .kare svg{position:absolute;inset:0;width:100%;height:100%}
+  .kare span{position:absolute;left:10px;bottom:10px;font-size:10.5px;font-weight:700;letter-spacing:.06em;background:var(--kagit);border:1px solid var(--grafit);padding:4px 8px}
+
+  /* title block (antet) */
+  .antet{border:1.5px solid var(--grafit);background:var(--kagit);display:grid;grid-template-columns:1fr}
+  .antet > div{padding:16px 18px;border-bottom:1px solid var(--grafit)}
+  .antet > div:last-child{border-bottom:0}
+  .antet .etiket{display:block;margin-bottom:6px}
+  .antet .adr{font-family:var(--s);font-size:25px;line-height:1.2;font-weight:500}
+  .antet a.tel{font-weight:700;font-size:17px;border-bottom:1px solid var(--terra)}
+  .antet .bt{display:flex;flex-wrap:wrap;gap:10px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px}
+  td{padding:9px 0;border-bottom:1px dotted var(--cizgi)}
+  td+td{text-align:right}
+  tr:last-child td{border-bottom:0}
+  tr.bugun td{color:var(--terra);font-weight:700}
+  tr.bugun td:first-child::before{content:"";display:inline-block;width:7px;height:7px;background:var(--terra);margin-right:8px;transform:rotate(45deg) translateY(-2px)}
+  .durum{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700}
+  .durum i{width:9px;height:9px;border-radius:50%;background:#4f7a4a;box-shadow:0 0 0 3px rgba(79,122,74,.2)}
+  .durum.kapali i{background:var(--grafit2);box-shadow:none}
+
+  /* rating */
+  .puan{display:grid;gap:18px;align-items:end}
+  .puan .sayi{font-family:var(--s);font-weight:500;font-size:clamp(96px,26vw,170px);line-height:.85;color:var(--terra)}
+  .puan p{font-size:15px;color:var(--grafit2);max-width:420px}
+
+  footer{padding:36px 0 110px;font-size:13px;color:var(--grafit2)}
+  footer .k{display:grid;gap:10px}
+  footer b{font-family:var(--s);font-size:20px;color:var(--grafit);font-weight:600}
+
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1.5fr 1fr;background:var(--kagit);border-top:1.5px solid var(--grafit);padding-bottom:env(safe-area-inset-bottom)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;height:56px;font-size:13px;font-weight:700}
+  .mbar a+a{border-left:1px solid var(--cizgi)}
+  .mbar a.wa{background:var(--terra);color:#fff}
+  .mbar svg{width:17px;height:17px}
+
+  @media (min-width:760px){
+    nav.m{display:flex}
+    .hero{padding-top:56px}
+    .hero .k{grid-template-columns:1.05fr 1fr;align-items:end;gap:48px}
+    .metin{padding-bottom:48px}
+    .eylem{grid-template-columns:auto auto;justify-content:start}
+    section.b{padding:96px 0}
+    .pafta ul{display:grid;grid-template-columns:1fr 1fr}
+    .pafta li:nth-child(odd){border-right:1px solid var(--cizgi)}
+    .pafta li:nth-last-child(2):nth-child(odd){border-bottom:0}
+    .adim{grid-template-columns:repeat(3,1fr);gap:28px;border-top:0}
+    .adim div{border-top:1px solid var(--grafit)}
+    .galeri{grid-template-columns:2fr 1fr 1fr}
+    .kare:first-child{grid-column:auto;aspect-ratio:auto;grid-row:span 1}
+    .yer{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+    .antet{grid-template-columns:1fr 1fr}
+    .antet > div:nth-child(1){grid-column:1/-1}
+    .antet > div:nth-child(2){border-right:1px solid var(--grafit)}
+    .puan{grid-template-columns:auto 1fr;gap:40px}
+    footer{padding-bottom:40px}
+    .mbar{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek" data-tr="Bu sayfa Berra Mimarlık Gayrimenkul için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Berra Mimarlık Gayrimenkul.">Bu sayfa Berra Mimarlık Gayrimenkul için hazırlanmış bir örnek tasarımdır.</div>
+
+<header>
+  <div class="k ust">
+    <a class="logo" href="#" aria-label="Berra Mimarlık Gayrimenkul">
+      <svg viewBox="0 0 30 30" fill="none" stroke="#2a2c2e" stroke-width="1.3" aria-hidden="true"><path d="M3 27V12L15 4l12 8v15"/><path d="M9 27V17h12v10" stroke="#b4553a"/><path d="M1 27h28"/></svg>
+      <span><b>Berra</b><small data-tr="Mimarlık · Gayrimenkul" data-en="Architecture · Real estate">Mimarlık · Gayrimenkul</small></span>
+    </a>
+    <nav class="m" aria-label="Bölümler">
+      <a href="#hizmetler" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+      <a href="#surec" data-tr="Süreç" data-en="Process">Süreç</a>
+      <a href="#ofis" data-tr="Ofis" data-en="Office">Ofis</a>
+    </nav>
+    <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="k">
+      <div class="metin">
+        <p class="etiket" data-tr="Bekri Mustafa Sokağı · Balat" data-en="Bekri Mustafa Street · Balat">Bekri Mustafa Sokağı · Balat</p>
+        <h1 style="margin-top:12px" data-tr="Balat'ın evlerine <em>özenle</em> bakan bir ofis" data-en="An office that looks <em>carefully</em> at Balat's houses">Balat'ın evlerine <em>özenle</em> bakan bir ofis</h1>
+        <p class="lead" data-tr="Tadilat, restorasyon ve iç mimari projeleri; satılık ve kiralık konutta danışmanlık. Evinizi ya da aradığınız evi konuşmak için yazın." data-en="Renovation, restoration and interior projects; advice on homes for sale and rent. Write to us to talk about your home or the one you are looking for.">Tadilat, restorasyon ve iç mimari projeleri; satılık ve kiralık konutta danışmanlık. Evinizi ya da aradığınız evi konuşmak için yazın.</p>
+        <div class="eylem">
+          <a class="btn wa" href="https://wa.me/905343972109?text=Merhaba%2C%20bilgi%20almak%20ve%20g%C3%B6r%C3%BC%C5%9Fme%20talep%20etmek%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="WhatsApp'tan görüşme talep et" data-en="Request a meeting on WhatsApp">WhatsApp'tan görüşme talep et</span></a>
+          <a class="btn ac" href="tel:+905343972109"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+        </div>
+        <div class="guven">
+          <span class="yildiz" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7Z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7Z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7Z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7Z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="m10 1.5 2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7Z"/></svg></span>
+          <a href="https://maps.google.com/?cid=17458489519580354185" target="_blank" rel="noopener" data-tr="Google'da 5.0 puan · 9 yorum" data-en="5.0 on Google · 9 reviews">Google'da 5.0 puan · 9 yorum</a>
+        </div>
+      </div>
+
+      <div class="cephe">
+        <span class="not" data-tr="Cumbalı cephe · görünüş" data-en="Bay-window façade · elevation">Cumbalı cephe · görünüş</span>
+        <svg viewBox="0 0 400 420" fill="none" stroke="#2a2c2e" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true">
+          <!-- ground & dimension lines -->
+          <path d="M20 392h360" stroke-width="1.6"/>
+          <g stroke="#b4553a" stroke-width=".8">
+            <path d="M70 408h260M70 402v12M330 402v12"/>
+            <path d="M356 392V96M350 392h12M350 96h12"/>
+          </g>
+          <!-- main body -->
+          <path d="M70 392V150h260v242"/>
+          <!-- roof & eaves -->
+          <path d="M54 150h292M60 150l26-54h228l26 54"/>
+          <path d="M86 96h228" stroke-width="1.6"/>
+          <path d="M120 96V82h22v14" />
+          <!-- cumba (bay) -->
+          <path d="M98 300V170h204v130"/>
+          <path d="M92 170h216M92 165h216"/>
+          <path d="M98 300l14 22h176l14-22"/>
+          <path d="M120 322l-6 10M280 322l6 10M200 322v10"/>
+          <!-- bay windows -->
+          <g>
+            <rect x="112" y="186" width="44" height="90"/><path d="M134 186v90M112 216h44"/>
+            <rect x="178" y="186" width="44" height="90"/><path d="M200 186v90M178 216h44"/>
+            <rect x="244" y="186" width="44" height="90"/><path d="M266 186v90M244 216h44"/>
+          </g>
+          <path d="M106 282h188" stroke-width=".8"/>
+          <!-- ground floor -->
+          <rect x="176" y="326" width="48" height="66" stroke="#b4553a"/>
+          <path d="M176 342a24 16 0 0 1 48 0" stroke="#b4553a"/>
+          <path d="M200 342v50" stroke="#b4553a" stroke-width=".8"/>
+          <rect x="94" y="340" width="40" height="40"/><path d="M114 340v40M94 360h40"/>
+          <rect x="266" y="340" width="40" height="40"/><path d="M286 340v40M266 360h40"/>
+          <path d="M170 392v-4h60v4" />
+          <!-- hatch on base -->
+          <g stroke-width=".5" stroke="#55585b"><path d="M70 392l8-8M80 392l8-8M90 392l8-8M310 392l8-8M320 392l8-8"/></g>
+          <!-- axes -->
+          <g stroke="#c9c3b8" stroke-dasharray="4 4" stroke-width=".8"><path d="M200 60v340M30 246h300"/></g>
+          <circle cx="200" cy="52" r="8" stroke="#b4553a" stroke-width=".8"/>
+          <text x="200" y="55" font-size="9" fill="#b4553a" stroke="none" text-anchor="middle" font-family="Manrope,sans-serif">A</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="b" id="hizmetler">
+    <div class="k">
+      <div class="bas">
+        <span class="no">01</span>
+        <h2 data-tr="Hizmetler" data-en="Services">Hizmetler</h2>
+        <span class="rozet" data-tr="Örnek hizmet listesi — sizinle güncellenecek" data-en="Sample service list — to be updated with you">Örnek hizmet listesi — sizinle güncellenecek</span>
+      </div>
+      <div class="pafta">
+        <ul>
+          <li><span class="kod">A-01</span><div class="ic"><h3 data-tr="Tadilat ve restorasyon projeleri" data-en="Renovation and restoration projects">Tadilat ve restorasyon projeleri</h3><p data-tr="Mevcut yapının ihtiyacına göre yenileme projesi." data-en="Renewal plans shaped by what the building needs.">Mevcut yapının ihtiyacına göre yenileme projesi.</p></div></li>
+          <li><span class="kod">A-02</span><div class="ic"><h3 data-tr="İç mimari" data-en="Interior design">İç mimari</h3><p data-tr="Mekân düzeni, malzeme ve renk seçimi." data-en="Layout, materials and colour choices.">Mekân düzeni, malzeme ve renk seçimi.</p></div></li>
+          <li><span class="kod">A-03</span><div class="ic"><h3 data-tr="Proje çizimi" data-en="Project drawings">Proje çizimi</h3><p data-tr="Plan, kesit ve görünüş çizimleri." data-en="Plans, sections and elevations.">Plan, kesit ve görünüş çizimleri.</p></div></li>
+          <li><span class="kod">A-04</span><div class="ic"><h3 data-tr="Tarihi yapılarda yenileme danışmanlığı" data-en="Advice on renewing historic buildings">Tarihi yapılarda yenileme danışmanlığı</h3><p data-tr="Eski evin dokusunu koruyarak yenileme üzerine görüş." data-en="Guidance on renewing an old house while keeping its character.">Eski evin dokusunu koruyarak yenileme üzerine görüş.</p></div></li>
+          <li><span class="kod">G-01</span><div class="ic"><h3 data-tr="Satılık ve kiralık konut danışmanlığı" data-en="Homes for sale and rent">Satılık ve kiralık konut danışmanlığı</h3><p data-tr="Aradığınız ya da elinizdeki konut için yol gösterme." data-en="Guidance on the home you are looking for or the one you own.">Aradığınız ya da elinizdeki konut için yol gösterme.</p></div></li>
+          <li><span class="kod">G-02</span><div class="ic"><h3 data-tr="Ekspertiz öncesi ön değerlendirme" data-en="Pre-appraisal assessment">Ekspertiz öncesi ön değerlendirme</h3><p data-tr="Yapının durumuna dair ilk bakış ve görüşme." data-en="A first look at the building's condition and a conversation.">Yapının durumuna dair ilk bakış ve görüşme.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="b" id="surec">
+    <div class="k">
+      <div class="bas">
+        <span class="no">02</span>
+        <h2 data-tr="Nasıl başlıyoruz?" data-en="How do we start?">Nasıl başlıyoruz?</h2>
+      </div>
+      <div class="adim">
+        <div><h3 data-tr="Yazın ya da arayın" data-en="Write or call">Yazın ya da arayın</h3><p data-tr="Evinizi, işinizi ya da aradığınız konutu kısaca anlatın." data-en="Tell us briefly about your home, your project or what you are looking for.">Evinizi, işinizi ya da aradığınız konutu kısaca anlatın.</p></div>
+        <div><h3 data-tr="Görüşme" data-en="Meeting">Görüşme</h3><p data-tr="Ofiste ya da yerinde, uygun bir zamanda konuşalım." data-en="Let's talk at the office or on site, at a time that suits you.">Ofiste ya da yerinde, uygun bir zamanda konuşalım.</p></div>
+        <div><h3 data-tr="Yol haritası" data-en="A clear plan">Yol haritası</h3><p data-tr="İhtiyaca göre atılacak adımları birlikte netleştirelim." data-en="Together we set out the steps that fit your needs.">İhtiyaca göre atılacak adımları birlikte netleştirelim.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="b">
+    <div class="k">
+      <div class="bas">
+        <span class="no">03</span>
+        <h2 data-tr="Ofisten kareler" data-en="From the office">Ofisten kareler</h2>
+      </div>
+      <div class="galeri">
+        <div class="kare"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#c9c3b8" stroke-width="1" aria-hidden="true"><path d="M0 150h320M40 150V70h90v80M150 150V50h60l20 20v80M250 150V90h50v60"/><path d="M60 90h20v20H60zM90 90h20v20H90zM165 70h18v24h-18zM195 70h18v24h-18zM265 105h20v20h-20z"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kare"><svg viewBox="0 0 160 200" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#c9c3b8" stroke-width="1" aria-hidden="true"><path d="M20 180h120M30 180V40h100v140M30 80h100M60 40v140M100 40v140"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kare"><svg viewBox="0 0 160 200" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#c9c3b8" stroke-width="1" aria-hidden="true"><circle cx="80" cy="90" r="46"/><path d="M80 30v120M20 90h120M47 57l66 66M113 57l-66 66"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="b" id="ofis">
+    <div class="k">
+      <div class="bas">
+        <span class="no">04</span>
+        <h2 data-tr="Ofis ve saatler" data-en="Office and hours">Ofis ve saatler</h2>
+      </div>
+      <div class="yer">
+        <div class="antet">
+          <div>
+            <span class="etiket" data-tr="Adres" data-en="Address">Adres</span>
+            <p class="adr">Balat Mh., Bekri Mustafa Sk. No:1<br>34087 Fatih / İstanbul</p>
+          </div>
+          <div>
+            <span class="etiket" data-tr="Telefon" data-en="Phone">Telefon</span>
+            <a class="tel" href="tel:+905343972109">0534 397 21 09</a>
+          </div>
+          <div>
+            <span class="etiket" data-tr="Durum" data-en="Status">Durum</span>
+            <span class="durum" id="durum"><i></i><span>Şu an açık</span></span>
+          </div>
+          <div class="bt" style="grid-column:1/-1">
+            <a class="btn wa" href="https://maps.google.com/?cid=17458489519580354185" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+            <a class="btn ac" href="tel:+905343972109"><span data-tr="Ara" data-en="Call">Ara</span></a>
+          </div>
+        </div>
+        <div class="antet">
+          <div>
+            <span class="etiket" data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</span>
+            <table><tbody id="saatler"></tbody></table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="b">
+    <div class="k puan">
+      <p class="sayi">5.0</p>
+      <div>
+        <p class="etiket" style="margin-bottom:8px" data-tr="Google puanı" data-en="Google rating">Google puanı</p>
+        <p data-tr="Google'da 9 yorumla 5.0 puan. Yorumların tamamını Google'da okuyabilirsiniz." data-en="Rated 5.0 on Google from 9 reviews. You can read them all on Google.">Google'da 9 yorumla 5.0 puan. Yorumların tamamını Google'da okuyabilirsiniz.</p>
+        <a class="btn ac" style="margin-top:16px" href="https://maps.google.com/?cid=17458489519580354185" target="_blank" rel="noopener"><span data-tr="Yorumları oku" data-en="Read the reviews">Yorumları oku</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="k">
+    <b>Berra Mimarlık Gayrimenkul</b>
+    <span>Balat Mh., Bekri Mustafa Sk. No:1, 34087 Fatih / İstanbul · <a href="tel:+905343972109">0534 397 21 09</a></span>
+    <span data-tr="Bu sayfa Berra Mimarlık Gayrimenkul için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Berra Mimarlık Gayrimenkul.">Bu sayfa Berra Mimarlık Gayrimenkul için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a href="tel:+905343972109"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa" href="https://wa.me/905343972109?text=Merhaba%2C%20bilgi%20almak%20ve%20g%C3%B6r%C3%BC%C5%9Fme%20talep%20etmek%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span>WhatsApp</span></a>
+  <a href="https://maps.google.com/?cid=17458489519580354185" target="_blank" rel="noopener"><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"08:00–20:00","Salı":"08:00–20:00","Çarşamba":"08:00–20:00","Perşembe":"08:00–20:00","Cuma":"08:00–20:00","Cumartesi":"08:00–20:00","Pazar":"08:00–20:00"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+  function dk(t){ const [h,m] = t.split(":").map(Number); return h*60+m; }
+  function saatleriCiz(){
+    const s = new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Istanbul"}));
+    const g = s.getDay(), su = s.getHours()*60+s.getMinutes();
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(i =>
+      `<tr class="${i===g?"bugun":""}"><td>${(dil==="tr"?TR:EN)[i]}</td><td>${SAATLER[TR[i]].replace("–"," – ")}</td></tr>`).join("");
+    const [a,b] = SAATLER[TR[g]].split("–").map(dk);
+    const acik = su >= a && su < b;
+    const d = document.getElementById("durum");
+    d.classList.toggle("kapali", !acik);
+    d.querySelector("span").textContent = acik ? (dil==="tr"?"Şu an açık":"Open now") : (dil==="tr"?"Şu an kapalı":"Closed now");
+  }
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+</script>
+</body>
+</html>

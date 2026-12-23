@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Şımarık Mangal · Mürselpaşa Caddesi, Fatih</title>
+<meta name="description" content="Şımarık Mangal, Mürselpaşa Cd. No:149, Fatih / İstanbul. Her gün 10:00–03:00. Google'da 4.4 puan.">
+<meta name="theme-color" content="#12100f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--komur:#12100f;--komur2:#1f1a18;--cizgi:#40352f;--kor:#ff6a1a;--koz:#c8281a;--kemik:#f3e9da;--kul:#bcaea0;
+    --bas:"Rubik Mono One","Arial Black",Impact,sans-serif;--yazi:"Rubik",-apple-system,"Segoe UI",Arial,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font:400 17px/1.55 var(--yazi);background:var(--komur);color:var(--kemik);overflow-x:clip;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none} button,select{font:inherit;color:inherit} button{background:none;border:0;cursor:pointer}
+  ul{list-style:none} svg{display:block} .i{width:20px;height:20px;flex:none}
+  :focus-visible{outline:3px solid var(--kemik);outline-offset:3px}
+  .kap{max-width:1140px;margin:0 auto;padding:0 20px}
+  h2,h3{font-family:var(--bas);font-weight:400;line-height:1.12;letter-spacing:-.03em;word-spacing:-.35em}
+  h2{font-size:clamp(25px,4.3vw,46px)}
+  .ornek{background:var(--komur2);color:var(--kul);font-size:13px;line-height:1.4;text-align:center;padding:7px 16px}
+  header{display:flex;align-items:center;gap:28px;padding:14px 0}
+  header .st{margin-right:auto;font-weight:500;font-size:16px;line-height:1.3;display:flex;align-items:center;gap:9px}
+  header .st::before{content:"";width:11px;height:11px;border-radius:50%;background:#6a5f58;flex:none}
+  header .st.acik::before{background:var(--kor);box-shadow:0 0 0 4px rgba(255,106,26,.25)}
+  header nav{display:none;gap:26px;font-weight:500} header nav a:hover{color:var(--kor)}
+  #dil{min-width:46px;height:44px;background:var(--komur2);border-radius:8px;font-weight:700;font-size:15px} #dil:hover{background:var(--koz)}
+
+  /* isim şişte: çubuk yalnızca harf parçalarının arkasından geçer */
+  .kahraman{overflow:hidden;padding-bottom:40px}
+  .isim{--h:clamp(30px,10.9vw,78px);font-weight:400;padding:22px 0 10px;transform:rotate(-3deg);transform-origin:left center}
+  .satir{position:relative;display:flex;gap:calc(var(--h)*.07);width:max-content;padding:0 calc(var(--h)*.28)}
+  .satir.iki2{margin:calc(var(--h)*.24) 0 0 calc(var(--h)*.55)}
+  .satir::before{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;border-radius:2px;background:var(--kul)}
+  .satir span{position:relative;display:grid;place-items:center;width:var(--h);height:calc(var(--h)*1.2);border-radius:calc(var(--h)*.2);background:var(--kor);color:var(--komur);font:400 calc(var(--h)*.76)/1 var(--bas);transform:rotate(var(--r));transition:transform .25s cubic-bezier(.3,1.8,.5,1)}
+  .satir span:nth-child(3n+2){background:var(--koz);color:#fff} .satir span:nth-child(3n){background:var(--kemik)}
+  .satir span:hover{transform:rotate(calc(var(--r)*-3)) translateY(-8%)}
+  .slogan{font-size:clamp(23px,2.7vw,32px);font-weight:700;line-height:1.2;margin:18px 0 10px;text-wrap:balance}
+  .giris{max-width:31em;color:#dccfc0;margin-bottom:20px}
+  .dugmeler{display:flex;flex-wrap:wrap;gap:10px}
+  .d{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:10px;font-weight:700;border:2px solid transparent;transition:background .15s,color .15s}
+  .dolu{background:var(--kor);color:var(--komur)} .dolu:hover{background:#ff8a47}
+  .bos{border-color:#7a6c62} .bos:hover{background:var(--kemik);color:var(--komur);border-color:var(--kemik)}
+  .puan{display:inline-block;margin-top:18px;font-weight:500;text-decoration:underline;text-decoration-color:var(--kor);text-decoration-thickness:2px;text-underline-offset:6px}
+  .sahne{position:relative;margin-top:14px}
+  .sahne svg{width:100%} .kiv{position:absolute;inset:0 0 22%;overflow:hidden;pointer-events:none}
+  .kiv i{position:absolute;left:var(--x);bottom:0;width:var(--b);height:var(--b);border-radius:50%;background:#ffab5e;opacity:0;animation:uc var(--s) linear var(--g) infinite}
+  @keyframes uc{0%{bottom:0;opacity:0}12%{opacity:1}70%{opacity:.85}100%{bottom:100%;opacity:0;transform:translateX(var(--k)) scale(.3)}}
+  .k0{animation:nefes 3s ease-in-out infinite alternate}.k1{animation:nefes 2.2s ease-in-out -1s infinite alternate}
+  @keyframes nefes{to{opacity:.55}}
+  .isi{transition:opacity .4s;opacity:.55} .harli .isi{opacity:1} .harli .kiv i{animation-duration:calc(var(--s)*.35);background:#ffd08a}
+  .yelle{display:block;margin:12px auto 0;min-height:44px;padding:0 18px;font-weight:500;color:var(--kor);border-bottom:2px solid var(--koz)} .yelle:hover{color:var(--kemik)}
+
+  .masa{background:var(--koz);color:#fff;padding:52px 0}
+  .masa p{max-width:32em;margin-top:12px}
+  .form{display:grid;gap:18px;margin-top:26px} .et{display:block;font-weight:500;margin-bottom:8px}
+  .sec{display:flex;gap:8px} .sec button{flex:1;min-height:50px;padding:0 6px;border-radius:10px;background:#9c1b10;font-weight:500} .sec button:hover{background:#7f140b}
+  .sec button[aria-pressed=true]{background:var(--kemik);color:var(--komur);font-weight:700}
+  .say{display:grid;grid-template-columns:54px 1fr 54px;align-items:center;background:#9c1b10;border-radius:10px;height:50px;text-align:center}
+  .say button{height:50px;font-size:26px;font-weight:500;border-radius:10px} .say button:hover{background:#7f140b} .say output{font-weight:700;font-size:19px}
+  select{width:100%;height:50px;border:0;border-radius:10px;appearance:none;-webkit-appearance:none;background:#9c1b10 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M2 2l6 6 6-6' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 18px center;padding:0 44px 0 16px;font-weight:700;font-size:18px}
+  .masa .dolu{background:var(--komur);color:#fff} .masa .dolu:hover{background:#372d29}
+
+  .menu{padding:64px 0}
+  .ust{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:26px}
+  .not{border:1px solid var(--kor);color:#ffb488;border-radius:6px;padding:4px 12px;font-size:15px}
+  .menu li{padding:20px 0 16px;border-top:1px solid var(--cizgi)}
+  .menu h3{font-size:clamp(20px,2.3vw,26px)} .menu .ad p{color:var(--kul);margin-top:3px}
+  .sis{width:100%;max-width:400px;margin-top:14px;transform:rotate(-1.6deg);transition:transform .3s} .menu li:nth-child(even) .sis{transform:rotate(1.4deg)} .menu li:hover .sis{transform:rotate(0) translateX(6px)}
+.kutu .sis{max-width:300px;margin:10px 0 14px}
+  .ay{display:flex;justify-content:space-between;align-items:center;gap:20px} .bardak{width:62px;flex:none;transform:rotate(5deg)}
+
+  .foto{padding:0 0 64px} .raf{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+  .kutu{min-height:170px;background:var(--komur2);border-radius:12px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;border-bottom:5px solid var(--koz)}
+  .kutu:first-child{grid-column:1/-1;border-color:var(--kor)} .kutu .i{width:28px;height:28px;color:var(--kor)}
+  .kutu b{display:block;font-size:19px;line-height:1.25} .kutu small{display:block;font-size:14px;line-height:1.35;color:var(--kul);margin-top:3px}
+
+  .gel{background:var(--kemik);color:var(--komur);padding:56px 0 64px} .gel :focus-visible{outline-color:var(--koz)}
+  .cift{display:grid;gap:44px} .gece{margin-top:12px;max-width:30em}
+  table{width:100%;border-collapse:collapse;margin-top:20px;font-variant-numeric:tabular-nums} td{padding:11px 12px;border-bottom:1px solid #d5c6b2} td+td{text-align:right}
+  tr.bugun td{background:var(--komur);color:var(--kemik);font-weight:700;border-color:transparent} tr.bugun td:first-child{border-radius:8px 0 0 8px} tr.bugun td:last-child{border-radius:0 8px 8px 0;color:#ff8a47}
+  address{font-style:normal;font-weight:700;font-size:clamp(23px,2.8vw,30px);line-height:1.3;margin:16px 0} .tl{display:inline-block;font-weight:700;font-size:21px;margin-bottom:22px}
+  .gel .dolu{background:var(--koz);color:#fff} .gel .dolu:hover{background:#a31d11} .gel .bos{border-color:var(--komur)} .gel .bos:hover{background:var(--komur);color:var(--kemik)}
+  .gel .dugmeler .d{flex:1 1 175px;white-space:nowrap} .g{margin-top:24px;padding-top:18px;border-top:1px solid #d5c6b2} .g .puan{margin:0;text-decoration-color:var(--koz)}
+  footer{padding:24px 0 108px;color:var(--kul);font-size:15px} footer .kap{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+  .cubuk{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--komur);border-top:1px solid var(--cizgi)}
+  .cubuk .d{min-height:48px;padding:0 8px;font-size:16px;gap:7px}
+  @media(min-width:900px){
+    header nav{display:flex} .ilk{display:grid;grid-template-columns:1.12fr 1fr;gap:36px;align-items:center;padding:14px 0 20px} .isim{--h:clamp(56px,6vw,74px)}
+    .masa .kap{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center} .form{margin:0;grid-template-columns:1fr 1fr} .form>:first-child,.form>.d{grid-column:1/-1}
+    .menu,.foto{padding-top:84px} .foto{padding:0 0 88px} .menu ul{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+    .raf{grid-template-columns:2fr 1fr 1fr} .kutu,.kutu:first-child{grid-column:auto;min-height:270px}
+    .cift{grid-template-columns:1fr 1fr;gap:72px} .cubuk{display:none} footer{padding-bottom:28px}
+  }
+  @media(max-width:899px){.ilk .dugmeler .d{flex:1 1 auto}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important;animation:none!important} .kiv i{bottom:var(--y);opacity:.75}}
+</style>
+</head>
+<body>
+<div class="ornek" data-tr="Bu sayfa Şımarık Mangal için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Şımarık Mangal.">Bu sayfa Şımarık Mangal için hazırlanmış bir örnek tasarımdır.</div>
+
+<div class="kahraman"><div class="kap">
+  <header>
+    <span class="st" id="durum" aria-live="polite"></span>
+    <nav aria-label="Bölümler / Sections">
+      <a href="#masa" data-tr="Masa ayırt" data-en="Book a table">Masa ayırt</a>
+      <a href="#menu" data-tr="Menü" data-en="Menu">Menü</a>
+      <a href="#gel" data-tr="Saatler ve adres" data-en="Hours and address">Saatler ve adres</a>
+    </nav>
+    <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+  </header>
+  <div class="ilk">
+    <div>
+      <h1 class="isim" aria-label="Şımarık Mangal"><span class="satir "><span style="--r:-3deg">Ş</span><span style="--r:2deg">I</span><span style="--r:-2deg">M</span><span style="--r:4deg">A</span><span style="--r:-3deg">R</span><span style="--r:2deg">I</span><span style="--r:-4deg">K</span></span><span class="satir iki2"><span style="--r:-3deg">M</span><span style="--r:2deg">A</span><span style="--r:-2deg">N</span><span style="--r:4deg">G</span><span style="--r:-3deg">A</span><span style="--r:2deg">L</span></span></h1>
+      <p class="slogan" data-tr="Adı şımarık, ızgarası ciddi." data-en="Spoilt by name, serious at the grill.">Adı şımarık, ızgarası ciddi.</p>
+      <p class="giris" data-tr="Mürselpaşa Caddesi'nde mangal. Her gün 10:00'dan gece 03:00'e kadar ocağın başındayız." data-en="Charcoal grill on Mürselpaşa Street. At the fire every day from 10:00 until 03:00 at night.">Mürselpaşa Caddesi'nde mangal. Her gün 10:00'dan gece 03:00'e kadar ocağın başındayız.</p>
+      <div class="dugmeler">
+        <a class="d dolu" href="https://wa.me/905324270086?text=Merhaba%2C%20masa%20ay%C4%B1rtmak%20istiyorum." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><g id="i-wa"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.8 1c-.2.2-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.2 1.2Z"/></g></svg><span data-tr="WhatsApp'tan masa ayırt" data-en="Book a table on WhatsApp">WhatsApp'tan masa ayırt</span></a>
+        <a class="d bos" href="tel:+905324270086"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><g id="i-tel"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></g></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+      </div>
+      <a class="puan" href="https://maps.google.com/?cid=629095595228936758" target="_blank" rel="noopener"><span data-tr="Google'da 4.4 puan · 46 yorum" data-en="4.4 on Google · 46 reviews">Google'da 4.4 puan · 46 yorum</span></a>
+    </div>
+    <div>
+      <div class="sahne" id="sahne">
+      <svg viewBox="0 0 500 350" aria-hidden="true">
+        <defs><radialGradient id="isi"><stop offset="0" stop-color="#ff6a1a" stop-opacity=".6"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient></defs>
+        <ellipse class="isi" cx="250" cy="225" rx="250" ry="180" fill="url(#isi)"/>
+        <path d="M38 262h424v26H38Z" fill="#5c130b"/><polygon points="61,264 52,270 43,266 41,258 49,254 59,256" fill="#8f1f12" class="k0"/><polygon points="81,266 70,271 60,268 58,259 67,253 79,257" fill="#3a1a12" class="k1"/><polygon points="96,281 87,286 77,282 74,274 84,269 94,272" fill="#8f1f12" class="k2"/><polygon points="109,286 100,291 92,288 88,280 98,275 108,278" fill="#3a1a12" class="k0"/><polygon points="131,269 119,276 105,272 103,260 116,252 128,257" fill="#e8401a" class="k1"/><polygon points="143,273 134,281 122,276 119,265 130,258 142,263" fill="#c8281a" class="k2"/><polygon points="157,278 149,283 139,279 140,272 147,266 158,269" fill="#3a1a12" class="k0"/><polygon points="177,284 168,290 158,286 158,278 165,274 174,277" fill="#c8281a" class="k1"/><polygon points="188,262 180,268 170,264 170,256 178,251 189,253" fill="#ff8f3a" class="k2"/><polygon points="203,273 195,277 187,275 184,267 193,262 202,264" fill="#ff6a1a" class="k0"/><polygon points="224,276 213,283 199,279 197,267 210,262 223,265" fill="#e8401a" class="k1"/><polygon points="241,278 228,285 215,281 211,269 224,263 236,266" fill="#c8281a" class="k2"/><polygon points="249,287 241,293 228,288 228,279 238,272 249,277" fill="#ff6a1a" class="k0"/><polygon points="272,283 261,288 251,286 248,276 258,269 270,274" fill="#3a1a12" class="k1"/><polygon points="288,264 276,270 260,267 261,255 272,248 286,253" fill="#ff8f3a" class="k2"/><polygon points="302,268 293,273 281,270 281,261 290,255 300,260" fill="#e8401a" class="k0"/><polygon points="311,276 303,281 293,278 294,270 301,265 311,268" fill="#ff6a1a" class="k1"/><polygon points="331,287 322,294 310,289 308,279 318,272 332,277" fill="#ff8f3a" class="k2"/><polygon points="345,265 335,270 325,267 321,258 332,253 342,256" fill="#8f1f12" class="k0"/><polygon points="366,277 357,284 347,279 346,271 355,266 364,269" fill="#ff8f3a" class="k1"/><polygon points="379,284 368,291 356,285 351,275 365,266 380,271" fill="#c8281a" class="k2"/><polygon points="396,286 384,293 373,288 370,278 381,274 394,277" fill="#ff6a1a" class="k0"/><polygon points="412,279 401,285 388,281 389,272 398,265 409,270" fill="#ff8f3a" class="k1"/><polygon points="430,264 417,271 403,267 403,256 414,249 427,254" fill="#ff8f3a" class="k2"/><polygon points="448,278 437,285 423,280 423,269 433,261 446,267" fill="#ff6a1a" class="k0"/><polygon points="460,278 450,284 439,280 437,270 446,264 458,267" fill="#c8281a" class="k1"/>
+        <path d="M24 280h452l-26 42H50Z" fill="#2b2624"/><path d="M24 280h452" stroke="#6a5f58" stroke-width="5" stroke-linecap="round"/>
+        <path d="M92 322l-12 26M408 322l12 26" stroke="#6a5f58" stroke-width="7" stroke-linecap="round"/>
+        <g fill="#ff6a1a"><circle cx="190" cy="301" r="4"/><circle cx="220" cy="301" r="4"/><circle cx="250" cy="301" r="4"/><circle cx="280" cy="301" r="4"/><circle cx="310" cy="301" r="4"/></g>
+        <g transform="translate(36 126) rotate(-5) scale(1.36)"><g id="cubuk"><path d="M22 22H306l12 0" stroke="#b9ada0" stroke-width="3.500" stroke-linecap="round"/><circle cx="13" cy="22" r="8" fill="none" stroke="#b9ada0" stroke-width="3.500"/></g><g id="p-sebze"><circle cx="76" cy="22" r="16" fill="#d2301c"/><path d="M68 15q8 6 16 0" stroke="#5c120a" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="100" y="7" width="24" height="30" rx="7" fill="#6d8a35" transform="rotate(5 112 22)"/><ellipse cx="146" cy="22" rx="15" ry="16" fill="#f3e9da"/><ellipse cx="146" cy="22" rx="9" ry="10" fill="none" stroke="#c9a9a0" stroke-width="2.500"/><rect x="168" y="10" width="40" height="24" rx="12" fill="#5a3252"/><path d="M175 16h26" stroke="#8b5a82" stroke-width="3" stroke-linecap="round"/><circle cx="230" cy="22" r="16" fill="#d2301c"/><path d="M222 15q8 6 16 0" stroke="#5c120a" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="252" y="7" width="22" height="30" rx="7" fill="#e79a35" transform="rotate(-5 263 22)"/></g></g>
+        <g transform="translate(22 170) rotate(-3) scale(1.42)"><use href="#cubuk"/><g id="p-tavuk"><rect x="60" y="8.5" width="30" height="27" rx="8" fill="#e79a35" transform="rotate(5 75 22)"/><path d="M70 13l-3 17M80 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="96" y="8.5" width="30" height="27" rx="8" fill="#e79a35" transform="rotate(-5 111 22)"/><path d="M106 13l-3 17M116 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="136" y="7" width="20" height="30" rx="5" fill="#c8281a" transform="rotate(6 146 22)"/><rect x="168" y="8.5" width="30" height="27" rx="8" fill="#e79a35" transform="rotate(-5 183 22)"/><path d="M178 13l-3 17M188 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="208" y="7" width="20" height="30" rx="5" fill="#6d8a35" transform="rotate(6 218 22)"/><rect x="240" y="8.5" width="30" height="27" rx="8" fill="#e79a35" transform="rotate(-5 255 22)"/><path d="M250 13l-3 17M260 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/></g></g>
+        <g transform="translate(28 222) rotate(-6) scale(1.4)"><use href="#cubuk"/><g id="p-adana"><path d="M62 13q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q10 9 0 18q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-10-9 0-18Z" fill="#c5391f"/><path d="M76 16l-5 12M92 16l-5 12M108 16l-5 12M124 16l-5 12M140 16l-5 12M156 16l-5 12M172 16l-5 12M188 16l-5 12M204 16l-5 12M220 16l-5 12M236 16l-5 12M252 16l-5 12" stroke="#6e1a10" stroke-width="3" stroke-linecap="round" fill="none"/></g></g>
+      </svg>
+      <div class="kiv" aria-hidden="true"><i style="--x:39%;--k:11px;--b:4px;--s:2.4s;--g:-1.7s;--y:68%"></i><i style="--x:47%;--k:30px;--b:4px;--s:3.0s;--g:-3.5s;--y:19%"></i><i style="--x:45%;--k:-23px;--b:4px;--s:3.4s;--g:-0.2s;--y:10%"></i><i style="--x:50%;--k:4px;--b:4px;--s:2.6s;--g:-4.3s;--y:27%"></i><i style="--x:88%;--k:15px;--b:5px;--s:4.1s;--g:-2.2s;--y:44%"></i><i style="--x:30%;--k:-29px;--b:8px;--s:3.9s;--g:-3.3s;--y:72%"></i><i style="--x:29%;--k:33px;--b:8px;--s:3.8s;--g:-3.7s;--y:10%"></i><i style="--x:86%;--k:-5px;--b:4px;--s:2.5s;--g:-0.6s;--y:54%"></i><i style="--x:25%;--k:14px;--b:6px;--s:3.7s;--g:-2.8s;--y:88%"></i><i style="--x:80%;--k:-3px;--b:6px;--s:3.0s;--g:-2.1s;--y:16%"></i><i style="--x:76%;--k:34px;--b:4px;--s:4.0s;--g:-0.3s;--y:68%"></i><i style="--x:44%;--k:-25px;--b:5px;--s:3.0s;--g:-3.4s;--y:37%"></i><i style="--x:70%;--k:29px;--b:6px;--s:2.6s;--g:-4.1s;--y:44%"></i><i style="--x:17%;--k:-9px;--b:4px;--s:3.8s;--g:-1.5s;--y:46%"></i><i style="--x:84%;--k:-17px;--b:4px;--s:3.6s;--g:-2.2s;--y:20%"></i><i style="--x:39%;--k:28px;--b:5px;--s:4.1s;--g:-1.3s;--y:67%"></i><i style="--x:71%;--k:-19px;--b:8px;--s:2.9s;--g:-4.4s;--y:68%"></i><i style="--x:14%;--k:3px;--b:6px;--s:2.6s;--g:-2.3s;--y:65%"></i></div></div>
+      <button class="yelle" id="yelle" type="button" data-tr="Közü yelle" data-en="Fan the coals">Közü yelle</button>
+    </div>
+  </div>
+</div></div>
+
+<main>
+<section class="masa" id="masa"><div class="kap">
+  <div>
+    <h2 data-tr="MASANIZI AYIRIN" data-en="BOOK YOUR TABLE">MASANIZI AYIRIN</h2>
+    <p data-tr="Günü, saati, kaç kişi olduğunuzu seçin; mesajınız WhatsApp'ta hazır açılsın." data-en="Pick the day, time and party size; your message opens ready to send in WhatsApp.">Günü, saati, kaç kişi olduğunuzu seçin; mesajınız WhatsApp'ta hazır açılsın.</p>
+  </div>
+  <div class="form">
+    <div><span class="et" data-tr="Gün" data-en="Day">Gün</span><div class="sec" id="gunler"><button type="button" data-gun="Bugün" aria-pressed="true" data-tr="Bugün" data-en="Today">Bugün</button><button type="button" data-gun="Yarın" aria-pressed="false" data-tr="Yarın" data-en="Tomorrow">Yarın</button><button type="button" data-gun="Hafta sonu" aria-pressed="false" data-tr="Hafta sonu" data-en="Weekend">Hafta sonu</button></div></div>
+    <div><span class="et" data-tr="Kişi" data-en="People">Kişi</span><div class="say"><button type="button" id="az" aria-label="Azalt / Fewer">−</button><output id="kisi" aria-live="polite">4</output><button type="button" id="cok" aria-label="Artır / More">+</button></div></div>
+    <div><label class="et" for="saat" data-tr="Saat" data-en="Time">Saat</label><select id="saat"><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option selected>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option><option>22:30</option><option>23:00</option><option>23:30</option><option>00:00</option><option>00:30</option><option>01:00</option><option>01:30</option><option>02:00</option></select></div>
+    <a class="d dolu" id="gonder" href="https://wa.me/905324270086?text=Merhaba%2C%20masa%20ay%C4%B1rtmak%20istiyorum." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg><span data-tr="Mesajı WhatsApp'ta aç" data-en="Open message in WhatsApp">Mesajı WhatsApp'ta aç</span></a>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="kap">
+  <div class="ust"><h2 data-tr="ŞİŞTE NE VAR?" data-en="ON THE SKEWER">ŞİŞTE NE VAR?</h2><span class="not" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</span></div>
+  <ul>
+    <li><div class="ad"><h3 data-tr="ADANA" data-en="ADANA">ADANA</h3><p data-tr="Acılı kıyma kebabı" data-en="Spicy minced meat kebab">Acılı kıyma kebabı</p></div><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><use href="#p-adana"/></svg></li>
+    <li><div class="ad"><h3 data-tr="URFA" data-en="URFA">URFA</h3><p data-tr="Acısız kıyma kebabı" data-en="Mild minced meat kebab">Acısız kıyma kebabı</p></div><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><path d="M62 13q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q8-6 16 0q10 9 0 18q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-8 6-16 0q-10-9 0-18Z" fill="#97492b"/><path d="M76 16l-5 12M92 16l-5 12M108 16l-5 12M124 16l-5 12M140 16l-5 12M156 16l-5 12M172 16l-5 12M188 16l-5 12M204 16l-5 12M220 16l-5 12M236 16l-5 12M252 16l-5 12" stroke="#4d2114" stroke-width="3" stroke-linecap="round" fill="none"/></svg></li>
+    <li><div class="ad"><h3 data-tr="KUZU ŞİŞ" data-en="LAMB SHISH">KUZU ŞİŞ</h3><p data-tr="Kuşbaşı kuzu eti" data-en="Cubed lamb">Kuşbaşı kuzu eti</p></div><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><rect x="60" y="9.5" width="30" height="25" rx="7" fill="#a5482a" transform="rotate(4 75 22)"/><path d="M70 13l-3 17M80 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="96" y="8" width="30" height="28" rx="7" fill="#8e3b22" transform="rotate(-4 111 22)"/><path d="M106 13l-3 17M116 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="132" y="9.5" width="30" height="25" rx="7" fill="#a5482a" transform="rotate(4 147 22)"/><path d="M142 13l-3 17M152 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="168" y="8" width="30" height="28" rx="7" fill="#8e3b22" transform="rotate(-4 183 22)"/><path d="M178 13l-3 17M188 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="204" y="9.5" width="30" height="25" rx="7" fill="#a5482a" transform="rotate(4 219 22)"/><path d="M214 13l-3 17M224 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/><rect x="240" y="8" width="30" height="28" rx="7" fill="#8e3b22" transform="rotate(-4 255 22)"/><path d="M250 13l-3 17M260 13l-3 17" stroke="#3a140c" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg></li>
+    <li><div class="ad"><h3 data-tr="TAVUK ŞİŞ" data-en="CHICKEN SHISH">TAVUK ŞİŞ</h3><p data-tr="Marine tavuk, biber" data-en="Marinated chicken, pepper">Marine tavuk, biber</p></div><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><use href="#p-tavuk"/></svg></li>
+    <li><div class="ad"><h3 data-tr="KÖFTE" data-en="KÖFTE">KÖFTE</h3><p data-tr="Izgara köfte" data-en="Grilled meatballs">Izgara köfte</p></div><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><g id="p-kofte"><ellipse cx="82" cy="22" rx="20" ry="15" fill="#8a4326"/><path d="M74 14l-4 14M84 13l-4 18M94 15l-4 14" stroke="#451c10" stroke-width="3" stroke-linecap="round"/><ellipse cx="128" cy="22" rx="20" ry="15" fill="#8a4326"/><path d="M120 14l-4 14M130 13l-4 18M140 15l-4 14" stroke="#451c10" stroke-width="3" stroke-linecap="round"/><ellipse cx="174" cy="22" rx="20" ry="15" fill="#8a4326"/><path d="M166 14l-4 14M176 13l-4 18M186 15l-4 14" stroke="#451c10" stroke-width="3" stroke-linecap="round"/><ellipse cx="220" cy="22" rx="20" ry="15" fill="#8a4326"/><path d="M212 14l-4 14M222 13l-4 18M232 15l-4 14" stroke="#451c10" stroke-width="3" stroke-linecap="round"/><ellipse cx="266" cy="22" rx="20" ry="15" fill="#8a4326"/><path d="M258 14l-4 14M268 13l-4 18M278 15l-4 14" stroke="#451c10" stroke-width="3" stroke-linecap="round"/></g></svg></li>
+    <li><div class="ad"><h3 data-tr="KANAT" data-en="WINGS">KANAT</h3><p data-tr="Izgara tavuk kanat" data-en="Grilled chicken wings">Izgara tavuk kanat</p></div><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><g transform="translate(64 0)"><path d="M0 28C0 12 14 8 24 14c8 5 14 2 20-3 7-3 9 5 4 9-9 9-14 18-28 18C8 38 0 36 0 28Z" fill="#d9772a"/><path d="M8 20c5-5 11-4 15-1M12 31c6 1 11-1 15-5" stroke="#7a2d10" stroke-width="3" stroke-linecap="round" fill="none"/></g><g transform="translate(120 0)"><path d="M0 28C0 12 14 8 24 14c8 5 14 2 20-3 7-3 9 5 4 9-9 9-14 18-28 18C8 38 0 36 0 28Z" fill="#d9772a"/><path d="M8 20c5-5 11-4 15-1M12 31c6 1 11-1 15-5" stroke="#7a2d10" stroke-width="3" stroke-linecap="round" fill="none"/></g><g transform="translate(176 0)"><path d="M0 28C0 12 14 8 24 14c8 5 14 2 20-3 7-3 9 5 4 9-9 9-14 18-28 18C8 38 0 36 0 28Z" fill="#d9772a"/><path d="M8 20c5-5 11-4 15-1M12 31c6 1 11-1 15-5" stroke="#7a2d10" stroke-width="3" stroke-linecap="round" fill="none"/></g><g transform="translate(232 0)"><path d="M0 28C0 12 14 8 24 14c8 5 14 2 20-3 7-3 9 5 4 9-9 9-14 18-28 18C8 38 0 36 0 28Z" fill="#d9772a"/><path d="M8 20c5-5 11-4 15-1M12 31c6 1 11-1 15-5" stroke="#7a2d10" stroke-width="3" stroke-linecap="round" fill="none"/></g></svg></li>
+    <li><div class="ad"><h3 data-tr="KÖZ SEBZE" data-en="CHARRED VEG">KÖZ SEBZE</h3><p data-tr="Közlenmiş domates, biber, soğan, patlıcan" data-en="Fire-roasted tomato, pepper, onion, aubergine">Közlenmiş domates, biber, soğan, patlıcan</p></div><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><use href="#p-sebze"/></svg></li>
+    <li class="ay"><div class="ad"><h3 data-tr="AYRAN" data-en="AYRAN">AYRAN</h3><p data-tr="Şişe girmeyi reddeden tek kalem" data-en="The only one that refuses the skewer">Şişe girmeyi reddeden tek kalem</p></div><svg class="bardak" viewBox="0 0 60 64" aria-hidden="true"><path d="M8 14h44l-6 46H14Z" fill="#c98a5a"/><path d="M8 14h44l-1 8H9Z" fill="#8f5630"/><path d="M6 14c0-8 8-6 11-9 5-5 12-3 15 0 6-2 9 0 11 3 6-1 11 2 11 6Z" fill="#fff"/><path d="M17 30l3 24M43 30l-3 24" stroke="#8f5630" stroke-width="2.500" stroke-linecap="round"/></svg></li>
+  </ul>
+</div></section>
+
+<section class="foto" id="foto"><div class="kap">
+  <h2 data-tr="OCAK BAŞINDAN" data-en="FROM THE GRILL">OCAK BAŞINDAN</h2>
+  <div class="raf">
+    <div class="kutu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><g id="i-cam"><path d="M3 8h4l2-3h6l2 3h4v11H3Z"/><circle cx="12" cy="13" r="3.5"/></g></svg><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><use href="#p-kofte"/></svg><div><b data-tr="Mangal başı" data-en="At the grill">Mangal başı</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div></div>
+    <div class="kutu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#i-cam"/></svg><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><use href="#p-tavuk"/></svg><div><b data-tr="Masalar" data-en="The tables">Masalar</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div></div>
+    <div class="kutu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><use href="#i-cam"/></svg><svg class="sis" viewBox="0 0 320 44" aria-hidden="true"><use href="#cubuk"/><use href="#p-adana"/></svg><div><b data-tr="Gece, dışarıdan" data-en="Outside, at night">Gece, dışarıdan</b><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div></div>
+  </div>
+</div></section>
+
+<section class="gel" id="gel"><div class="kap cift">
+  <div>
+    <h2 data-tr="GECE ÜÇE KADAR" data-en="OPEN UNTIL 3 AM">GECE ÜÇE KADAR</h2>
+    <p class="gece" data-tr="Kapanış gece yarısından sonra: her akşam ertesi günün 03:00’üne kadar açığız." data-en="We close after midnight: every evening runs until 03:00 the next day.">Kapanış gece yarısından sonra: her akşam ertesi günün 03:00’üne kadar açığız.</p>
+    <table aria-label="Çalışma saatleri / Opening hours"><tbody id="saatler"></tbody></table>
+  </div>
+  <div>
+    <h2 data-tr="YERİMİZ" data-en="FIND US">YERİMİZ</h2>
+    <address>Ayvansaray Mh.,<br>Mürselpaşa Cd. No:149<br>34087 Fatih / İstanbul</address>
+    <a class="tl" href="tel:+905324270086">0532 427 00 86</a>
+    <div class="dugmeler">
+      <a class="d dolu" href="https://maps.google.com/?cid=629095595228936758" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+      <a class="d bos" href="tel:+905324270086"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-tel"/></svg><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+    </div>
+    <p class="g"><span data-tr="Google'da 4.4 puan · 46 yorum." data-en="4.4 on Google · 46 reviews.">Google'da 4.4 puan · 46 yorum.</span> <a class="puan" href="https://maps.google.com/?cid=629095595228936758" target="_blank" rel="noopener"><span data-tr="Yorumları oku" data-en="Read the reviews">Yorumları oku</span></a></p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="kap">
+  <span>Şımarık Mangal</span>
+  <span data-tr="Bu sayfa Şımarık Mangal için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Şımarık Mangal.">Bu sayfa Şımarık Mangal için hazırlanmış bir örnek tasarımdır.</span>
+</div></footer>
+
+<nav class="cubuk" aria-label="Hızlı işlemler / Quick actions">
+  <a class="d bos" href="tel:+905324270086"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="d dolu" href="https://wa.me/905324270086?text=Merhaba%2C%20masa%20ay%C4%B1rtmak%20istiyorum." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+  <a class="d bos" href="https://maps.google.com/?cid=629095595228936758" target="_blank" rel="noopener"><span data-tr="Yol" data-en="Map">Yol</span></a>
+</nav>
+
+<script>
+  const GUN = {tr:["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"], en:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]};
+  let dil = "tr";
+  const $ = id => document.getElementById(id);
+  // İstanbul saatiyle gün ve dakika
+  function simdi() {
+    const d = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    return {gun: d.getDay(), dk: d.getHours() * 60 + d.getMinutes()};
+  }
+  // Her gün 10:00–03:00. Kapanış ertesi güne sarktığı için 00:00–02:59 da açık sayılır.
+  const AC = 10 * 60, KAPA = 3 * 60;
+  let gun = "Bugün", kisi = 4;
+
+  function ciz() {
+    const s = simdi(), acik = s.dk >= AC || s.dk < KAPA, tr = dil === "tr";
+    $("saatler").innerHTML = [1,2,3,4,5,6,0].map(g =>
+      `<tr class="${g === s.gun ? "bugun" : ""}"><td>${GUN[dil][g]}</td><td>10:00 – 03:00</td></tr>`).join("");
+    $("durum").textContent = acik
+      ? (tr ? "Şu an açık, 03:00'te kapanıyor" : "Open now, closes at 03:00")
+      : (tr ? "Şu an kapalı, 10:00'da açılıyor" : "Closed now, opens at 10:00");
+    $("durum").classList.toggle("acik", acik);
+  }
+
+  function mesaj() {
+    const saat = $("saat").value, gece = saat < "10:00" ? " (gece yarısından sonra)" : "";
+    $("kisi").textContent = kisi;
+    $("gonder").href = $("gonder").href.split("?")[0] + "?text=" +
+      encodeURIComponent(`Merhaba, masa ayırtmak istiyorum: ${gun}, saat ${saat}${gece}, ${kisi} kişi.`);
+  }
+  $("gunler").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    gun = b.dataset.gun;
+    $("gunler").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    mesaj();
+  });
+  $("az").addEventListener("click", () => { kisi = Math.max(1, kisi - 1); mesaj(); });
+  $("cok").addEventListener("click", () => { kisi = Math.min(30, kisi + 1); mesaj(); });
+  $("saat").addEventListener("change", mesaj);
+
+  let har;
+  $("yelle").addEventListener("click", () => {
+    $("sahne").classList.add("harli");
+    clearTimeout(har); har = setTimeout(() => $("sahne").classList.remove("harli"), 2600);
+  });
+  $("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr][data-en]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    $("dil").textContent = dil === "tr" ? "EN" : "TR";
+    ciz();
+  });
+  ciz();
+  setInterval(ciz, 60000);
+  mesaj();
+</script>
+</body>
+</html>

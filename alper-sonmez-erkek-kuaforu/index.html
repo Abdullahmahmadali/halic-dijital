@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Alper Sönmez Erkek Kuaförü · Karagümrük, Fatih</title>
+<meta name="description" content="Alper Sönmez Erkek Kuaförü, Karagümrük, Fatih. Google'da 5.0 puan. Randevu için WhatsApp.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --beyaz:#ffffff; --kirik:#f6f6f2; --siyah:#111111; --gri:#5c5c58; --cizgi:#e3e3dc;
+    --zeytin:#5a6b2f; --zeytin-koyu:#46541f; --zeytin-acik:#eef1e3;
+    --bas:"Bebas Neue",Impact,"Arial Narrow",sans-serif;
+    --yuz:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--beyaz);color:var(--siyah);font-family:var(--yuz);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  :focus-visible{outline:2px solid var(--zeytin);outline-offset:3px}
+  .ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .kap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .bas{font-family:var(--bas);font-weight:400;letter-spacing:.02em;line-height:.92;margin:0}
+  .etiket{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--zeytin)}
+
+  .ornek{background:var(--siyah);color:#d9d9d2;text-align:center;font-size:12px;padding:7px 16px;letter-spacing:.02em}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--cizgi)}
+  header .kap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+  .logo{display:flex;align-items:center;gap:10px}
+  .logo .rozet{width:34px;height:34px;border:1.5px solid var(--siyah);display:grid;place-items:center;font-size:19px}
+  .logo b{font-family:var(--bas);font-weight:400;font-size:23px;letter-spacing:.04em;line-height:1}
+  nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:500}
+  nav a:hover{color:var(--zeytin)}
+  #dil{border:1.5px solid var(--siyah);background:none;font-weight:700;font-size:12px;letter-spacing:.1em;padding:6px 10px;cursor:pointer;color:var(--siyah)}
+  #dil:hover{background:var(--siyah);color:var(--beyaz)}
+
+  .hero{padding:44px 0 36px}
+  .hero .kap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(64px,13vw,132px);margin:14px 0 6px}
+  .hero h1 span{display:block;color:var(--zeytin)}
+  .hero .alt{font-family:var(--bas);font-size:clamp(24px,4vw,34px);letter-spacing:.12em;color:var(--gri);margin:0 0 18px}
+  .hero p.giris{max-width:460px;color:var(--gri);margin:0 0 24px;font-size:17px}
+  .puan{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--cizgi);padding:8px 14px 8px 10px;font-size:14px;margin-bottom:26px;transition:border-color .2s}
+  .puan:hover{border-color:var(--zeytin)}
+  .yildiz{display:flex;gap:2px;color:var(--zeytin)}
+  .yildiz svg{width:15px;height:15px;fill:currentColor}
+  .puan b{font-weight:700}
+  .butonlar{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;font-weight:700;font-size:15px;border:1.5px solid var(--siyah);transition:background .2s,color .2s,border-color .2s}
+  .btn .ic{font-size:19px}
+  .btn.wa{background:var(--zeytin);border-color:var(--zeytin);color:#fff}
+  .btn.wa:hover{background:var(--zeytin-koyu);border-color:var(--zeytin-koyu)}
+  .btn.cizgili:hover{background:var(--siyah);color:#fff}
+  .btn.wa .ic{fill:currentColor;stroke:none}
+
+  .koltuk{position:relative;aspect-ratio:4/5;border:1.5px solid var(--siyah);background:var(--kirik);display:grid;place-items:center;overflow:hidden}
+  .koltuk::before{content:"";position:absolute;inset:12px;border:1px solid var(--cizgi)}
+  .koltuk .buyuk{width:58%;height:auto;color:var(--siyah);stroke-width:.9;position:relative}
+  .koltuk .not{position:absolute;left:12px;right:12px;bottom:12px;background:var(--beyaz);border-top:1px solid var(--cizgi);font-size:12px;color:var(--gri);padding:9px 12px;display:flex;justify-content:space-between;gap:8px}
+  .koltuk .kose{position:absolute;top:24px;left:24px;font-family:var(--bas);font-size:20px;letter-spacing:.1em;color:var(--zeytin)}
+
+  .serit{display:block;width:100%;height:46px;color:var(--siyah);border-top:1.5px solid var(--siyah);border-bottom:1.5px solid var(--siyah);background:var(--beyaz)}
+  .serit.zeytin{color:var(--zeytin);border-color:var(--zeytin)}
+
+  section{padding:72px 0}
+  .baslik{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+  .baslik h2{font-size:clamp(48px,8vw,76px)}
+  .rozet-ornek{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:500;color:var(--zeytin-koyu);background:var(--zeytin-acik);padding:6px 11px;border-left:3px solid var(--zeytin)}
+
+  .liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1.5px solid var(--siyah)}
+  .liste li{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--cizgi)}
+  .liste .no{font-family:var(--bas);font-size:24px;color:var(--zeytin);line-height:1}
+  .liste .ad{font-weight:700;font-size:17px;display:block}
+  .liste .ac{font-size:14px;color:var(--gri);display:block}
+  .liste .ic{font-size:26px;color:var(--siyah);stroke-width:1.3}
+  .liste-not{margin:18px 0 0;font-size:14px;color:var(--gri)}
+
+  .adimlar{background:var(--siyah);color:#fff}
+  .adimlar .baslik h2{color:#fff}
+  .adimlar .etiket{color:#b9c88a}
+  .adim-izgara{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #333}
+  .adim{padding:26px 24px 8px 0;border-right:1px solid #333;margin-right:24px}
+  .adim:last-child{border-right:0;margin-right:0}
+  .adim .rakam{font-family:var(--bas);font-size:56px;color:#b9c88a;line-height:1}
+  .adim h3{font-family:var(--bas);font-weight:400;font-size:28px;letter-spacing:.04em;margin:8px 0 6px}
+  .adim p{margin:0;color:#bdbdb6;font-size:15px}
+  .adimlar .btn{margin-top:34px}
+  .adimlar .btn.wa{border-color:var(--zeytin)}
+
+  .galeri{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .kutu{position:relative;aspect-ratio:3/4;background:var(--kirik);border:1px solid var(--cizgi);display:grid;place-items:center;color:#b3b3aa}
+  .kutu:nth-child(even){aspect-ratio:3/4;background:var(--zeytin-acik);color:#9aa77a}
+  .kutu .ic{width:38%;height:auto;stroke-width:1}
+  .kutu span{position:absolute;left:10px;bottom:10px;font-size:11px;color:var(--gri);background:var(--beyaz);padding:4px 8px;border:1px solid var(--cizgi)}
+  .kutu b{position:absolute;top:10px;left:12px;font-family:var(--bas);font-weight:400;font-size:19px;letter-spacing:.08em;color:var(--siyah)}
+
+  .ziyaret{background:var(--kirik)}
+  .ziyaret-izgara{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+  .adres-kart{background:var(--beyaz);border:1.5px solid var(--siyah);padding:30px;position:relative}
+  .adres-kart .pin{width:44px;height:44px;background:var(--zeytin);color:#fff;display:grid;place-items:center;font-size:22px;margin-bottom:18px}
+  .adres-kart h3{font-family:var(--bas);font-weight:400;font-size:clamp(34px,5vw,44px);letter-spacing:.02em;line-height:1;margin:0 0 10px}
+  .adres-kart p{margin:0 0 6px;color:var(--gri)}
+  .adres-kart .tel{display:inline-block;margin-top:8px;font-weight:700;font-size:18px;color:var(--siyah);border-bottom:1.5px solid var(--zeytin)}
+  .adres-kart .butonlar{margin-top:24px}
+  .saat-kart{background:var(--beyaz);border:1px solid var(--cizgi);padding:30px;display:flex;flex-direction:column}
+  .saat-kart .saat-ic{font-size:34px;color:var(--zeytin);margin-bottom:14px}
+  .saat-kart h3{font-family:var(--bas);font-weight:400;font-size:34px;letter-spacing:.03em;margin:0 0 8px;line-height:1}
+  .saat-kart p{margin:0 0 20px;color:var(--gri)}
+  .saat-kart a{margin-top:auto;font-weight:700;display:inline-flex;align-items:center;gap:8px;color:var(--zeytin-koyu)}
+  .saat-kart a .ic{font-size:18px}
+
+  .google{text-align:center}
+  .google .dev{font-family:var(--bas);font-size:clamp(110px,22vw,200px);line-height:.85;color:var(--siyah)}
+  .google .dev small{font-size:.32em;color:var(--zeytin);letter-spacing:.05em}
+  .google .yildiz{justify-content:center;margin:14px 0 10px}
+  .google .yildiz svg{width:24px;height:24px}
+  .google p{color:var(--gri);margin:0 0 22px}
+
+  footer{border-top:1.5px solid var(--siyah);padding:30px 0 34px;font-size:13px;color:var(--gri)}
+  footer .kap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer b{color:var(--siyah)}
+
+  .alt-bar{display:none}
+
+  @media (max-width:820px){
+    nav a{display:none}
+    .hero{padding:28px 0 30px}
+    .hero .kap{grid-template-columns:1fr;gap:30px}
+    .koltuk{aspect-ratio:16/11}
+    .koltuk .buyuk{width:36%}
+    .liste{grid-template-columns:1fr}
+    .adim-izgara{grid-template-columns:1fr}
+    .adim{border-right:0;margin-right:0;border-bottom:1px solid #333;padding:22px 0}
+    .adim:last-child{border-bottom:0}
+    .galeri{grid-template-columns:1fr 1fr}
+    .ziyaret-izgara{grid-template-columns:1fr}
+    section{padding:56px 0}
+    footer{padding-bottom:96px}
+    .alt-bar{display:grid;grid-template-columns:1fr 1.5fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--beyaz);border-top:1.5px solid var(--siyah);padding-bottom:env(safe-area-inset-bottom)}
+    .alt-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:9px 4px;font-size:12px;font-weight:700}
+    .alt-bar a .ic{font-size:20px}
+    .alt-bar a.wa{background:var(--zeytin);color:#fff}
+    .alt-bar a.wa .ic{fill:currentColor;stroke:none}
+  }
+  @media (max-width:400px){
+    .kap{padding:0 16px}
+    .btn{flex:1 1 100%}
+    .adres-kart,.saat-kart{padding:24px 20px}
+    .liste li{grid-template-columns:38px 1fr auto}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="makas" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></symbol>
+    <symbol id="tarak" viewBox="0 0 24 24"><path d="M3 7.5h18v3H3z"/><path d="M5 10.5v7M7.5 10.5v7M10 10.5v7M12.5 10.5v7M15 10.5v5M17.5 10.5v5M20 10.5v5"/></symbol>
+    <symbol id="ustura" viewBox="0 0 24 24"><path d="M3 15.5 13.5 5a2 2 0 0 1 2.8 0l.7.7a2 2 0 0 1 0 2.8L6.5 19z"/><path d="m6.5 19 2 2 3.5-3.5-2-2M14 9l1.5 1.5"/></symbol>
+    <symbol id="firca" viewBox="0 0 24 24"><path d="M9 3h6l-1 8h-4z"/><path d="M8 11h8v2.5a4 4 0 0 1-8 0z"/><path d="M10.5 17.5 10 21h4l-.5-3.5"/></symbol>
+    <symbol id="havlu" viewBox="0 0 24 24"><path d="M4 9a4 4 0 0 1 4-4h12v10H8a4 4 0 0 0-4 4z"/><path d="M4 9v10M8 5v10M9 2.5c.5.8.5 1.5 0 2M12 2.5c.5.8.5 1.5 0 2M15 2.5c.5.8.5 1.5 0 2"/></symbol>
+    <symbol id="cocuk" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/><path d="M10 5.2c.8.7 2.8.9 4.3-.2"/></symbol>
+    <symbol id="kas" viewBox="0 0 24 24"><path d="M3 11c3-3.5 7-4.5 11-3.5 3 .8 5 2.2 7 4"/><path d="M6 15.5c1.5 1 3.5 1.5 6 1.5s4.5-.5 6-1.5"/><circle cx="12" cy="13.5" r="1.4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="saat" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="tel" viewBox="0 0 24 24"><path d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></symbol>
+    <symbol id="yildiz" viewBox="0 0 24 24"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></symbol>
+    <pattern id="desen" width="132" height="46" patternUnits="userSpaceOnUse">
+      <use href="#makas" x="14" y="11" width="24" height="24" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="55" cy="23" r="1.6" fill="#111111"/>
+      <use href="#tarak" x="72" y="11" width="24" height="24" fill="none" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="115" cy="23" r="1.6" fill="#111111"/>
+    </pattern>
+    <pattern id="desen-z" width="132" height="46" patternUnits="userSpaceOnUse">
+      <use href="#makas" x="14" y="11" width="24" height="24" fill="none" stroke="#5a6b2f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="55" cy="23" r="1.6" fill="#5a6b2f"/>
+      <use href="#tarak" x="72" y="11" width="24" height="24" fill="none" stroke="#5a6b2f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="115" cy="23" r="1.6" fill="#5a6b2f"/>
+    </pattern>
+  </defs>
+</svg>
+
+<div class="ornek"><span data-tr="Bu sayfa Alper Sönmez Erkek Kuaförü için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Alper Sönmez Erkek Kuaförü.">Bu sayfa Alper Sönmez Erkek Kuaförü için hazırlanmış bir örnek tasarımdır.</span></div>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#ust" aria-label="Alper Sönmez Erkek Kuaförü">
+      <span class="rozet"><svg class="ic"><use href="#makas"/></svg></span>
+      <b>ALPER SÖNMEZ</b>
+    </a>
+    <nav>
+      <a href="#hizmetler" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+      <a href="#randevu" data-tr="Randevu" data-en="Booking">Randevu</a>
+      <a href="#ziyaret" data-tr="Adres" data-en="Address">Adres</a>
+      <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main id="ust">
+  <section class="hero">
+    <div class="kap">
+      <div>
+        <p class="etiket" data-tr="Karagümrük · Fatih · İstanbul" data-en="Karagümrük · Fatih · Istanbul">Karagümrük · Fatih · İstanbul</p>
+        <h1 class="bas">Alper<span>Sönmez</span></h1>
+        <p class="alt" data-tr="Erkek Kuaförü" data-en="Men's Barber">Erkek Kuaförü</p>
+        <p class="giris" data-tr="Karagümrük'te mahallenin erkek kuaförü. Saç, sakal, tıraş. Beklemeden oturmak için randevunuzu WhatsApp'tan alın." data-en="The neighbourhood men's barber in Karagümrük. Hair, beard, shave. Book on WhatsApp and skip the wait.">Karagümrük'te mahallenin erkek kuaförü. Saç, sakal, tıraş. Beklemeden oturmak için randevunuzu WhatsApp'tan alın.</p>
+        <a class="puan" href="https://maps.google.com/?cid=17713616200358663235" target="_blank" rel="noopener">
+          <span class="yildiz" aria-hidden="true"><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg></span>
+          <span data-tr="Google'da <b>5.0</b> puan · 14 yorum" data-en="<b>5.0</b> on Google · 14 reviews">Google'da <b>5.0</b> puan · 14 yorum</span>
+        </a>
+        <div class="butonlar">
+          <a class="btn wa" href="https://wa.me/905308683425?text=Merhaba%2C%20randevu%20almak%20istiyorum.%20Hangi%20saatler%20m%C3%BCsait%3F" target="_blank" rel="noopener"><svg class="ic"><use href="#wa"/></svg><span data-tr="WhatsApp'tan randevu al" data-en="Book on WhatsApp">WhatsApp'tan randevu al</span></a>
+          <a class="btn cizgili" href="tel:+905308683425"><svg class="ic"><use href="#tel"/></svg><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+        </div>
+      </div>
+      <div class="koltuk" aria-hidden="true">
+        <span class="kose">Erkek Kuaförü</span>
+        <svg class="ic buyuk"><use href="#makas"/></svg>
+        <div class="not"><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span><span>Karagümrük</span></div>
+      </div>
+    </div>
+  </section>
+
+  <svg class="serit" aria-hidden="true"><rect width="100%" height="100%" fill="url(#desen)"/></svg>
+
+  <section id="hizmetler">
+    <div class="kap">
+      <div class="baslik">
+        <div>
+          <p class="etiket" data-tr="Koltukta neler var" data-en="What's on offer">Koltukta neler var</p>
+          <h2 class="bas" data-tr="Hizmetler" data-en="Services">Hizmetler</h2>
+        </div>
+        <span class="rozet-ornek" data-tr="Örnek liste — sizinle güncellenecek" data-en="Sample list — to be updated with you">Örnek liste — sizinle güncellenecek</span>
+      </div>
+      <ul class="liste">
+        <li><span class="no">01</span><span><span class="ad" data-tr="Saç kesimi" data-en="Haircut">Saç kesimi</span><span class="ac" data-tr="Makas ya da makine, isteğinize göre" data-en="Scissors or clippers, as you like">Makas ya da makine, isteğinize göre</span></span><svg class="ic"><use href="#makas"/></svg></li>
+        <li><span class="no">02</span><span><span class="ad">Skin fade</span><span class="ac" data-tr="Sıfırdan yukarı geçişli kesim" data-en="Faded down to the skin">Sıfırdan yukarı geçişli kesim</span></span><svg class="ic"><use href="#tarak"/></svg></li>
+        <li><span class="no">03</span><span><span class="ad" data-tr="Sakal düzeltme" data-en="Beard trim">Sakal düzeltme</span><span class="ac" data-tr="Hat çizimi ve şekillendirme" data-en="Line-up and shaping">Hat çizimi ve şekillendirme</span></span><svg class="ic"><use href="#ustura"/></svg></li>
+        <li><span class="no">04</span><span><span class="ad" data-tr="Sıcak havlu tıraş" data-en="Hot towel shave">Sıcak havlu tıraş</span><span class="ac" data-tr="Ustura ile klasik tıraş" data-en="Classic straight-razor shave">Ustura ile klasik tıraş</span></span><svg class="ic"><use href="#havlu"/></svg></li>
+        <li><span class="no">05</span><span><span class="ad" data-tr="Çocuk kesimi" data-en="Kids' haircut">Çocuk kesimi</span><span class="ac" data-tr="Küçük beyler için" data-en="For the little ones">Küçük beyler için</span></span><svg class="ic"><use href="#cocuk"/></svg></li>
+        <li><span class="no">06</span><span><span class="ad" data-tr="Saç + sakal paket" data-en="Hair + beard package">Saç + sakal paket</span><span class="ac" data-tr="İkisi bir arada" data-en="Both in one sitting">İkisi bir arada</span></span><svg class="ic"><use href="#firca"/></svg></li>
+        <li><span class="no">07</span><span><span class="ad" data-tr="Kaş alma" data-en="Eyebrow tidy">Kaş alma</span><span class="ac" data-tr="Temiz ve doğal görünüm" data-en="Clean, natural look">Temiz ve doğal görünüm</span></span><svg class="ic"><use href="#kas"/></svg></li>
+      </ul>
+      <p class="liste-not" data-tr="Fiyat ve süre bilgisi için WhatsApp'tan yazmanız yeterli." data-en="For prices and timing, just send a WhatsApp message.">Fiyat ve süre bilgisi için WhatsApp'tan yazmanız yeterli.</p>
+    </div>
+  </section>
+
+  <section class="adimlar" id="randevu">
+    <div class="kap">
+      <div class="baslik">
+        <div>
+          <p class="etiket" data-tr="Beklemeden" data-en="No waiting">Beklemeden</p>
+          <h2 class="bas" data-tr="Randevu nasıl alınır" data-en="How to book">Randevu nasıl alınır</h2>
+        </div>
+      </div>
+      <div class="adim-izgara">
+        <div class="adim"><div class="rakam">1</div><h3 data-tr="Yazın" data-en="Message us">Yazın</h3><p data-tr="WhatsApp'tan hangi gün gelmek istediğinizi söyleyin." data-en="Tell us on WhatsApp which day suits you.">WhatsApp'tan hangi gün gelmek istediğinizi söyleyin.</p></div>
+        <div class="adim"><div class="rakam">2</div><h3 data-tr="Saati netleştirelim" data-en="Pick a time">Saati netleştirelim</h3><p data-tr="Uygun saati birlikte belirleyelim." data-en="We'll agree on a time that works.">Uygun saati birlikte belirleyelim.</p></div>
+        <div class="adim"><div class="rakam">3</div><h3 data-tr="Koltuğunuz hazır" data-en="Your chair is ready">Koltuğunuz hazır</h3><p data-tr="Saatinizde gelin, sıra beklemeyin." data-en="Come at your time, no queue.">Saatinizde gelin, sıra beklemeyin.</p></div>
+      </div>
+      <a class="btn wa" href="https://wa.me/905308683425?text=Merhaba%2C%20randevu%20almak%20istiyorum.%20Hangi%20saatler%20m%C3%BCsait%3F" target="_blank" rel="noopener"><svg class="ic"><use href="#wa"/></svg><span data-tr="WhatsApp'tan yaz" data-en="Message on WhatsApp">WhatsApp'tan yaz</span></a>
+    </div>
+  </section>
+
+  <svg class="serit zeytin" aria-hidden="true"><rect width="100%" height="100%" fill="url(#desen-z)"/></svg>
+
+  <section id="galeri">
+    <div class="kap">
+      <div class="baslik">
+        <div>
+          <p class="etiket" data-tr="Dükkândan kareler" data-en="From the shop">Dükkândan kareler</p>
+          <h2 class="bas" data-tr="Galeri" data-en="Gallery">Galeri</h2>
+        </div>
+      </div>
+      <div class="galeri">
+        <div class="kutu"><b data-tr="Kesim" data-en="Cuts">Kesim</b><svg class="ic"><use href="#makas"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kutu"><b data-tr="Sakal" data-en="Beard">Sakal</b><svg class="ic"><use href="#ustura"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kutu"><b data-tr="Dükkân" data-en="The shop">Dükkân</b><svg class="ic"><use href="#tarak"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kutu"><b data-tr="Detay" data-en="Details">Detay</b><svg class="ic"><use href="#firca"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ziyaret" id="ziyaret">
+    <div class="kap">
+      <div class="baslik">
+        <div>
+          <p class="etiket" data-tr="Bizi bulun" data-en="Find us">Bizi bulun</p>
+          <h2 class="bas" data-tr="Adres &amp; saatler" data-en="Address &amp; hours">Adres &amp; saatler</h2>
+        </div>
+      </div>
+      <div class="ziyaret-izgara">
+        <div class="adres-kart">
+          <div class="pin"><svg class="ic"><use href="#pin"/></svg></div>
+          <h3>Arpa Emini Köprüsü Sk.</h3>
+          <p>Karagümrük Mh., Arpa Emini Köprüsü Sk.<br>34091 Fatih / İstanbul</p>
+          <a class="tel" href="tel:+905308683425">0530 868 34 25</a>
+          <div class="butonlar">
+            <a class="btn wa" href="https://maps.google.com/?cid=17713616200358663235" target="_blank" rel="noopener"><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span><svg class="ic" style="fill:none;stroke:currentColor"><use href="#ok"/></svg></a>
+            <a class="btn cizgili" href="tel:+905308683425"><svg class="ic"><use href="#tel"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+          </div>
+        </div>
+        <div class="saat-kart">
+          <svg class="ic saat-ic"><use href="#saat"/></svg>
+          <h3 data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h3>
+          <p data-tr="Çalışma saatleri sizinle teyit edilecek. Şimdilik saatler için WhatsApp'tan sorun, hemen dönüş yapalım." data-en="Opening hours will be confirmed with you. For now, ask on WhatsApp and we'll get back to you.">Çalışma saatleri sizinle teyit edilecek. Şimdilik saatler için WhatsApp'tan sorun, hemen dönüş yapalım.</p>
+          <a href="https://wa.me/905308683425?text=Merhaba%2C%20bug%C3%BCn%20ka%C3%A7a%20kadar%20a%C3%A7%C4%B1ks%C4%B1n%C4%B1z%3F" target="_blank" rel="noopener"><span data-tr="Saatleri WhatsApp'tan sor" data-en="Ask hours on WhatsApp">Saatleri WhatsApp'tan sor</span><svg class="ic"><use href="#ok"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="google">
+    <div class="kap">
+      <p class="etiket" data-tr="Google puanı" data-en="Google rating">Google puanı</p>
+      <div class="dev">5.0<small>/5</small></div>
+      <div class="yildiz" aria-hidden="true"><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg><svg><use href="#yildiz"/></svg></div>
+      <p data-tr="Google'da 5.0 puan · 14 yorum. Yorumların hepsini Google'da okuyabilirsiniz." data-en="5.0 on Google · 14 reviews. Read them all on Google.">Google'da 5.0 puan · 14 yorum. Yorumların hepsini Google'da okuyabilirsiniz.</p>
+      <a class="btn cizgili" href="https://maps.google.com/?cid=17713616200358663235" target="_blank" rel="noopener"><span data-tr="Yorumları oku" data-en="Read the reviews">Yorumları oku</span><svg class="ic"><use href="#ok"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span><b>Alper Sönmez Erkek Kuaförü</b> · Karagümrük, Fatih</span>
+    <span data-tr="Bu sayfa Alper Sönmez Erkek Kuaförü için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Alper Sönmez Erkek Kuaförü.">Bu sayfa Alper Sönmez Erkek Kuaförü için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<div class="alt-bar">
+  <a href="tel:+905308683425"><svg class="ic"><use href="#tel"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa" href="https://wa.me/905308683425?text=Merhaba%2C%20randevu%20almak%20istiyorum.%20Hangi%20saatler%20m%C3%BCsait%3F" target="_blank" rel="noopener"><svg class="ic"><use href="#wa"/></svg><span data-tr="Randevu al" data-en="Book now">Randevu al</span></a>
+  <a href="https://maps.google.com/?cid=17713616200358663235" target="_blank" rel="noopener"><svg class="ic"><use href="#pin"/></svg><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</div>
+
+<script>
+  let dil = "tr";
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+  });
+</script>
+</body>
+</html>

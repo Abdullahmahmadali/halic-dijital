@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haliç Dijital · Balat esnafına web sitesi</title>
+<meta name="description" content="Balat ve Fatih'teki işletmelere tek sayfalık, üç dilli, WhatsApp butonlu web siteleri hazırlıyoruz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--kagit:#f6f1e7;--kagit2:#ece4d3;--murekkep:#1d2a2e;--su:#0f4c5c;--su2:#0b3a47;--tugla:#c0492f;--hardal:#e0a83a;--gul:#d98c7a;--gri:#5b6a6e;--cizgi:#d8cdb8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--kagit);color:var(--murekkep);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.marka{font-family:"Fraunces","IBM Plex Sans Arabic",Georgia,serif;line-height:1.12;letter-spacing:-.01em}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0;line-height:1.35}
+a{color:inherit}
+.sar{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:rgba(246,241,231,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--cizgi)}
+.ust{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.marka{font-size:1.32rem;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.marka svg{width:30px;height:30px;flex:none}
+.diller{display:flex;border:1px solid var(--cizgi);border-radius:999px;overflow:hidden;background:#fff8}
+.diller button{border:0;background:none;font:inherit;font-size:.86rem;font-weight:600;padding:7px 13px;cursor:pointer;color:var(--gri)}
+.diller button[aria-pressed=true]{background:var(--su);color:#fff}
+.kahraman{padding:54px 0 0;overflow:hidden}
+.ust-yazi{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--tugla);margin-bottom:16px}
+[dir=rtl] .ust-yazi{letter-spacing:0;font-size:.92rem}
+h1{font-size:clamp(2.35rem,8.4vw,4.5rem);font-weight:700;max-width:13ch}
+h1 em{font-style:italic;font-weight:500;color:var(--su)}
+.alt{margin-top:20px;max-width:34rem;font-size:1.1rem;color:#35464b}
+.dugmeler{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.dugme{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid var(--murekkep);transition:transform .15s}
+.dugme:hover{transform:translateY(-2px)}
+.dugme.ana{background:var(--su);border-color:var(--su);color:#fff}
+.dugme svg{width:21px;height:21px;flex:none}
+.sokak{margin-top:44px;display:block;width:100%;height:auto}
+section{padding:72px 0}
+.koyu{background:var(--su2);color:#f3ecdf}
+.koyu .ust-yazi{color:var(--hardal)}
+h2{font-size:clamp(1.8rem,5.2vw,2.7rem);font-weight:700;max-width:20ch}
+.giris{margin-top:14px;max-width:38rem;color:var(--gri)}
+.koyu .giris{color:#c9d6d4}
+.uclu{display:grid;gap:0;margin-top:38px;border-top:2px solid var(--murekkep)}
+.uclu>div{padding:24px 0;border-bottom:1px solid var(--cizgi);display:grid;grid-template-columns:54px 1fr;gap:6px 14px;align-items:start}
+.uclu svg{width:40px;height:40px;grid-row:span 2;color:var(--tugla)}
+.uclu h3{font-size:1.28rem;font-weight:700}
+.uclu p{color:var(--gri)}
+.adimlar{list-style:none;margin-top:40px;display:grid;gap:26px;counter-reset:a}
+.adimlar li{counter-increment:a;display:grid;grid-template-columns:auto 1fr;gap:4px 18px}
+.adimlar li::before{content:counter(a);grid-row:span 2;font-family:"Fraunces",serif;font-size:3.1rem;font-weight:500;font-style:italic;line-height:.9;color:var(--hardal);min-width:1.1ch}
+.adimlar h3{font-size:1.25rem}
+.adimlar p{color:#c9d6d4}
+.paketler{display:grid;gap:18px;margin-top:40px}
+.paket{background:#fffdf8;border:1px solid var(--cizgi);border-radius:16px;padding:26px 24px;display:flex;flex-direction:column}
+.paket.one{border:2px solid var(--su);box-shadow:6px 6px 0 var(--hardal)}
+[dir=rtl] .paket.one{box-shadow:-6px 6px 0 var(--hardal)}
+.paket h3{font-size:1.5rem}
+.fiyat{font-family:"Fraunces",serif;font-size:2.3rem;font-weight:700;margin:8px 0 2px;color:var(--su)}
+.fiyat small{font-family:"IBM Plex Sans","IBM Plex Sans Arabic",sans-serif;font-size:.95rem;font-weight:500;color:var(--gri)}
+.paket .not{font-size:.9rem;color:var(--gri)}
+.paket ul{list-style:none;margin:18px 0 0;display:grid;gap:9px}
+.paket li{padding-inline-start:26px;position:relative}
+.paket li::before{content:"";position:absolute;inset-inline-start:2px;top:.5em;width:12px;height:7px;border-left:2.5px solid var(--tugla);border-bottom:2.5px solid var(--tugla);transform:rotate(-45deg)}
+.ortak{margin-top:26px;padding:20px 22px;border-inline-start:4px solid var(--hardal);background:var(--kagit2);border-radius:0 12px 12px 0}
+[dir=rtl] .ortak{border-radius:12px 0 0 12px}
+.biz{display:grid;gap:30px;align-items:center}
+.biz p+p{margin-top:14px}
+.kart{background:var(--kagit2);border-radius:16px;padding:26px 24px;border:1px solid var(--cizgi)}
+.kart dt{font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--tugla);margin-top:16px}
+[dir=rtl] .kart dt{letter-spacing:0;font-size:.9rem}
+.kart dt:first-child{margin-top:0}
+.kart dd{font-weight:500}
+details{border-bottom:1px solid var(--cizgi);padding:18px 0}
+details:first-of-type{border-top:2px solid var(--murekkep);margin-top:34px}
+summary{font-weight:600;font-size:1.08rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"Fraunces",serif;font-size:1.5rem;line-height:1;color:var(--tugla)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--gri);max-width:40rem}
+.son{text-align:center}
+.son h2{margin:0 auto;max-width:18ch}
+.son .dugmeler{justify-content:center}
+.son .dugme{border-color:#f3ecdf}
+.son .dugme.ana{background:var(--hardal);border-color:var(--hardal);color:var(--murekkep)}
+footer{background:var(--su2);color:#9fb4b3;font-size:.9rem;padding:0 0 34px;text-align:center}
+footer .sar{border-top:1px solid #ffffff22;padding-top:22px}
+@media(min-width:760px){
+ .uclu{grid-template-columns:repeat(3,1fr);gap:34px;border-top:0}
+ .uclu>div{border-top:2px solid var(--murekkep);border-bottom:0;grid-template-columns:1fr}
+ .uclu svg{grid-row:auto;margin-bottom:6px}
+ .adimlar{grid-template-columns:repeat(3,1fr);gap:38px}
+ .adimlar li{grid-template-columns:1fr}
+ .adimlar li::before{grid-row:auto;margin-bottom:10px}
+ .paketler{grid-template-columns:repeat(3,1fr);align-items:stretch}
+ .biz{grid-template-columns:1.25fr 1fr;gap:56px}
+ section{padding:96px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="sar ust">
+ <a class="marka" href="#ust" aria-label="Haliç Dijital">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0f4c5c"/><path d="M7 11v8M7 15h6M13 11v8" stroke="#f6f1e7" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M18 11v8M18 11h2.5a4 4 0 0 1 0 8H18" stroke="#e0a83a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M6 24c2-1.4 4-1.4 6 0s4 1.4 6 0 4-1.4 6 0" stroke="#f6f1e7" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".7"/></svg>
+  <span>Haliç Dijital</span></a>
+ <div class="diller" role="group" aria-label="Dil">
+  <button data-dil="tr" aria-pressed="true">TR</button><button data-dil="en" aria-pressed="false">EN</button><button data-dil="ar" aria-pressed="false">ع</button>
+ </div>
+</div></header>
+
+<main id="ust">
+<div class="kahraman"><div class="sar">
+ <span class="ust-yazi" data-tr="Balat · Fatih · İstanbul" data-en="Balat · Fatih · Istanbul" data-ar="بلاط · الفاتح · إسطنبول">Balat · Fatih · İstanbul</span>
+ <h1 data-h data-tr="Dükkânınız telefonda da <em>dükkânınız kadar güzel</em> görünsün." data-en="Your shop should look <em>as good on a phone</em> as it does on the street." data-ar="ليظهر محلّكم على الهاتف <em>بجمال واجهته</em> في الشارع.">Dükkânınız telefonda da <em>dükkânınız kadar güzel</em> görünsün.</h1>
+ <p class="alt" data-tr="Balat ve Fatih'teki işletmelere tek sayfalık web siteleri hazırlıyoruz: Türkçe, İngilizce ve Arapça; WhatsApp butonlu, haritalı, çalışma saatli." data-en="We build one-page websites for businesses in Balat and Fatih: in Turkish, English and Arabic, with a WhatsApp button, map and opening hours." data-ar="نُعدّ مواقع من صفحة واحدة لمحلات بلاط والفاتح: بالتركية والإنجليزية والعربية، مع زر واتساب وخريطة وساعات العمل.">Balat ve Fatih'teki işletmelere tek sayfalık web siteleri hazırlıyoruz: Türkçe, İngilizce ve Arapça; WhatsApp butonlu, haritalı, çalışma saatli.</p>
+ <div class="dugmeler">
+  <a class="dugme ana wa" href="#iletisim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.300-4.300A8.500 8.500 0 1 1 8.500 19z"/><path d="M9 10.500h6M9 13.500h4"/></svg><span data-tr="WhatsApp'tan yazın" data-en="Message us on WhatsApp" data-ar="راسلونا على واتساب">WhatsApp'tan yazın</span></a>
+  <a class="dugme" href="#paketler" data-tr="Paketlere bakın" data-en="See the packages" data-ar="شاهدوا الباقات">Paketlere bakın</a>
+ </div>
+</div>
+<svg class="sokak" viewBox="0 0 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+ <g stroke="#1d2a2e" stroke-width="2.5" stroke-linejoin="round">
+  <path d="M40 210V96l55-34 55 34v114z" fill="#d98c7a"/><path d="M150 210V70h120v140z" fill="#e0a83a"/><path d="M270 210V110l50-30 50 30v100z" fill="#7fb0a8"/>
+  <path d="M370 210V58h130v152z" fill="#c0492f"/><path d="M500 210V100h110v110z" fill="#f1dcae"/><path d="M610 210V76l60-36 60 36v134z" fill="#6f93b8"/>
+  <path d="M730 210V104h120v106z" fill="#d98c7a"/><path d="M850 210V64h120v146z" fill="#e0a83a"/><path d="M970 210V92l55-32 55 32v118z" fill="#7fb0a8"/><path d="M1080 210V110h90v100z" fill="#c0492f"/>
+  <g fill="#f6f1e7"><path d="M178 92h64v62h-64zM398 82h74v64h-74zM876 88h68v62h-68z"/></g>
+  <g fill="#1d2a2e" stroke="none" opacity=".85"><path d="M72 120h18v30H72zM104 120h18v30h-18zM190 102h16v40h-16zM214 102h16v40h-16zM300 124h16v28h-16zM328 124h16v28h-16zM410 92h18v42h-18zM442 92h18v42h-18zM522 120h18v30h-18zM566 120h18v30h-18zM640 104h18v32h-18zM682 104h18v32h-18zM756 124h18v30h-18zM802 124h18v30h-18zM888 98h16v40h-16zM916 98h16v40h-16zM1000 120h18v30h-18zM1034 120h18v30h-18zM1104 130h16v28h-16zM1134 130h16v28h-16z"/>
+   <path d="M84 172h26v38H84zM196 172h28v38h-28zM308 174h24v36h-24zM422 168h30v42h-30zM542 174h26v36h-26zM656 170h28v40h-28zM776 174h26v36h-26zM896 170h28v40h-28zM1012 172h26v38h-26zM1112 176h24v34h-24z"/></g>
+ </g>
+ <rect y="210" width="1200" height="40" fill="#0b3a47"/>
+ <path d="M0 226c30-8 60-8 90 0s60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 90 0 60-8 90 0 60 8 30 0" stroke="#f6f1e7" stroke-width="2" fill="none" opacity=".45"/>
+</svg></div>
+
+<section class="koyu" style="padding-top:64px"><div class="sar">
+ <span class="ust-yazi" data-tr="Nasıl çalışıyoruz" data-en="How we work" data-ar="كيف نعمل">Nasıl çalışıyoruz</span>
+ <h2 data-tr="Önce siteyi görürsünüz, sonra karar verirsiniz." data-en="You see the site first, then you decide." data-ar="ترون الموقع أولاً، ثم تقرّرون.">Önce siteyi görürsünüz, sonra karar verirsiniz.</h2>
+ <ol class="adimlar">
+  <li><h3 data-tr="Örneğinizi hazırlarız" data-en="We prepare your sample" data-ar="نُعدّ نموذجكم">Örneğinizi hazırlarız</h3><p data-tr="İşletmenizin adı, adresi ve çalışma saatleriyle size özel bir örnek sayfa yaparız. Ücreti yoktur, bağlayıcı değildir." data-en="We build a sample page with your business name, address and hours. It is free and carries no obligation." data-ar="نصمّم صفحة نموذجية باسم محلّكم وعنوانه وساعات عمله. مجاناً ودون أي التزام.">İşletmenizin adı, adresi ve çalışma saatleriyle size özel bir örnek sayfa yaparız. Ücreti yoktur, bağlayıcı değildir.</p></li>
+  <li><h3 data-tr="Birlikte üzerinden geçeriz" data-en="We go through it together" data-ar="نراجعه معاً">Birlikte üzerinden geçeriz</h3><p data-tr="Beğenirseniz dükkânınıza uğrarız; menüyü, fotoğrafları ve yazıları sizinle düzeltiriz." data-en="If you like it, we visit your shop and adjust the menu, photos and texts with you." data-ar="إن أعجبكم، نزوركم في المحل ونعدّل القائمة والصور والنصوص معكم.">Beğenirseniz dükkânınıza uğrarız; menüyü, fotoğrafları ve yazıları sizinle düzeltiriz.</p></li>
+  <li><h3 data-tr="Kendi adresinizle yayına alırız" data-en="We publish it on your own address" data-ar="ننشره على عنوانكم الخاص">Kendi adresinizle yayına alırız</h3><p data-tr="Siteniz işletmenizin adını taşıyan alan adıyla açılır. Sonraki değişiklikler için bize WhatsApp'tan yazmanız yeter." data-en="Your site goes live on a domain carrying your business name. For later changes, a WhatsApp message is enough." data-ar="يُفتح موقعكم بنطاق يحمل اسم محلّكم. ولأي تعديل لاحق تكفي رسالة واتساب.">Siteniz işletmenizin adını taşıyan alan adıyla açılır. Sonraki değişiklikler için bize WhatsApp'tan yazmanız yeter.</p></li>
+ </ol>
+</div></section>
+
+<section><div class="sar">
+ <span class="ust-yazi" data-tr="Sitenizde neler olur" data-en="What your site includes" data-ar="ماذا يتضمّن موقعكم">Sitenizde neler olur</span>
+ <h2 data-tr="Balat'ı gezen misafir sizi bulsun, size yazsın." data-en="So visitors walking through Balat can find you and write to you." data-ar="ليجدكم زائر بلاط ويراسلكم بسهولة.">Balat'ı gezen misafir sizi bulsun, size yazsın.</h2>
+ <div class="uclu">
+  <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="15"/><path d="M5 20h30M20 5c5 5 5 25 0 30M20 5c-5 5-5 25 0 30"/></svg>
+   <h3 data-tr="Üç dilde" data-en="In three languages" data-ar="بثلاث لغات">Üç dilde</h3><p data-tr="Türkçe, İngilizce ve Arapça. Turist menünüzü ve saatlerinizi kendi dilinde okur." data-en="Turkish, English and Arabic. Tourists read your menu and hours in their own language." data-ar="التركية والإنجليزية والعربية. يقرأ السائح قائمتكم وساعات عملكم بلغته.">Türkçe, İngilizce ve Arapça. Turist menünüzü ve saatlerinizi kendi dilinde okur.</p></div>
+  <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 33l2-7a14 14 0 1 1 5 5z"/><path d="M15 18h10M15 23h6"/></svg>
+   <h3 data-tr="WhatsApp butonu" data-en="WhatsApp button" data-ar="زر واتساب">WhatsApp butonu</h3><p data-tr="Müşteri tek dokunuşla size yazar: masa ayırtır, randevu alır, sipariş verir." data-en="Customers reach you in one tap: to book a table, make an appointment or place an order." data-ar="يراسلكم الزبون بلمسة واحدة: لحجز طاولة أو موعد أو لتقديم طلب.">Müşteri tek dokunuşla size yazar: masa ayırtır, randevu alır, sipariş verir.</p></div>
+  <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 35s11-9.500 11-18a11 11 0 1 0-22 0c0 8.500 11 18 11 18z"/><circle cx="20" cy="17" r="4"/></svg>
+   <h3 data-tr="Harita ve saatler" data-en="Map and hours" data-ar="الخريطة وساعات العمل">Harita ve saatler</h3><p data-tr="Yol tarifi düğmesi ve güncel çalışma saatleri. Telefonda hızlı açılır, kolay okunur." data-en="A directions button and up-to-date opening hours. Loads fast and reads easily on a phone." data-ar="زر الاتجاهات وساعات عمل محدّثة. يفتح بسرعة ويُقرأ بسهولة على الهاتف.">Yol tarifi düğmesi ve güncel çalışma saatleri. Telefonda hızlı açılır, kolay okunur.</p></div>
+ </div>
+</div></section>
+
+<section id="paketler" style="background:var(--kagit2)"><div class="sar">
+ <span class="ust-yazi" data-tr="Paketler" data-en="Packages" data-ar="الباقات">Paketler</span>
+ <h2 data-tr="Fiyatlar açık, sürpriz yok." data-en="Clear prices, no surprises." data-ar="أسعار واضحة، بلا مفاجآت.">Fiyatlar açık, sürpriz yok.</h2>
+ <div class="paketler">
+  <div class="paket"><h3>Vitrin</h3>
+   <div class="fiyat">7.500 <small>TL</small></div><div class="not" data-tr="Kurulum, ilk yıl dahil" data-en="Setup, first year included" data-ar="التأسيس، شاملاً السنة الأولى">Kurulum, ilk yıl dahil</div>
+   <ul><li data-tr="Fotoğrafları siz verirsiniz" data-en="You provide the photos" data-ar="الصور من عندكم">Fotoğrafları siz verirsiniz</li><li data-tr="Yılda 6 ücretsiz güncelleme" data-en="6 free updates a year" data-ar="٦ تحديثات مجانية سنوياً">Yılda 6 ücretsiz güncelleme</li></ul></div>
+  <div class="paket one"><h3 data-tr="Vitrin Çekimli" data-en="Vitrin with Photo Shoot" data-ar="فيترين مع تصوير">Vitrin Çekimli</h3>
+   <div class="fiyat">12.500 <small>TL</small></div><div class="not" data-tr="Kurulum, ilk yıl dahil" data-en="Setup, first year included" data-ar="التأسيس، شاملاً السنة الأولى">Kurulum, ilk yıl dahil</div>
+   <ul><li data-tr="Fotoğrafları biz çekeriz" data-en="We take the photos" data-ar="نحن نلتقط الصور">Fotoğrafları biz çekeriz</li><li data-tr="Yılda 12 ücretsiz güncelleme" data-en="12 free updates a year" data-ar="١٢ تحديثاً مجانياً سنوياً">Yılda 12 ücretsiz güncelleme</li></ul></div>
+  <div class="paket"><h3 data-tr="Özel" data-en="Custom" data-ar="خاصة">Özel</h3>
+   <div class="fiyat" style="font-size:1.55rem;margin-top:16px" data-tr="İsteğinize göre" data-en="Priced to your needs" data-ar="حسب طلبكم">İsteğinize göre</div><div class="not" data-tr="Birlikte konuşur, teklif veririz" data-en="We talk it through and send a quote" data-ar="نتحدّث معاً ونقدّم عرضاً">Birlikte konuşur, teklif veririz</div>
+   <ul><li data-tr="Ek dil, ek sayfa" data-en="Extra languages, extra pages" data-ar="لغات وصفحات إضافية">Ek dil, ek sayfa</li><li data-tr="Masalar için QR menü" data-en="QR menu for your tables" data-ar="قائمة QR للطاولات">Masalar için QR menü</li></ul></div>
+ </div>
+ <p class="ortak" data-tr="Vitrin paketlerinin ikisinde de var: alan adı, telefona uyumlu tek sayfa site, üç dil, WhatsApp butonu, harita bağlantısı ve çalışma saatleri. Sonraki yıllarda yenileme ve bakım 2.500 TL." data-en="Both Vitrin packages include: a domain name, a mobile-friendly one-page site, three languages, a WhatsApp button, a map link and opening hours. Renewal and maintenance in later years: 2,500 TL." data-ar="تشمل باقتا فيترين: اسم النطاق، موقعاً من صفحة واحدة مناسباً للهاتف، ثلاث لغات، زر واتساب، رابط الخريطة وساعات العمل. التجديد والصيانة في السنوات التالية: ٢٬٥٠٠ ليرة.">Vitrin paketlerinin ikisinde de var: alan adı, telefona uyumlu tek sayfa site, üç dil, WhatsApp butonu, harita bağlantısı ve çalışma saatleri. Sonraki yıllarda yenileme ve bakım 2.500 TL.</p>
+</div></section>
+
+<section><div class="sar biz">
+ <div>
+  <span class="ust-yazi" data-tr="Biz kimiz" data-en="Who we are" data-ar="من نحن">Biz kimiz</span>
+  <h2 data-tr="Mahalleden biriyiz." data-en="We are from the neighbourhood." data-ar="نحن من أهل الحي.">Mahalleden biriyiz.</h2>
+  <p class="giris" data-tr="Haliç Dijital, Balat'ta çalışan küçük bir web stüdyosudur. Uzaktaki bir ajans değiliz; dükkânınıza yürüyerek geliriz, siteyi telefonunuzda birlikte açar, birlikte düzeltiriz." data-en="Haliç Dijital is a small web studio working in Balat. We are not a distant agency: we walk to your shop, open the site on your phone and fix it together." data-ar="«هاليتش ديجيتال» استوديو ويب صغير يعمل في بلاط. لسنا وكالة بعيدة: نأتي إلى محلّكم سيراً، نفتح الموقع على هاتفكم ونعدّله معاً.">Haliç Dijital, Balat'ta çalışan küçük bir web stüdyosudur. Uzaktaki bir ajans değiliz; dükkânınıza yürüyerek geliriz, siteyi telefonunuzda birlikte açar, birlikte düzeltiriz.</p>
+  <p class="giris" data-tr="Yalnızca Fatih'teki esnafla çalışıyoruz. İşimiz az ve öz: iyi görünen, hızlı açılan, müşteriyi size ulaştıran tek bir sayfa." data-en="We work only with shopkeepers in Fatih. Our work is simple: one page that looks good, loads fast and brings customers to you." data-ar="نعمل فقط مع أصحاب المحلات في الفاتح. عملنا بسيط: صفحة واحدة جميلة، سريعة، توصل الزبون إليكم.">Yalnızca Fatih'teki esnafla çalışıyoruz. İşimiz az ve öz: iyi görünen, hızlı açılan, müşteriyi size ulaştıran tek bir sayfa.</p>
+ </div>
+ <dl class="kart">
+  <dt data-tr="İlgili kişi" data-en="Contact" data-ar="المسؤول">İlgili kişi</dt><dd>Abdullah</dd>
+  <dt data-tr="Yer" data-en="Location" data-ar="المكان">Yer</dt><dd data-tr="Balat, Fatih / İstanbul" data-en="Balat, Fatih / Istanbul" data-ar="بلاط، الفاتح / إسطنبول">Balat, Fatih / İstanbul</dd>
+  <dt data-tr="Konuştuğumuz diller" data-en="Languages we speak" data-ar="اللغات التي نتحدّثها">Konuştuğumuz diller</dt><dd data-tr="Türkçe, Arapça, Farsça" data-en="Turkish, Arabic, Persian" data-ar="التركية، العربية، الفارسية">Türkçe, Arapça, Farsça</dd>
+ </dl>
+</div></section>
+
+<section style="padding-top:0"><div class="sar">
+ <span class="ust-yazi" data-tr="Sık sorulanlar" data-en="Common questions" data-ar="أسئلة شائعة">Sık sorulanlar</span>
+ <h2 data-tr="Aklınıza takılanlar" data-en="What you may be wondering" data-ar="ما قد يخطر ببالكم">Aklınıza takılanlar</h2>
+ <details><summary data-tr="Fotoğrafım yok, olur mu?" data-en="I have no photos. Is that a problem?" data-ar="ليست لديّ صور، هل هذا ممكن؟">Fotoğrafım yok, olur mu?</summary><p data-tr="Olur. Vitrin Çekimli pakette dükkânınıza gelip fotoğrafları biz çekeriz." data-en="Not at all. With the Photo Shoot package we come to your shop and take the photos ourselves." data-ar="نعم. في باقة التصوير نأتي إلى محلّكم ونلتقط الصور بأنفسنا.">Olur. Vitrin Çekimli pakette dükkânınıza gelip fotoğrafları biz çekeriz.</p></details>
+ <details><summary data-tr="Menüm ya da saatlerim değişirse?" data-en="What if my menu or hours change?" data-ar="وماذا لو تغيّرت القائمة أو ساعات العمل؟">Menüm ya da saatlerim değişirse?</summary><p data-tr="WhatsApp'tan yazarsınız, biz güncelleriz. Pakete göre yılda 6 ya da 12 güncelleme ücretsizdir." data-en="Send us a WhatsApp message and we update it. Depending on the package, 6 or 12 updates a year are free." data-ar="راسلونا على واتساب ونحن نحدّثها. حسب الباقة، ٦ أو ١٢ تحديثاً سنوياً مجاناً.">WhatsApp'tan yazarsınız, biz güncelleriz. Pakete göre yılda 6 ya da 12 güncelleme ücretsizdir.</p></details>
+ <details><summary data-tr="Bilgisayardan anlamam, bir şey yapmam gerekir mi?" data-en="I am not good with computers. Do I need to do anything?" data-ar="لا أفهم في الحاسوب، هل عليّ فعل شيء؟">Bilgisayardan anlamam, bir şey yapmam gerekir mi?</summary><p data-tr="Hayır. Alan adını, kurulumu ve yayını biz hallederiz. Sizden yalnızca bilgilerinizi ve onayınızı isteriz." data-en="No. We handle the domain, setup and publishing. We only need your information and your approval." data-ar="لا. نحن نتولّى النطاق والإعداد والنشر. نحتاج منكم المعلومات والموافقة فقط.">Hayır. Alan adını, kurulumu ve yayını biz hallederiz. Sizden yalnızca bilgilerinizi ve onayınızı isteriz.</p></details>
+</div></section>
+
+<section class="koyu son" id="iletisim"><div class="sar">
+ <h2 data-tr="Örnek sitenizi ücretsiz hazırlayalım." data-en="Let us prepare your sample site, free." data-ar="دعونا نُعدّ موقعكم النموذجي مجاناً.">Örnek sitenizi ücretsiz hazırlayalım.</h2>
+ <p class="giris" style="margin-inline:auto" data-tr="İşletmenizin adını yazmanız yeter." data-en="Just send us the name of your business." data-ar="يكفي أن ترسلوا اسم محلّكم.">İşletmenizin adını yazmanız yeter.</p>
+ <div class="dugmeler">
+  <a class="dugme ana wa" href="#"><span data-tr="WhatsApp'tan yazın" data-en="Message us on WhatsApp" data-ar="راسلونا على واتساب">WhatsApp'tan yazın</span></a>
+  <a class="dugme tel" href="#" hidden><span data-tr="Arayın" data-en="Call us" data-ar="اتصلوا بنا">Arayın</span></a>
+ </div>
+</div></section>
+</main>
+<footer><div class="sar">© <span id="yil">2026</span> Haliç Dijital · <span data-tr="Balat, Fatih / İstanbul" data-en="Balat, Fatih / Istanbul" data-ar="بلاط، الفاتح / إسطنبول">Balat, Fatih / İstanbul</span></div></footer>
+
+<script>
+// AYAR: WhatsApp Business numarası, başında 90 ile, boşluksuz (ör. 905xxxxxxxxx). Boşsa düğmeler iletişim bölümüne iner.
+var WA_NUMARA = "";
+var WA_MESAJ = {tr:"Merhaba, işletmem için örnek site istiyorum. İşletmemin adı: ",en:"Hello, I would like a sample site for my business. Its name is: ",ar:"مرحباً، أودّ موقعاً نموذجياً لمحلّي. اسم المحل: "};
+function dil(d){
+ document.documentElement.lang=d;document.documentElement.dir=d==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-"+d+"]").forEach(function(e){var v=e.getAttribute("data-"+d);if(e.hasAttribute("data-h"))e.innerHTML=v;else e.textContent=v});
+ document.querySelectorAll(".diller button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.dil===d)});
+ if(WA_NUMARA)document.querySelectorAll("a.wa").forEach(function(a){a.href="https://wa.me/"+WA_NUMARA+"?text="+encodeURIComponent(WA_MESAJ[d]);a.target="_blank";a.rel="noopener"});
+ try{localStorage.setItem("hd_dil",d)}catch(e){}
+}
+document.querySelectorAll(".diller button").forEach(function(b){b.addEventListener("click",function(){dil(b.dataset.dil)})});
+if(WA_NUMARA){var t=document.querySelector("a.tel");t.href="tel:+"+WA_NUMARA;t.hidden=false}
+document.getElementById("yil").textContent=new Date().getFullYear();
+var k=null;try{k=localStorage.getItem("hd_dil")}catch(e){}
+dil(k||((navigator.language||"tr").slice(0,2)==="ar"?"ar":(navigator.language||"tr").slice(0,2)==="tr"?"tr":"en"));
+</script>
+<script>try{var q=location.search,m=null;if(q.indexOf('ben=1')>-1){localStorage.setItem('hd_ben','1');m='Tamam: bu cihazdaki açılmalar artık sayılmayacak.'}if(q.indexOf('ben=0')>-1){localStorage.removeItem('hd_ben');m='Bu cihaz yeniden sayılıyor.'}if(m){var d=document.createElement('div');d.textContent=m;d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;padding:14px 16px;background:#16323a;color:#fff;font:15px system-ui;border-radius:10px;text-align:center';document.body.appendChild(d)}}catch(e){}</script></body>
+</html>

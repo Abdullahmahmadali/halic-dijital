@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Onur Antik Müzayede · Balat</title>
+<meta name="description" content="Onur Antik Müzayede, Rıfat Efendi Sokağı, Balat. Antika ve mezat. Google'da 5.0 puan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:ital,wght@0,500;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sarap:#5a1e24; --sarap2:#47161b; --sarap3:#6e2a30;
+    --fildisi:#f6efe1; --krem:#ede2cc; --altin:#b8903f; --altin2:#d9b86a;
+    --kara:#16110f; --soluk:#6d5f55;
+    --sc:"Playfair Display SC",Georgia,serif; --pf:"Playfair Display",Georgia,serif;
+    --sans:"IBM Plex Sans",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--fildisi);color:var(--kara);font-size:16px;line-height:1.6;padding-bottom:72px}
+  a{color:inherit;text-decoration:none}
+  svg{display:block}
+  .kap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  .ornek{font-size:12.5px;text-align:center;padding:7px 14px;border-bottom:1px solid var(--kara);letter-spacing:.02em;color:var(--soluk)}
+
+  /* üst */
+  .ust{position:sticky;top:0;z-index:20;background:var(--fildisi);border-bottom:1px solid var(--kara)}
+  .ust .kap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+  .marka{display:flex;align-items:center;gap:10px;font-family:var(--sc);font-weight:700;font-size:17px;line-height:1.1}
+  .marka .rozet{width:38px;height:38px;border:1px solid var(--kara);border-radius:50%;display:grid;place-items:center;flex:none}
+  .marka small{display:block;font-family:var(--sans);font-weight:500;font-size:10.5px;letter-spacing:.18em;color:var(--soluk);text-transform:uppercase}
+  .ust nav{display:none;gap:26px;font-size:14px;font-weight:500}
+  .ust nav a:hover{color:var(--sarap)}
+  #dil{font:600 12px var(--sans);letter-spacing:.12em;background:none;border:1px solid var(--kara);padding:7px 11px;cursor:pointer;color:var(--kara)}
+  #dil:hover{background:var(--kara);color:var(--fildisi)}
+
+  /* düğmeler */
+  .dg{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 15px var(--sans);padding:14px 22px;border:1px solid transparent;transition:.2s}
+  .dg svg{width:19px;height:19px;flex:none}
+  .dg.altin{background:var(--altin2);color:var(--kara);border-color:var(--altin2)}
+  .dg.altin:hover{background:var(--fildisi);border-color:var(--fildisi)}
+  .dg.cizgi{border-color:rgba(246,239,225,.55);color:var(--fildisi)}
+  .dg.cizgi:hover{border-color:var(--fildisi);background:rgba(246,239,225,.08)}
+  .dg.kara{background:var(--kara);color:var(--fildisi)}
+  .dg.kara:hover{background:var(--sarap)}
+
+  /* giriş */
+  .giris{background:var(--sarap);color:var(--fildisi);position:relative;overflow:hidden}
+  .giris::before{content:"";position:absolute;inset:14px;border:1px solid rgba(217,184,106,.35);pointer-events:none}
+  .giris .kap{display:grid;gap:30px;padding:52px 32px 56px;position:relative}
+  .ust-satir{display:flex;align-items:center;gap:12px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--altin2)}
+  .ust-satir::after{content:"";flex:1;height:1px;background:rgba(217,184,106,.45)}
+  .giris h1{font-family:var(--sc);font-weight:400;font-size:clamp(40px,11vw,74px);line-height:1;letter-spacing:.01em;margin:18px 0 14px}
+  .giris h1 em{display:block;font-family:var(--pf);font-style:italic;font-weight:500;color:var(--altin2);font-size:.62em;margin-top:8px;letter-spacing:0}
+  .giris .alt{max-width:470px;color:#e9dccb;font-size:16.5px}
+  .eylem{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 22px}
+  .guven{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;align-items:center;padding-top:18px;border-top:1px solid rgba(217,184,106,.35)}
+  .yildiz{color:var(--altin2);letter-spacing:2px}
+  .durum{display:inline-flex;align-items:center;gap:7px}
+  .durum i{width:8px;height:8px;border-radius:50%;background:#8fc79a;box-shadow:0 0 0 3px rgba(143,199,154,.22)}
+  .durum.kapali i{background:#c98a7d;box-shadow:0 0 0 3px rgba(201,138,125,.2)}
+
+  .tokmak-kutu{position:relative;max-width:380px;margin:0 auto;width:100%}
+  .lot-fis{position:absolute;top:6%;right:2%;background:var(--fildisi);color:var(--kara);padding:10px 14px 9px;transform:rotate(5deg);box-shadow:0 8px 18px rgba(0,0,0,.25);text-align:center}
+  .lot-fis::before{content:"";position:absolute;left:50%;top:-9px;width:9px;height:9px;margin-left:-4.5px;border:1px solid var(--altin2);border-radius:50%}
+  .lot-fis b{display:block;font-family:var(--sc);font-size:30px;line-height:1}
+  .lot-fis span{font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+  .vurus{animation:vur 3.2s ease-in-out infinite;transform-origin:250px 130px}
+  @keyframes vur{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(-9deg)}86%{transform:rotate(2deg)}}
+  @media (prefers-reduced-motion:reduce){.vurus{animation:none}}
+
+  /* başlıklar */
+  .bolum{padding:64px 0}
+  .bas{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 20px;padding-bottom:16px;border-bottom:1px solid var(--kara);margin-bottom:30px}
+  .bas .no{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--sarap);font-weight:600}
+  .bas h2{font-family:var(--sc);font-weight:400;font-size:clamp(30px,7vw,44px);line-height:1.05;margin-top:6px}
+  .etiket{font-size:12.5px;border:1px dashed var(--sarap);color:var(--sarap);padding:5px 10px;font-weight:500}
+  .giris-metin{max-width:620px;color:var(--soluk);margin:-10px 0 30px}
+
+  /* katalog */
+  .katalog{display:grid;gap:0;border-top:1px solid var(--kara)}
+  .lot{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--kara);align-items:center}
+  .lot .gorsel{aspect-ratio:1;background:var(--krem);position:relative;display:grid;place-items:center;border:1px solid rgba(22,17,15,.25)}
+  .lot .gorsel svg{width:62%;height:62%}
+  .lot .gorsel small{position:absolute;left:0;right:0;bottom:-1px;font-size:8.5px;line-height:1.2;text-align:center;background:var(--kara);color:var(--fildisi);padding:3px 2px}
+  .lot .lno{font-family:var(--sc);font-size:13px;letter-spacing:.14em;color:var(--sarap)}
+  .lot h3{font-family:var(--pf);font-weight:500;font-size:20px;line-height:1.2;margin:2px 0 4px}
+  .lot p{font-size:14px;color:var(--soluk);line-height:1.45}
+
+  /* mezat nasıl */
+  .mezat{background:var(--sarap2);color:var(--fildisi)}
+  .mezat .bas{border-color:rgba(217,184,106,.5)}
+  .mezat .bas .no{color:var(--altin2)}
+  .adimlar{display:grid;gap:0;counter-reset:a}
+  .adim{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid rgba(217,184,106,.3)}
+  .adim .rakam{font-family:var(--sc);font-size:44px;line-height:1;color:var(--altin2)}
+  .adim h3{font-family:var(--pf);font-weight:500;font-size:22px;margin-bottom:4px}
+  .adim p{color:#e2d4c2;font-size:15px}
+  .teyit{margin-top:26px;display:flex;gap:12px;align-items:center;font-family:var(--pf);font-style:italic;font-size:18px;color:var(--altin2)}
+  .teyit svg{width:34px;height:34px;flex:none}
+
+  /* ziyaret */
+  .ziyaret{display:grid;gap:34px}
+  table{width:100%;border-collapse:collapse;font-size:15.5px}
+  td{padding:11px 4px;border-bottom:1px solid rgba(22,17,15,.18)}
+  td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  tr.bugun td{background:var(--sarap);color:var(--fildisi);font-weight:600}
+  tr.bugun td:first-child{padding-left:12px}
+  tr.bugun td:last-child{padding-right:12px}
+  .h3{font-family:var(--sc);font-size:22px;margin-bottom:12px;font-weight:400}
+  .adres-kart{background:var(--fildisi);border:1px solid var(--kara);padding:26px 22px;position:relative;outline:1px solid var(--kara);outline-offset:-7px}
+  .adres-kart .ust-satir{color:var(--sarap)}
+  .adres-kart .ust-satir::after{background:var(--kara);opacity:.3}
+  .adres-kart address{font-style:normal;font-family:var(--pf);font-size:22px;line-height:1.35;margin:16px 0 6px}
+  .adres-kart .tel{display:block;font-size:15px;color:var(--soluk);margin-bottom:20px}
+  .adres-kart .eylem{margin:0}
+
+  /* son çağrı */
+  .cagri{background:var(--sarap);color:var(--fildisi);text-align:center;padding:56px 0}
+  .cagri h2{font-family:var(--sc);font-weight:400;font-size:clamp(28px,7vw,42px);line-height:1.1;margin:14px 0 10px}
+  .cagri p{color:#e2d4c2;max-width:480px;margin:0 auto 24px}
+  .cagri svg.k{width:56px;height:56px;margin:0 auto}
+
+  footer{border-top:1px solid var(--kara);padding:34px 0 20px;font-size:14px}
+  footer .kap{display:grid;gap:22px}
+  footer h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--soluk);margin-bottom:6px;font-weight:600}
+  footer a{border-bottom:1px solid rgba(22,17,15,.3)}
+  .telif{font-size:12.5px;color:var(--soluk);padding-top:16px;border-top:1px solid rgba(22,17,15,.18)}
+
+  .mobil-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 12px;background:var(--fildisi);border-top:1px solid var(--kara)}
+  .mobil-bar .dg{padding:12px 16px;font-size:14.5px}
+  .mobil-bar .dg.ara{border-color:var(--kara)}
+
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    .mobil-bar{display:none}
+    .ust nav{display:flex}
+    .giris .kap{grid-template-columns:1.25fr .85fr;align-items:center;padding-top:76px;padding-bottom:80px}
+    .katalog{grid-template-columns:1fr 1fr;column-gap:40px}
+    .lot{grid-template-columns:120px 1fr;gap:20px}
+    .adimlar{grid-template-columns:repeat(3,1fr);gap:30px}
+    .adim{grid-template-columns:1fr;border-bottom:0;border-top:1px solid rgba(217,184,106,.3)}
+    .ziyaret{grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+    footer .kap{grid-template-columns:1.4fr 1fr 1fr}
+    .telif{grid-column:1/-1}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek" data-tr="Bu sayfa Onur Antik Müzayede için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Onur Antik Müzayede.">Bu sayfa Onur Antik Müzayede için hazırlanmış bir örnek tasarımdır.</div>
+
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="#">
+      <span class="rozet" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16110f" stroke-width="1.4"><rect x="3" y="4" width="11" height="6" rx="1.5" transform="rotate(-35 8.5 7)"/><path d="M10.5 9.8l8 9"/><path d="M4 21h9"/></svg></span>
+      <span>Onur Antik<small data-tr="Müzayede · Balat" data-en="Auction house · Balat">Müzayede · Balat</small></span>
+    </a>
+    <nav>
+      <a href="#katalog" data-tr="Katalog" data-en="Catalogue">Katalog</a>
+      <a href="#mezat" data-tr="Mezat" data-en="Auctions">Mezat</a>
+      <a href="#ziyaret" data-tr="Ziyaret" data-en="Visit">Ziyaret</a>
+    </nav>
+    <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+  </div>
+</header>
+
+<section class="giris">
+  <div class="kap">
+    <div>
+      <div class="ust-satir" data-tr="Antika · Mezat · Balat" data-en="Antiques · Auctions · Balat">Antika · Mezat · Balat</div>
+      <h1>Onur Antik<em data-tr="Müzayede salonu" data-en="Auction house">Müzayede salonu</em></h1>
+      <p class="alt" data-tr="Balat'ın tarihi sokaklarında antika ve mezat. Parçaları yakından görün, bir sonraki mezatı bize WhatsApp'tan sorun." data-en="Antiques and auctions in the historic streets of Balat. Come and see the pieces up close, and ask us on WhatsApp about the next auction.">Balat'ın tarihi sokaklarında antika ve mezat. Parçaları yakından görün, bir sonraki mezatı bize WhatsApp'tan sorun.</p>
+      <div class="eylem">
+        <a class="dg altin" href="https://wa.me/905438251969?text=Merhaba%2C%20bir%20sonraki%20mezat%20ne%20zaman%3F%20Katalog%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Sonraki mezatı sor" data-en="Ask about the next auction">Sonraki mezatı sor</span></a>
+        <a class="dg cizgi" href="tel:+905438251969"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span data-tr="Hemen ara" data-en="Call now">Hemen ara</span></a>
+      </div>
+      <div class="guven">
+        <span><span class="yildiz" aria-hidden="true">★★★★★</span> <span data-tr="Google'da 5.0 puan · 1 yorum" data-en="Rated 5.0 on Google · 1 review">Google'da 5.0 puan · 1 yorum</span></span>
+        <span class="durum" data-durum><i></i><span>Şu an açık</span></span>
+      </div>
+    </div>
+    <div class="tokmak-kutu" aria-hidden="true">
+      <svg viewBox="0 0 320 300" fill="none">
+        <ellipse cx="170" cy="262" rx="120" ry="14" fill="#3a1216"/>
+        <path d="M80 236h170v18a8 8 0 0 1-8 8H88a8 8 0 0 1-8-8z" fill="#2c0e11" stroke="#d9b86a" stroke-width="1.5"/>
+        <rect x="80" y="222" width="170" height="16" rx="4" fill="#3d1419" stroke="#d9b86a" stroke-width="1.5"/>
+        <path d="M96 230h138" stroke="#d9b86a" stroke-width=".8" opacity=".6"/>
+        <g class="vurus">
+          <path d="M152 150 L256 64" stroke="#d9b86a" stroke-width="9" stroke-linecap="round"/>
+          <path d="M152 150 L256 64" stroke="#2c0e11" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+          <circle cx="258" cy="62" r="9" fill="#d9b86a"/>
+          <g transform="rotate(-40 140 180)">
+            <rect x="92" y="156" width="96" height="48" rx="12" fill="#2c0e11" stroke="#d9b86a" stroke-width="2"/>
+            <rect x="80" y="160" width="14" height="40" rx="4" fill="#d9b86a"/>
+            <rect x="186" y="160" width="14" height="40" rx="4" fill="#d9b86a"/>
+            <path d="M120 156v48M160 156v48" stroke="#d9b86a" stroke-width="1.2" opacity=".7"/>
+          </g>
+        </g>
+        <path d="M60 206l-16-6M58 222l-20 2M70 192l-10-14" stroke="#d9b86a" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+      </svg>
+      <div class="lot-fis"><span>Lot</span><b>01</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="katalog">
+  <div class="kap">
+    <div class="bas">
+      <div>
+        <div class="no" data-tr="Katalogdan" data-en="From the catalogue">Katalogdan</div>
+        <h2 data-tr="Salonda neler var?" data-en="What's in the room?">Salonda neler var?</h2>
+      </div>
+      <span class="etiket" data-tr="Örnek katalog — sizinle güncellenecek" data-en="Sample catalogue — to be updated with you">Örnek katalog — sizinle güncellenecek</span>
+    </div>
+    <p class="giris-metin" data-tr="Lot numaraları yalnızca düzen içindir. Parçalar zamanla değişir; güncel listeyi WhatsApp'tan sorabilirsiniz." data-en="Lot numbers are for layout only. Pieces change over time; ask us on WhatsApp for the current list.">Lot numaraları yalnızca düzen içindir. Parçalar zamanla değişir; güncel listeyi WhatsApp'tan sorabilirsiniz.</p>
+
+    <div class="katalog">
+      <div class="lot">
+        <div class="gorsel"><svg viewBox="0 0 64 64" fill="none" stroke="#5a1e24" stroke-width="1.6"><path d="M22 20h20M24 20c-6 6-10 14-8 24 1 6 7 10 16 10s15-4 16-10c2-10-2-18-8-24"/><path d="M48 30c6 0 8 4 6 8M16 30l-8-6"/><path d="M28 14h8v6h-8z"/></svg><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><div class="lno">Lot 01</div><h3 data-tr="Osmanlı dönemi bakır eşyalar" data-en="Ottoman-era copperware">Osmanlı dönemi bakır eşyalar</h3><p data-tr="Sahan, ibrik, güğüm ve kazan gibi el işi parçalar." data-en="Handmade pieces such as pans, ewers, jugs and cauldrons.">Sahan, ibrik, güğüm ve kazan gibi el işi parçalar.</p></div>
+      </div>
+      <div class="lot">
+        <div class="gorsel"><svg viewBox="0 0 64 64" fill="none" stroke="#5a1e24" stroke-width="1.6"><circle cx="32" cy="34" r="18"/><circle cx="32" cy="34" r="14" opacity=".5"/><path d="M32 24v10l7 5M29 12h6v4h-6zM32 16v0"/></svg><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><div class="lno">Lot 02</div><h3 data-tr="Eski saatler" data-en="Antique clocks and watches">Eski saatler</h3><p data-tr="Cep saatleri, masa ve duvar saatleri." data-en="Pocket watches, mantel and wall clocks.">Cep saatleri, masa ve duvar saatleri.</p></div>
+      </div>
+      <div class="lot">
+        <div class="gorsel"><svg viewBox="0 0 64 64" fill="none" stroke="#5a1e24" stroke-width="1.6"><rect x="10" y="12" width="44" height="40"/><rect x="16" y="18" width="32" height="28" opacity=".6"/><path d="M18 42l9-10 7 7 5-5 8 8"/><circle cx="40" cy="25" r="3"/></svg><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><div class="lno">Lot 03</div><h3 data-tr="Tablo ve gravürler" data-en="Paintings and engravings">Tablo ve gravürler</h3><p data-tr="Yağlı boya tablolar, eski baskı ve gravürler." data-en="Oil paintings, old prints and engravings.">Yağlı boya tablolar, eski baskı ve gravürler.</p></div>
+      </div>
+      <div class="lot">
+        <div class="gorsel"><svg viewBox="0 0 64 64" fill="none" stroke="#5a1e24" stroke-width="1.6"><path d="M26 10h12M27 10c0 6-9 10-9 22 0 10 6 18 14 18s14-8 14-18c0-12-9-16-9-22"/><path d="M24 50h16v4H24z"/><path d="M22 30c6 3 14 3 20 0" opacity=".6"/></svg><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><div class="lno">Lot 04</div><h3 data-tr="Porselen ve kristal" data-en="Porcelain and crystal">Porselen ve kristal</h3><p data-tr="Vazolar, fincan takımları, kristal kâse ve sürahiler." data-en="Vases, cup sets, crystal bowls and decanters.">Vazolar, fincan takımları, kristal kâse ve sürahiler.</p></div>
+      </div>
+      <div class="lot">
+        <div class="gorsel"><svg viewBox="0 0 64 64" fill="none" stroke="#5a1e24" stroke-width="1.6"><path d="M32 8c-3 4-3 7 0 9 3-2 3-5 0-9z"/><path d="M28 17h8v26h-8z"/><path d="M22 43h20l-3 6H25zM18 54h28"/></svg><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><div class="lno">Lot 05</div><h3 data-tr="Gümüş objeler" data-en="Silver objects">Gümüş objeler</h3><p data-tr="Şamdan, tepsi, kutu ve sofra gümüşleri." data-en="Candlesticks, trays, boxes and tableware.">Şamdan, tepsi, kutu ve sofra gümüşleri.</p></div>
+      </div>
+      <div class="lot">
+        <div class="gorsel"><svg viewBox="0 0 64 64" fill="none" stroke="#5a1e24" stroke-width="1.6"><path d="M32 16c-6-4-14-4-20-2v34c6-2 14-2 20 2 6-4 14-4 20-2V14c-6-2-14-2-20 2zM32 16v34"/><path d="M17 22h10M17 28h10M37 22h10M37 28h10" opacity=".6"/></svg><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><div class="lno">Lot 06</div><h3 data-tr="Eski kitap ve evrak" data-en="Old books and documents">Eski kitap ve evrak</h3><p data-tr="Kitaplar, kartpostallar, belge ve efemera." data-en="Books, postcards, papers and ephemera.">Kitaplar, kartpostallar, belge ve efemera.</p></div>
+      </div>
+      <div class="lot">
+        <div class="gorsel"><svg viewBox="0 0 64 64" fill="none" stroke="#5a1e24" stroke-width="1.6"><path d="M20 14h24l-4 16H24z"/><path d="M32 30v16M22 54h20l-3-8H25z"/><path d="M26 22h12" opacity=".6"/></svg><small data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</small></div>
+        <div><div class="lno">Lot 07</div><h3 data-tr="Dekoratif objeler" data-en="Decorative objects">Dekoratif objeler</h3><p data-tr="Lambalar, aynalar, heykelcikler ve süs eşyaları." data-en="Lamps, mirrors, figurines and ornaments.">Lambalar, aynalar, heykelcikler ve süs eşyaları.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bolum mezat" id="mezat">
+  <div class="kap">
+    <div class="bas">
+      <div>
+        <div class="no" data-tr="İlk kez mi katılıyorsunuz?" data-en="First time at an auction?">İlk kez mi katılıyorsunuz?</div>
+        <h2 data-tr="Mezat nasıl işler?" data-en="How does an auction work?">Mezat nasıl işler?</h2>
+      </div>
+    </div>
+    <div class="adimlar">
+      <div class="adim"><div class="rakam">I</div><div><h3 data-tr="Parçaları inceleyin" data-en="View the pieces">Parçaları inceleyin</h3><p data-tr="Mezattan önce salona uğrayın, ilgilendiğiniz parçaları yakından görün ve sorularınızı sorun." data-en="Visit before the auction, look at the pieces that interest you up close and ask any questions.">Mezattan önce salona uğrayın, ilgilendiğiniz parçaları yakından görün ve sorularınızı sorun.</p></div></div>
+      <div class="adim"><div class="rakam">II</div><div><h3 data-tr="Mezatta pey verin" data-en="Bid at the auction">Mezatta pey verin</h3><p data-tr="Mezat günü yerinizi alın; beğendiğiniz lot için pey verin, tokmak vurulunca parça en yüksek teklifindir." data-en="Take your seat on auction day and bid on the lots you like. When the gavel falls, the piece goes to the highest bid.">Mezat günü yerinizi alın; beğendiğiniz lot için pey verin, tokmak vurulunca parça en yüksek teklifindir.</p></div></div>
+      <div class="adim"><div class="rakam">III</div><div><h3 data-tr="Parçanızı teslim alın" data-en="Collect your piece">Parçanızı teslim alın</h3><p data-tr="Kazandığınız parçayı salondan teslim alın. Ayrıntıları bizimle konuşabilirsiniz." data-en="Collect the piece you won from the auction house. We are happy to talk you through the details.">Kazandığınız parçayı salondan teslim alın. Ayrıntıları bizimle konuşabilirsiniz.</p></div></div>
+    </div>
+    <p class="teyit"><svg viewBox="0 0 24 24" fill="none" stroke="#d9b86a" stroke-width="1.3" aria-hidden="true"><rect x="3" y="4" width="11" height="6" rx="1.5" transform="rotate(-35 8.5 7)"/><path d="M10.5 9.8l8 9M4 21h9"/></svg><span data-tr="Mezat günleri sizinle teyit edilecek." data-en="Auction dates will be confirmed with you.">Mezat günleri sizinle teyit edilecek.</span></p>
+  </div>
+</section>
+
+<section class="bolum" id="ziyaret">
+  <div class="kap">
+    <div class="bas">
+      <div>
+        <div class="no" data-tr="Salonu ziyaret edin" data-en="Visit the house">Salonu ziyaret edin</div>
+        <h2 data-tr="Saatler ve adres" data-en="Hours and address">Saatler ve adres</h2>
+      </div>
+    </div>
+    <div class="ziyaret">
+      <div>
+        <h3 class="h3" data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h3>
+        <table><tbody id="saatler"></tbody></table>
+      </div>
+      <div class="adres-kart">
+        <div class="ust-satir" data-tr="Rıfat Efendi Sokağı · Balat" data-en="Rıfat Efendi Street · Balat">Rıfat Efendi Sokağı · Balat</div>
+        <address>Balat Mh., Rıfat Efendi Sk. No:14/A<br>34087 Fatih / İstanbul</address>
+        <a class="tel" href="tel:+905438251969">0543 825 19 69</a>
+        <div class="eylem">
+          <a class="dg kara" href="https://maps.google.com/?cid=1054073875322542925" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cagri">
+  <div class="kap">
+    <svg class="k" viewBox="0 0 24 24" fill="none" stroke="#d9b86a" stroke-width="1.1" aria-hidden="true"><rect x="3" y="4" width="11" height="6" rx="1.5" transform="rotate(-35 8.5 7)"/><path d="M10.5 9.8l8 9M4 21h9"/></svg>
+    <h2 data-tr="Bir sonraki mezatı kaçırmayın" data-en="Don't miss the next auction">Bir sonraki mezatı kaçırmayın</h2>
+    <p data-tr="Mezat tarihini ve katalog bilgisini WhatsApp'tan sorun, size dönüş yapalım." data-en="Ask us on WhatsApp for the next auction date and catalogue details, and we will get back to you.">Mezat tarihini ve katalog bilgisini WhatsApp'tan sorun, size dönüş yapalım.</p>
+    <a class="dg altin" href="https://wa.me/905438251969?text=Merhaba%2C%20bir%20sonraki%20mezat%20ne%20zaman%3F%20Katalog%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="WhatsApp'tan yazın" data-en="Message us on WhatsApp">WhatsApp'tan yazın</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="kap">
+    <div>
+      <div class="marka">Onur Antik Müzayede</div>
+      <p data-tr="Antika ve mezat. Balat, Fatih." data-en="Antiques and auctions. Balat, Fatih.">Antika ve mezat. Balat, Fatih.</p>
+    </div>
+    <div>
+      <h4 data-tr="Adres" data-en="Address">Adres</h4>
+      <p>Balat Mh., Rıfat Efendi Sk. No:14/A<br>34087 Fatih / İstanbul</p>
+    </div>
+    <div>
+      <h4 data-tr="İletişim" data-en="Contact">İletişim</h4>
+      <p><a href="tel:+905438251969">0543 825 19 69</a><br><a href="https://wa.me/905438251969?text=Merhaba%2C%20bir%20sonraki%20mezat%20ne%20zaman%3F%20Katalog%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div class="telif" data-tr="© Onur Antik Müzayede · Bu sayfa Onur Antik Müzayede için hazırlanmış bir örnek tasarımdır." data-en="© Onur Antik Müzayede · This page is a sample design prepared for Onur Antik Müzayede.">© Onur Antik Müzayede · Bu sayfa Onur Antik Müzayede için hazırlanmış bir örnek tasarımdır.</div>
+  </div>
+</footer>
+
+<div class="mobil-bar">
+  <a class="dg altin" href="https://wa.me/905438251969?text=Merhaba%2C%20bir%20sonraki%20mezat%20ne%20zaman%3F%20Katalog%20hakk%C4%B1nda%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Mezatı sor" data-en="Ask about auctions">Mezatı sor</span></a>
+  <a class="dg ara" href="tel:+905438251969" aria-label="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+</div>
+
+<script>
+  const SAATLER = {"Pazartesi": "10:00–19:00", "Salı": "10:00–19:00", "Çarşamba": "10:00–19:00", "Perşembe": "10:00–19:00", "Cuma": "10:00–19:00", "Cumartesi": "11:00–20:00", "Pazar": "11:00–22:00"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+
+  function aralik(gun) {
+    const s = SAATLER[TR[gun]];
+    if (!s || s === "Kapalı") return null;
+    const [a, b] = s.split("–").map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; });
+    return [a, b <= a ? b + 1440 : b];
+  }
+
+  function saatleriCiz() {
+    const simdi = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours() * 60 + simdi.getMinutes();
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g => {
+      const s = SAATLER[TR[g]];
+      const yaz = s === "Kapalı" ? (dil === "tr" ? "Kapalı" : "Closed") : s.replace("–", " – ");
+      return `<tr${g === bugun ? ' class="bugun"' : ""}><td>${(dil === "tr" ? TR : EN)[g]}</td><td>${yaz}</td></tr>`;
+    }).join("");
+    const bu = aralik(bugun), dun = aralik((bugun + 6) % 7);
+    const acik = (bu && dk >= bu[0] && dk < bu[1]) || (dun && dun[1] > 1440 && dk < dun[1] - 1440);
+    document.querySelectorAll("[data-durum]").forEach(d => {
+      d.classList.toggle("kapali", !acik);
+      d.querySelector("span").textContent = acik
+        ? (dil === "tr" ? "Şu an açık" : "Open now")
+        : (dil === "tr" ? "Şu an kapalı" : "Closed now");
+    });
+  }
+
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+  setInterval(saatleriCiz, 60000);
+</script>
+</body>
+</html>

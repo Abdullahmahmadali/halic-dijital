@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Coffee Crafters Balat Roastery · Ayvansaray, Balat</title>
+<meta name="description" content="Coffee Crafters Balat Roastery: Ayvansaray Mh., Mürselpaşa Cd. No:231, Fatih / İstanbul.">
+<meta name="theme-color" content="#d8c4a0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --kraft:#d8c4a0;--kraft2:#e6d7bb;--kraft3:#cbb48c;
+    --coal:#1d1b18;--roast:#5b3a22;--roast2:#8a5a33;--mute:#5e5245;
+    --line:rgba(29,27,24,.85);--soft:rgba(29,27,24,.22);
+    --m:"IBM Plex Mono",ui-monospace,Menlo,monospace;--s:"Fraunces",Georgia,serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--m);font-size:15px;line-height:1.6;color:var(--coal);overflow-x:hidden;-webkit-font-smoothing:antialiased;
+    background-color:var(--kraft);
+    background-image:radial-gradient(rgba(91,58,34,.08) 1px,transparent 1.2px),radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.2px);
+    background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--roast);outline-offset:3px}
+  .w{max-width:1100px;margin:0 auto;padding:0 24px}
+  .u{font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+
+  .ornek{background:var(--coal);color:var(--kraft2);text-align:center;padding:7px 16px;font-size:11.5px;letter-spacing:.04em}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;max-width:1100px;margin:0 auto;border-bottom:1.5px solid var(--line)}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;line-height:1.15}
+  .logo svg{width:34px;height:34px;flex:none}
+  .logo small{display:block;font-weight:400;font-size:10px;letter-spacing:.22em;color:var(--mute)}
+  header nav{display:flex;gap:24px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+  header nav a:hover{text-decoration:underline;text-underline-offset:5px}
+  #dil{font-size:12px;font-weight:700;letter-spacing:.12em;border:1.5px solid var(--line);padding:7px 12px}
+  #dil:hover{background:var(--coal);color:var(--kraft2)}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;font-family:var(--m);font-size:13.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--coal);transition:background .2s,color .2s,transform .15s}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn.dolu{background:var(--coal);color:var(--kraft2)}
+  .btn.dolu:hover{background:var(--roast)}
+  .btn.bos:hover{background:var(--coal);color:var(--kraft2)}
+  .btn:active{transform:translateY(1px)}
+
+  /* hero */
+  .hero{padding:48px 0 64px}
+  .hero .w{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+  .hero .ust{color:var(--roast)}
+  .hero h1{font-family:var(--s);font-weight:800;font-size:clamp(46px,8.6vw,104px);line-height:.92;letter-spacing:-.02em;margin:14px 0 18px}
+  .hero h1 span{color:var(--roast)}
+  .hero .lead{max-width:470px;color:var(--mute);font-size:15.5px;margin-bottom:26px}
+  .eylem{display:flex;flex-wrap:wrap;gap:10px}
+  .puan{display:inline-flex;align-items:center;gap:12px;margin-top:26px;border:1.5px dashed var(--line);padding:10px 14px;font-size:13px}
+  .puan b{font-family:var(--s);font-weight:800;font-size:24px;line-height:1}
+
+  /* çuval etiketi */
+  .cuval{position:relative;background:var(--kraft2);border:2px solid var(--coal);padding:22px 22px 20px;box-shadow:8px 8px 0 var(--coal);transform:rotate(1.2deg)}
+  .cuval::before{content:"";position:absolute;inset:6px;border:1px solid var(--soft);pointer-events:none}
+  .cuval .ust2{padding-right:64px;display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid var(--coal);padding-bottom:10px}
+  .cuval .ad{font-family:var(--s);font-weight:800;font-size:30px;line-height:1;margin:16px 0 4px}
+  .cuval dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0 18px;font-size:12.5px}
+  .cuval dt{color:var(--mute);text-transform:uppercase;letter-spacing:.1em}
+  .cuval dd{font-weight:500;border-bottom:1px dotted var(--soft)}
+  .damga{position:absolute;right:-14px;top:-22px;width:92px;height:92px;transform:rotate(-14deg);color:var(--roast)}
+
+  /* kavurma derecesi */
+  .derece svg{width:100%;height:auto;display:block}
+
+  section.b{padding:80px 0;border-top:1.5px solid var(--line)}
+  .bas{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:34px}
+  h2{font-family:var(--s);font-weight:800;font-size:clamp(36px,5.6vw,60px);line-height:1;letter-spacing:-.01em}
+  .no{color:var(--roast);margin-bottom:10px}
+  .etiket{display:inline-block;background:var(--coal);color:var(--kraft2);padding:7px 12px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;transform:rotate(-1.5deg)}
+
+  /* liste */
+  .liste{border-top:1.5px solid var(--coal)}
+  .satir{display:grid;grid-template-columns:70px 1fr 1.1fr 54px;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid var(--soft)}
+  .satir .kod{font-weight:700;color:var(--roast)}
+  .satir h3{font-family:var(--s);font-weight:800;font-size:clamp(21px,2.6vw,28px);line-height:1.1}
+  .satir p{color:var(--mute);font-size:13.5px}
+  .satir svg{width:40px;height:40px;justify-self:end;color:var(--coal)}
+  .listenot{margin-top:22px;color:var(--mute);font-size:13px;max-width:620px}
+
+  /* galeri */
+  .galeri{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .kare{position:relative;aspect-ratio:4/5;background:var(--kraft3);border:1.5px solid var(--coal);display:flex;flex-direction:column;justify-content:space-between;padding:14px;overflow:hidden}
+  .kare:nth-child(2){transform:translateY(22px)}
+  .kare svg{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+  .kare .u,.kare .yt{position:relative}
+  .kare .yt{align-self:flex-start;background:var(--kraft2);border:1px solid var(--coal);padding:5px 9px;font-size:11.5px}
+
+  /* adres */
+  .iki{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+  .gonderi{background:var(--kraft2);border:2px solid var(--coal);box-shadow:8px 8px 0 var(--roast)}
+  .gonderi .ust2{display:flex;justify-content:space-between;background:var(--coal);color:var(--kraft2);padding:10px 18px}
+  .gonderi .ic{padding:24px 22px 26px}
+  .gonderi h3{font-family:var(--s);font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1.05;margin:6px 0 12px}
+  .gonderi p{color:var(--mute)}
+  .barkod{height:34px;margin:20px 0 22px;background:repeating-linear-gradient(90deg,var(--coal) 0 2px,transparent 2px 4px,var(--coal) 4px 5px,transparent 5px 9px,var(--coal) 9px 12px,transparent 12px 14px);opacity:.85}
+  .kutu{border:1.5px solid var(--coal);padding:20px;margin-bottom:16px;background:rgba(230,215,187,.6)}
+  .kutu h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--roast);margin-bottom:6px}
+  .kutu p{font-size:14px;color:var(--mute)}
+  .kutu a.tel{display:block;font-family:var(--s);font-weight:800;font-size:28px;margin:2px 0 6px}
+
+  /* puan */
+  .puanb{text-align:center;padding:84px 0 92px;border-top:1.5px solid var(--line)}
+  .muhur{width:min(260px,70vw);height:auto;display:block;margin:0 auto 22px;color:var(--coal)}
+  .puanb p{color:var(--mute);margin-bottom:22px}
+
+  footer{background:var(--coal);color:var(--kraft2);padding:30px 0 36px;font-size:12.5px}
+  footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer b{font-family:var(--s);font-weight:800;font-size:18px;letter-spacing:0}
+
+  .mbar{display:none}
+
+  @media (max-width:900px){
+    header nav{display:none}
+    .hero .w,.iki{grid-template-columns:1fr}
+    .hero .w{gap:44px}
+    .cuval{margin:0 10px 0 0}
+    .satir{grid-template-columns:50px 1fr 40px;row-gap:4px}
+    .satir p{grid-column:2 / 3;grid-row:2}
+    .satir svg{grid-column:3;grid-row:1 / 3;width:34px;height:34px}
+  }
+  @media (max-width:600px){
+    header{padding:14px 20px}
+    .logo{font-size:11.5px}
+    .w{padding:0 20px}
+    .hero{padding:32px 0 52px}
+    .eylem .btn{flex:1 1 100%}
+    section.b{padding:60px 0}
+    .galeri{grid-template-columns:1fr 1fr;gap:12px}
+    .kare:nth-child(2){transform:none}
+    .kare:first-child{grid-column:1 / 3;aspect-ratio:16/10}
+    .damga{width:76px;height:76px;right:-8px}
+    footer{padding-bottom:100px}
+    .mbar{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--kraft2);border-top:2px solid var(--coal);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+    .mbar .btn{padding:12px 8px;font-size:12.5px}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek" data-tr="Bu sayfa Coffee Crafters Balat Roastery için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Coffee Crafters Balat Roastery.">Bu sayfa Coffee Crafters Balat Roastery için hazırlanmış bir örnek tasarımdır.</div>
+
+<header>
+  <a class="logo" href="#" aria-label="Coffee Crafters Balat Roastery">
+    <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="20" cy="20" rx="11" ry="15" transform="rotate(30 20 20)"/><path d="M14 9c6 6 6 16 12 22"/></svg>
+    <span>Coffee Crafters<small>Balat Roastery</small></span>
+  </a>
+  <nav aria-label="Bölümler">
+    <a href="#liste" data-tr="Kahveler" data-en="Coffee">Kahveler</a>
+    <a href="#atolye" data-tr="Atölye" data-en="Roastery">Atölye</a>
+    <a href="#adres" data-tr="Adres" data-en="Address">Adres</a>
+  </nav>
+  <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="w">
+      <div>
+        <p class="u ust" data-tr="Kahve kavurma evi · Ayvansaray / Balat" data-en="Coffee roastery · Ayvansaray / Balat">Kahve kavurma evi · Ayvansaray / Balat</p>
+        <h1 data-tr="Çekirdekten <span>fincana</span>, Balat'ta." data-en="From bean <span>to cup</span>, in Balat.">Çekirdekten <span>fincana</span>, Balat'ta.</h1>
+        <p class="lead" data-tr="Mürselpaşa Caddesi No:231. Bir fincan için uğrayın ya da evde demlemek için paket kahvenizi sorun; çekirdek ve öğütme seçeneklerini WhatsApp'tan konuşalım." data-en="Mürselpaşa Street No:231. Drop by for a cup, or ask about bagged coffee to brew at home; let's talk beans and grind options on WhatsApp.">Mürselpaşa Caddesi No:231. Bir fincan için uğrayın ya da evde demlemek için paket kahvenizi sorun; çekirdek ve öğütme seçeneklerini WhatsApp'tan konuşalım.</p>
+        <div class="eylem">
+          <a class="btn dolu" href="https://wa.me/905356576878?text=Merhaba%2C%20%C3%A7ekirdek%20%2F%20paket%20kahveleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.%20U%C4%9Framak%20i%C3%A7in%20de%20uygun%20saatinizi%20%C3%B6%C4%9Frenebilir%20miyim%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="WhatsApp'tan sor" data-en="Ask on WhatsApp">WhatsApp'tan sor</span></a>
+          <a class="btn bos" href="tel:+905356576878"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+        </div>
+        <a class="puan" href="https://www.google.com/maps/search/?api=1&amp;query=Coffee+Crafters+Balat+Roastery+M%C3%BCrselpa%C5%9Fa+Cd.+No%3A231" target="_blank" rel="noopener"><b>4.9</b><span data-tr="Google'da 4.9 puan · 32 yorum" data-en="4.9 on Google · 32 reviews">Google'da 4.9 puan · 32 yorum</span></a>
+      </div>
+
+      <div class="cuval" aria-label="Coffee Crafters">
+        <svg class="damga" viewBox="0 0 100 100" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle cx="50" cy="50" r="46" stroke-width="2"/><circle cx="50" cy="50" r="38" stroke-width="1"/>
+          <path id="dy" d="M50 18a32 32 0 1 1 0 64a32 32 0 1 1 0-64" stroke="none"/>
+          <text font-family="IBM Plex Mono,monospace" font-size="8.6" letter-spacing="2" fill="currentColor" stroke="none"><textPath href="#dy">BALAT · ROASTERY · BALAT · ROASTERY ·</textPath></text>
+          <path d="M42 40c8 6 8 14 16 20M44 62a10 14 30 1 0 12-24" stroke-width="2"/>
+        </svg>
+        <div class="ust2 u"><span>Coffee Crafters</span><span>No.231</span></div>
+        <p class="ad" data-tr="Kavrulmuş kahve" data-en="Roasted coffee">Kavrulmuş kahve</p>
+        <p class="u" style="color:var(--mute)">Balat · İstanbul</p>
+        <dl>
+          <dt data-tr="Atölye" data-en="Roastery">Atölye</dt><dd>Mürselpaşa Cd. No:231</dd>
+          <dt data-tr="Semt" data-en="Area">Semt</dt><dd>Ayvansaray · Fatih</dd>
+          <dt data-tr="Seçenek" data-en="Options">Seçenek</dt><dd data-tr="Çekirdek / öğütülmüş" data-en="Whole bean / ground">Çekirdek / öğütülmüş</dd>
+        </dl>
+        <div class="derece">
+          <p class="u" style="margin-bottom:6px" data-tr="Kavurma derecesi" data-en="Roast level">Kavurma derecesi</p>
+          <svg viewBox="0 0 300 54" aria-hidden="true">
+            <defs><linearGradient id="kd" x1="0" x2="1"><stop offset="0" stop-color="#c9a46c"/><stop offset=".35" stop-color="#9a6a3c"/><stop offset=".7" stop-color="#5b3a22"/><stop offset="1" stop-color="#1d1b18"/></linearGradient></defs>
+            <rect x="1" y="6" width="298" height="16" fill="url(#kd)" stroke="#1d1b18" stroke-width="1.5"/>
+            <g stroke="#1d1b18" stroke-width="1.2"><path d="M1 22v8M75 22v5M150 22v8M225 22v5M299 22v8"/></g>
+            <g font-family="IBM Plex Mono,monospace" font-size="10" fill="#1d1b18" letter-spacing="1">
+              <text x="2" y="44" data-tr="AÇIK" data-en="LIGHT">AÇIK</text>
+              <text x="150" y="44" text-anchor="middle" data-tr="ORTA" data-en="MEDIUM">ORTA</text>
+              <text x="298" y="44" text-anchor="end" data-tr="KOYU" data-en="DARK">KOYU</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="b" id="liste">
+    <div class="w">
+      <div class="bas">
+        <div><p class="u no">01 —</p><h2 data-tr="Ne demliyoruz" data-en="What we brew">Ne demliyoruz</h2></div>
+        <span class="etiket" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</span>
+      </div>
+      <div class="liste">
+        <div class="satir"><span class="kod">F-01</span><h3 data-tr="Filtre kahve" data-en="Filter coffee">Filtre kahve</h3><p data-tr="Günlük, sade bir fincan." data-en="A simple everyday cup.">Günlük, sade bir fincan.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 8h24l-8 14h-8z"/><path d="M14 26h12v8H14zM20 22v4"/></svg></div>
+        <div class="satir"><span class="kod">E-02</span><h3 data-tr="Espresso &amp; sütlüler" data-en="Espresso &amp; milk drinks">Espresso &amp; sütlüler</h3><p data-tr="Espresso, americano, cortado, latte." data-en="Espresso, americano, cortado, latte.">Espresso, americano, cortado, latte.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M10 16h16v8a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/><path d="M26 18h2a3 3 0 0 1 0 6h-2M7 35h24M14 11v-3M18 11v-3M22 11v-3"/></svg></div>
+        <div class="satir"><span class="kod">D-03</span><h3 data-tr="V60 &amp; demleme yöntemleri" data-en="V60 &amp; brew methods">V60 &amp; demleme yöntemleri</h3><p data-tr="Elle demleme; yöntemi birlikte seçelim." data-en="Hand brewing; let's pick the method together.">Elle demleme; yöntemi birlikte seçelim.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 10h26l-10 14h-6z"/><path d="M12 10l4 5M28 10l-4 5M11 28h18v6H11z"/></svg></div>
+        <div class="satir"><span class="kod">S-04</span><h3 data-tr="Soğuk demleme" data-en="Cold brew">Soğuk demleme</h3><p data-tr="Uzun sürede, soğukta demlenen kahve." data-en="Coffee slowly steeped cold.">Uzun sürede, soğukta demlenen kahve.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 8h16v24a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z"/><path d="M12 14h16M17 20h5v5h-5zM20 27h4v4h-4z"/></svg></div>
+        <div class="satir"><span class="kod">P-05</span><h3 data-tr="Paket kahve · çekirdek" data-en="Bagged coffee · whole bean">Paket kahve · çekirdek</h3><p data-tr="Evde öğütenler için." data-en="For those who grind at home.">Evde öğütenler için.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M11 8h18l2 26H9z"/><path d="M11 8l2 4h14l2-4M15 20h10M15 24h6"/></svg></div>
+        <div class="satir"><span class="kod">P-06</span><h3 data-tr="Paket kahve · öğütülmüş" data-en="Bagged coffee · ground">Paket kahve · öğütülmüş</h3><p data-tr="Demleme yönteminize göre öğütme; bize yazın." data-en="Ground to suit your brew method; just ask.">Demleme yönteminize göre öğütme; bize yazın.</p>
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 14h16v18a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3z"/><path d="M14 14l2-6h8l2 6M20 8V5M17 22h6M17 27h6"/></svg></div>
+      </div>
+      <p class="listenot" data-tr="Kahveleriniz, kavurma bilgileriniz ve fiyatlarınız sizden alınan bilgilerle bu listeye eklenecek." data-en="Your coffees, roast details and prices will be added to this list with your input.">Kahveleriniz, kavurma bilgileriniz ve fiyatlarınız sizden alınan bilgilerle bu listeye eklenecek.</p>
+    </div>
+  </section>
+
+  <section class="b" id="atolye">
+    <div class="w">
+      <div class="bas">
+        <div><p class="u no">02 —</p><h2 data-tr="Atölyeden" data-en="From the roastery">Atölyeden</h2></div>
+      </div>
+      <div class="galeri">
+        <div class="kare"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#1d1b18" stroke-width="1" aria-hidden="true"><circle cx="100" cy="120" r="60"/><circle cx="100" cy="120" r="44"/><path d="M60 190h80M100 180v10M150 90h30v20"/></svg><span class="u" data-tr="Kavurma" data-en="Roasting">Kavurma</span><span class="yt" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kare"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#1d1b18" stroke-width="1" aria-hidden="true"><ellipse cx="80" cy="110" rx="22" ry="30" transform="rotate(25 80 110)"/><ellipse cx="125" cy="150" rx="22" ry="30" transform="rotate(-20 125 150)"/><path d="M70 85c12 12 10 38 22 50M118 124c10 14 2 36 14 52"/></svg><span class="u" data-tr="Çekirdek" data-en="Beans">Çekirdek</span><span class="yt" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+        <div class="kare"><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#1d1b18" stroke-width="1" aria-hidden="true"><path d="M60 80h80l-24 40H84z"/><path d="M76 150h48v40H76zM100 120v30"/></svg><span class="u" data-tr="Demleme" data-en="Brewing">Demleme</span><span class="yt" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="b" id="adres">
+    <div class="w">
+      <div class="bas">
+        <div><p class="u no">03 —</p><h2 data-tr="Uğrayın" data-en="Drop by">Uğrayın</h2></div>
+      </div>
+      <div class="iki">
+        <div class="gonderi">
+          <div class="ust2 u"><span data-tr="Adres" data-en="Address">Adres</span><span>34087</span></div>
+          <div class="ic">
+            <p class="u" style="color:var(--roast)">Coffee Crafters Balat Roastery</p>
+            <h3 data-tr="Mürselpaşa Caddesi No:231" data-en="Mürselpaşa Street No:231">Mürselpaşa Caddesi No:231</h3>
+            <p>Ayvansaray Mh., Mürselpaşa Cd. No:231<br>34087 Fatih / İstanbul</p>
+            <div class="barkod" aria-hidden="true"></div>
+            <a class="btn dolu" href="https://www.google.com/maps/search/?api=1&amp;query=Coffee+Crafters+Balat+Roastery+M%C3%BCrselpa%C5%9Fa+Cd.+No%3A231" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+          </div>
+        </div>
+        <div>
+          <div class="kutu">
+            <h4 data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h4>
+            <p data-tr="Çalışma saatleri sizinle teyit edilecek." data-en="Opening hours will be confirmed with you.">Çalışma saatleri sizinle teyit edilecek.</p>
+          </div>
+          <div class="kutu">
+            <h4 data-tr="Telefon" data-en="Phone">Telefon</h4>
+            <a class="tel" href="tel:+905356576878">0535 657 68 78</a>
+            <p data-tr="Çekirdek ve paket kahve sorularınız için arayın ya da WhatsApp'tan yazın." data-en="Call or message on WhatsApp about beans and bagged coffee.">Çekirdek ve paket kahve sorularınız için arayın ya da WhatsApp'tan yazın.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="puanb">
+    <div class="w">
+      <svg class="muhur" viewBox="0 0 260 260" fill="none" stroke="currentColor" aria-hidden="true">
+        <circle cx="130" cy="130" r="124" stroke-width="2.5"/><circle cx="130" cy="130" r="112" stroke-width="1" stroke-dasharray="3 5"/><circle cx="130" cy="130" r="84" stroke-width="1.5"/>
+        <path id="mh" d="M130 32a98 98 0 1 1 0 196a98 98 0 1 1 0-196" stroke="none"/>
+        <text font-family="IBM Plex Mono,monospace" font-size="13" letter-spacing="4" fill="currentColor" stroke="none"><textPath href="#mh">GOOGLE · 32 YORUM · GOOGLE · 32 YORUM ·</textPath></text>
+        <text x="130" y="150" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="64" fill="currentColor" stroke="none">4.9</text>
+      </svg>
+      <p data-tr="Google'da 4.9 puan · 32 yorum" data-en="4.9 on Google · 32 reviews">Google'da 4.9 puan · 32 yorum</p>
+      <a class="btn bos" href="https://www.google.com/maps/search/?api=1&amp;query=Coffee+Crafters+Balat+Roastery+M%C3%BCrselpa%C5%9Fa+Cd.+No%3A231" target="_blank" rel="noopener"><span data-tr="Yorumları Google'da oku" data-en="Read the reviews on Google">Yorumları Google'da oku</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">
+    <span><b>Coffee Crafters Balat Roastery</b><br>Ayvansaray Mh., Mürselpaşa Cd. No:231, 34087 Fatih / İstanbul · <a href="tel:+905356576878">0535 657 68 78</a></span>
+    <span data-tr="Bu sayfa Coffee Crafters Balat Roastery için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Coffee Crafters Balat Roastery.">Bu sayfa Coffee Crafters Balat Roastery için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a class="btn bos" href="tel:+905356576878"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="btn dolu" href="https://wa.me/905356576878?text=Merhaba%2C%20%C3%A7ekirdek%20%2F%20paket%20kahveleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.%20U%C4%9Framak%20i%C3%A7in%20de%20uygun%20saatinizi%20%C3%B6%C4%9Frenebilir%20miyim%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span>WhatsApp</span></a>
+</nav>
+
+<script>
+  let dil = "tr";
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.querySelector("#mh").nextElementSibling.firstChild.textContent = dil === "tr" ? "GOOGLE · 32 YORUM · GOOGLE · 32 YORUM ·" : "GOOGLE · 32 REVIEWS · GOOGLE · 32 REVIEWS ·";
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+  });
+</script>
+</body>
+</html>

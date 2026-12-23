@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Furkan Emlak Danışmanlığı · Koca Mustafapaşa, Fatih</title>
+<meta name="description" content="Furkan Emlak Danışmanlığı: Meşeli Mescit Sk. No:37/B, Silivrikapı, Fatih / İstanbul. Satılık, kiralık ve değerleme danışmanlığı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --lacivert:#13264a;--lacivert2:#1c3463;--petrol:#0f6f73;--petrol2:#e3f1f0;--petrol-acik:#5fb3ad;
+    --zemin:#f4f6f9;--beyaz:#fff;--metin:#17213a;--gri:#5d6880;--cizgi:#dfe4ec;
+    --f:"Plus Jakarta Sans","Segoe UI",Arial,sans-serif;
+    --r:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--f);font-size:16px;line-height:1.6;background:var(--beyaz);color:var(--metin);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--petrol);outline-offset:3px}
+  .kap{max-width:1160px;margin:0 auto;padding:0 24px}
+  .ust{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--petrol)}
+  h2{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-.02em;font-weight:800;color:var(--lacivert)}
+
+  .ornek{background:var(--petrol);color:#fff;font-size:12.5px;text-align:center;padding:7px 16px;line-height:1.4}
+
+  header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--cizgi);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  header .kap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+  .logo{display:flex;align-items:center;gap:11px;line-height:1.1}
+  .logo .m{width:38px;height:38px;flex:none}
+  .logo b{display:block;font-size:17px;font-weight:800;color:var(--lacivert);letter-spacing:-.01em}
+  .logo small{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gri)}
+  header nav{display:flex;gap:28px;font-size:14px;font-weight:600;color:var(--gri)}
+  header nav a:hover{color:var(--lacivert)}
+  .sag{display:flex;align-items:center;gap:10px}
+  #dil{font-size:12px;font-weight:700;letter-spacing:.08em;border:1px solid var(--cizgi);border-radius:8px;padding:8px 11px;color:var(--lacivert)}
+  #dil:hover{border-color:var(--lacivert)}
+  .ustara{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--lacivert)}
+  .ustara svg{width:16px;height:16px}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:15px;line-height:1.25;text-align:left;transition:transform .15s,background .2s,border-color .2s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn.p{background:var(--petrol);color:#fff}
+  .btn.p:hover{background:#0c5d61}
+  .btn.b{background:#fff;color:var(--lacivert)}
+  .btn.c{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+  .btn.c:hover{border-color:#fff}
+  .btn.l{border:1.5px solid var(--cizgi);color:var(--lacivert)}
+  .btn.l:hover{border-color:var(--lacivert)}
+
+  /* hero */
+  .hero{background:var(--lacivert);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 0 calc(100% - 1px),rgba(255,255,255,.05) 0) 0 0/80px 80px,linear-gradient(0deg,transparent 0 calc(100% - 1px),rgba(255,255,255,.05) 0) 0 0/80px 80px;pointer-events:none}
+  .hero .kap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:80px}
+  .hero .ust{color:var(--petrol-acik)}
+  .hero h1{font-size:clamp(34px,5.2vw,58px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:16px 0 20px}
+  .hero h1 span{color:var(--petrol-acik)}
+  .hero .lead{color:#c5cfe2;font-size:17px;max-width:520px}
+  .ikili{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px;max-width:560px}
+  .ikili .btn{justify-content:flex-start}
+  .ara-satir{margin-top:14px;font-size:14px;color:#c5cfe2}
+  .ara-satir a{color:#fff;font-weight:700;border-bottom:1px solid rgba(255,255,255,.3)}
+
+  .guven{background:#fff;color:var(--metin);border-radius:20px;padding:30px 28px;box-shadow:0 24px 60px rgba(5,14,32,.35)}
+  .guven .bas{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--gri)}
+  .guven .bas svg{width:20px;height:20px}
+  .guven .buyuk{display:flex;align-items:baseline;gap:12px;margin:14px 0 2px}
+  .guven .buyuk b{font-size:64px;line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--lacivert)}
+  .guven .buyuk span{font-size:18px;font-weight:700;color:var(--lacivert)}
+  .guven p.k{color:var(--gri);font-size:14.5px}
+  .yildiz{display:flex;gap:4px;margin:18px 0 6px;align-items:center}
+  .yildiz svg{width:20px;height:20px}
+  .yildiz em{font-style:normal;font-weight:800;color:var(--lacivert);margin-left:8px}
+  .guven hr{border:0;border-top:1px solid var(--cizgi);margin:20px 0 16px}
+  .guven a.y{font-size:14px;font-weight:700;color:var(--petrol)}
+  .ev{position:absolute;right:0;bottom:0;width:min(46vw,560px);opacity:.14;pointer-events:none;z-index:0}
+
+  /* strip */
+  .serit{background:var(--zemin);border-bottom:1px solid var(--cizgi)}
+  .serit .kap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .serit div.o{padding:24px 18px;border-left:1px solid var(--cizgi)}
+  .serit div.o:first-child{border-left:0;padding-left:0}
+  .serit b{display:block;font-size:20px;font-weight:800;color:var(--lacivert);letter-spacing:-.01em}
+  .serit span{font-size:13.5px;color:var(--gri)}
+
+  section.blok{padding:96px 0}
+  .baslik{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:44px}
+  .baslik p.a{color:var(--gri);max-width:520px;margin-top:10px}
+  .not{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--petrol);background:var(--petrol2);border-radius:8px;padding:7px 12px}
+  .not svg{width:15px;height:15px}
+
+  /* services */
+  .hizmet{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+  .hizmet li{list-style:none;grid-column:span 2;border:1px solid var(--cizgi);border-radius:var(--r);padding:26px 24px;background:#fff}
+  .hizmet li:nth-child(4),.hizmet li:nth-child(5){grid-column:span 3}
+  .hizmet .i{width:46px;height:46px;border-radius:12px;background:var(--petrol2);color:var(--petrol);display:grid;place-items:center;margin-bottom:18px}
+  .hizmet .i svg{width:22px;height:22px}
+  .hizmet b{display:block;font-size:18px;font-weight:800;color:var(--lacivert);margin-bottom:6px}
+  .hizmet span{color:var(--gri);font-size:15px}
+
+  /* listings */
+  .ilanlar{background:var(--zemin)}
+  .kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .kart{background:#fff;border:1px solid var(--cizgi);border-radius:var(--r);overflow:hidden}
+  .kart .g{position:relative;aspect-ratio:4/3;background:linear-gradient(160deg,#dfe6f0,#eef2f7)}
+  .kart .g svg.bina{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:82%}
+  .rozet{position:absolute;top:14px;left:14px;background:var(--lacivert);color:#fff;font-size:15px;font-weight:800;letter-spacing:.1em;padding:9px 14px;border-radius:8px;box-shadow:0 6px 16px rgba(19,38,74,.25)}
+  .tip{position:absolute;top:14px;right:14px;background:#fff;color:var(--petrol);font-size:12px;font-weight:700;padding:6px 10px;border-radius:8px}
+  .kart .d{padding:20px 20px 22px}
+  .kart b{display:block;font-size:20px;font-weight:800;color:var(--lacivert)}
+  .kart .gel{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;font-weight:600;color:var(--gri);border-top:1px dashed var(--cizgi);padding-top:12px}
+  .kart .gel svg{width:16px;height:16px;color:var(--petrol)}
+
+  /* two paths */
+  .yollar{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .yol{border-radius:20px;padding:40px 36px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+  .yol.sat{background:var(--lacivert);color:#fff}
+  .yol.ara{background:var(--petrol2);color:var(--metin)}
+  .yol h3{font-size:clamp(24px,3vw,30px);line-height:1.2;font-weight:800;letter-spacing:-.02em}
+  .yol.ara h3{color:var(--lacivert)}
+  .yol p{opacity:.85;max-width:420px}
+  .yol .btn{margin-top:10px}
+
+  /* visit */
+  .ziyaret{border-top:1px solid var(--cizgi)}
+  .iki{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .bolge{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 34px}
+  .bolge span{border:1px solid var(--cizgi);border-radius:30px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--lacivert)}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  td{padding:12px 0;border-bottom:1px solid var(--cizgi);color:var(--gri);font-size:15px}
+  td+td{text-align:right}
+  tr.bugun td{color:var(--lacivert);font-weight:800}
+  tr.bugun td:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--petrol);margin-right:10px;vertical-align:1px}
+  .adres{background:var(--lacivert);color:#fff;border-radius:20px;padding:36px 32px;position:relative;overflow:hidden}
+  .adres .pin{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;margin-bottom:18px}
+  .adres .pin svg{width:22px;height:22px}
+  .adres h3{font-size:24px;font-weight:800;line-height:1.25;letter-spacing:-.01em}
+  .adres p{color:#c5cfe2;margin-top:8px}
+  .adres .tel{display:inline-block;margin-top:18px;font-size:18px;font-weight:700}
+  .adres .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .durum{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;margin-bottom:14px;color:var(--petrol)}
+  .durum::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--petrol);box-shadow:0 0 0 4px var(--petrol2)}
+  .durum.kapali{color:var(--gri)}
+  .durum.kapali::before{background:var(--gri);box-shadow:0 0 0 4px var(--zemin)}
+
+  footer{background:var(--lacivert);color:#c5cfe2;padding:44px 0 40px;font-size:14px}
+  footer .kap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+  footer b{color:#fff}
+
+  .mbar{display:none}
+
+  @media (max-width:900px){
+    header nav,.ustara{display:none}
+    .hero .kap{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px;gap:36px}
+    .ev{width:90vw;opacity:.08}
+    .serit .kap{grid-template-columns:1fr 1fr}
+    .serit div.o:nth-child(3){border-left:0;padding-left:0}
+    .serit div.o:nth-child(n+3){border-top:1px solid var(--cizgi)}
+    .hizmet{grid-template-columns:1fr 1fr}
+    .hizmet li,.hizmet li:nth-child(4),.hizmet li:nth-child(5){grid-column:span 1}
+    .hizmet li:nth-child(5){grid-column:1/-1}
+    .kartlar{grid-template-columns:1fr}
+    .kart{display:grid;grid-template-columns:42% 1fr}
+    .kart .g{aspect-ratio:auto;min-height:150px}
+    .rozet{font-size:12px;padding:7px 10px;top:10px;left:10px}
+    .tip{top:auto;bottom:10px;right:auto;left:10px}
+    .yollar,.iki{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){
+    .kap{padding:0 20px}
+    header .kap{height:62px}
+    .logo b{font-size:15px}
+    .logo small{font-size:10px}
+    .logo .m{width:34px;height:34px}
+    .hero h1{font-size:34px}
+    .ikili{grid-template-columns:1fr}
+    .guven{padding:24px 22px}
+    .guven .buyuk b{font-size:54px}
+    .serit div.o{padding:18px 12px}
+    .serit b{font-size:17px}
+    section.blok{padding:72px 0}
+    .hizmet{grid-template-columns:1fr}
+    .hizmet li:nth-child(5){grid-column:auto}
+    .hizmet li{padding:22px 20px}
+    .kart{grid-template-columns:1fr}
+    .kart .g{aspect-ratio:16/9}
+    .rozet{font-size:14px;padding:8px 12px;top:12px;left:12px}
+    .tip{top:12px;bottom:auto;left:auto;right:12px}
+    .yol{padding:30px 24px}
+    .yol .btn{width:100%}
+    .adres{padding:28px 22px}
+    .adres .btns .btn{flex:1 1 100%}
+    footer{padding-bottom:110px}
+    .mbar{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--cizgi);padding:8px 10px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(19,38,74,.08)}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;height:48px;border-radius:12px;font-size:13px;font-weight:700;padding:0 12px;text-align:center;line-height:1.15}
+    .mbar a svg{width:18px;height:18px;flex:none}
+    .mbar a.t{border:1.5px solid var(--cizgi);color:var(--lacivert)}
+    .mbar a.s{background:var(--lacivert);color:#fff}
+    .mbar a.e{background:var(--petrol);color:#fff}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek" data-tr="Bu sayfa Furkan Emlak Danışmanlığı için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Furkan Emlak Danışmanlığı.">Bu sayfa Furkan Emlak Danışmanlığı için hazırlanmış bir örnek tasarımdır.</div>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Furkan Emlak Danışmanlığı">
+      <svg class="m" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#13264a"/><path d="M9 19.5 20 10l11 9.5" fill="none" stroke="#5fb3ad" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 30V18.5h9M16 24h7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Furkan Emlak</b><small data-tr="Danışmanlığı" data-en="Real estate">Danışmanlığı</small></span>
+    </a>
+    <nav aria-label="Bölümler">
+      <a href="#hizmetler" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+      <a href="#ilanlar" data-tr="İlanlar" data-en="Listings">İlanlar</a>
+      <a href="#iletisim" data-tr="İletişim" data-en="Contact">İletişim</a>
+    </nav>
+    <div class="sag">
+      <a class="ustara" href="tel:+905354327540"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>0535 432 75 40</a>
+      <button id="dil" type="button" aria-label="Dil / Language">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <svg class="ev" viewBox="0 0 560 300" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><path d="M0 300V190l50-40 50 40v110M100 300V160h90v140M190 300V120l60-50 60 50v180M310 300V170h70v130M380 300V140l45-36 45 36v160M470 300V180h90v120"/><path d="M20 210h20v24H20zM60 210h20v24H60zM120 180h20v24h-20zM150 180h20v24h-20zM120 230h20v24h-20zM150 230h20v24h-20zM215 140h24v30h-24zM261 140h24v30h-24zM215 200h24v30h-24zM261 200h24v30h-24zM235 260h30v40h-30zM330 190h30v24h-30zM330 240h30v24h-30zM400 160h18v26h-18zM432 160h18v26h-18zM400 210h18v26h-18zM432 210h18v26h-18zM490 200h20v24h-20zM525 200h20v24h-20z"/></svg>
+    <div class="kap">
+      <div>
+        <p class="ust" data-tr="Koca Mustafapaşa · Silivrikapı · Fatih" data-en="Koca Mustafapaşa · Silivrikapı · Fatih">Koca Mustafapaşa · Silivrikapı · Fatih</p>
+        <h1 data-tr="Fatih'te ev alırken, satarken, kiralarken <span>yanınızdayız.</span>" data-en="Buying, selling or renting in Fatih? <span>We're here to help.</span>">Fatih'te ev alırken, satarken, kiralarken <span>yanınızdayız.</span></h1>
+        <p class="lead" data-tr="Meşeli Mescit Sokak'taki ofisimizde satılık ve kiralık konutlar, değerleme ve tapu süreçleri için danışmanlık veriyoruz." data-en="From our office on Meşeli Mescit Street, we advise on homes for sale and rent, valuations and title-deed procedures.">Meşeli Mescit Sokak'taki ofisimizde satılık ve kiralık konutlar, değerleme ve tapu süreçleri için danışmanlık veriyoruz.</p>
+        <div class="ikili">
+          <a class="btn b" href="https://wa.me/905354327540?text=Merhaba%2C%20evimi%20satmak%20%2F%20kiralamak%20istiyorum.%20G%C3%B6r%C3%BC%C5%9Febilir%20miyiz%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Evimi satmak / kiralamak istiyorum" data-en="I want to sell / rent out my home">Evimi satmak / kiralamak istiyorum</span></a>
+          <a class="btn p" href="https://wa.me/905354327540?text=Merhaba%2C%20Fatih%20%C3%A7evresinde%20ev%20ar%C4%B1yorum.%20Bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Ev arıyorum" data-en="I'm looking for a home">Ev arıyorum</span></a>
+        </div>
+        <p class="ara-satir"><span data-tr="Ya da hemen arayın:" data-en="Or call us now:">Ya da hemen arayın:</span> <a href="tel:+905354327540">0535 432 75 40</a></p>
+      </div>
+      <div class="guven">
+        <div class="bas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3Z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 14c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2V7.4H3.1a10 10 0 0 0 0 9.2L6.4 14Z"/><path fill="#EA4335" d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.4L6.4 10C7.2 7.7 9.4 6 12 6Z"/></svg><span data-tr="Google yorumları" data-en="Google reviews">Google yorumları</span></div>
+        <div class="buyuk"><b>260</b><span data-tr="yorum" data-en="reviews">yorum</span></div>
+        <p class="k" data-tr="Bir emlak ofisi için az görülen bir sayı: müşterilerin deneyimlerini kendi sözleriyle Google'da okuyabilirsiniz." data-en="A rare number for a real estate office: read clients' experiences in their own words on Google.">Bir emlak ofisi için az görülen bir sayı: müşterilerin deneyimlerini kendi sözleriyle Google'da okuyabilirsiniz.</p>
+        <div class="yildiz" aria-label="4.5 / 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5b301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5b301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5b301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f5b301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="yy"><stop offset="50%" stop-color="#f5b301"/><stop offset="50%" stop-color="#dfe4ec"/></linearGradient></defs><path fill="url(#yy)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3l-5.9 3.2 1.3-6.5L2.5 9.4l6.6-.8Z"/></svg><em>4.5</em></div>
+        <hr>
+        <a class="y" href="https://maps.google.com/?cid=3838124499985085756" target="_blank" rel="noopener" data-tr="Google'da 4.5 puan · 260 yorum →" data-en="4.5 on Google · 260 reviews →">Google'da 4.5 puan · 260 yorum →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="serit">
+    <div class="kap">
+      <div class="o"><b>4.5 / 5</b><span data-tr="Google puanı" data-en="Google rating">Google puanı</span></div>
+      <div class="o"><b>260</b><span data-tr="Google yorumu" data-en="Google reviews">Google yorumu</span></div>
+      <div class="o"><b data-tr="Haftanın 7 günü" data-en="7 days a week">Haftanın 7 günü</b><span data-tr="Pazar 12:00'den itibaren" data-en="Sundays from 12:00">Pazar 12:00'den itibaren</span></div>
+      <div class="o"><b>Silivrikapı</b><span data-tr="Meşeli Mescit Sk. No:37/B" data-en="Meşeli Mescit St. No:37/B">Meşeli Mescit Sk. No:37/B</span></div>
+    </div>
+  </div>
+
+  <section class="blok" id="hizmetler">
+    <div class="kap">
+      <div class="baslik">
+        <div>
+          <p class="ust" data-tr="Hizmetler" data-en="Services">Hizmetler</p>
+          <h2 data-tr="Ev işiniz, baştan sona." data-en="Your property matters, start to finish.">Ev işiniz, baştan sona.</h2>
+        </div>
+        <span class="not"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/></svg><span data-tr="Örnek hizmet listesi — sizinle güncellenecek" data-en="Sample list — to be updated with you">Örnek hizmet listesi — sizinle güncellenecek</span></span>
+      </div>
+      <ul class="hizmet">
+        <li><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div><b data-tr="Satılık konut" data-en="Homes for sale">Satılık konut</b><span data-tr="Evinizi satmak ya da ev almak için bölgeyi bilen bir danışman." data-en="An adviser who knows the area, whether you're buying or selling.">Evinizi satmak ya da ev almak için bölgeyi bilen bir danışman.</span></li>
+        <li><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg></div><b data-tr="Kiralık konut" data-en="Homes for rent">Kiralık konut</b><span data-tr="İhtiyacınıza ve bütçenize uygun kiralık daire arayışında destek." data-en="Help finding a rental that fits your needs and budget.">İhtiyacınıza ve bütçenize uygun kiralık daire arayışında destek.</span></li>
+        <li><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 16v-4M10 16V8M14 16v-6M18 16V5"/></svg></div><b data-tr="Değerleme ve fiyat danışmanlığı" data-en="Valuation &amp; pricing advice">Değerleme ve fiyat danışmanlığı</b><span data-tr="Evinizin bölgedeki benzerlerine göre makul fiyatını birlikte belirleyelim." data-en="Let's set a sensible price based on similar homes nearby.">Evinizin bölgedeki benzerlerine göre makul fiyatını birlikte belirleyelim.</span></li>
+        <li><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 11l2 2 4-4"/></svg></div><b data-tr="Ev sahibi için kiracı bulma" data-en="Tenant finding for landlords">Ev sahibi için kiracı bulma</b><span data-tr="Dairenizi tanıtıyor, gelen talepleri sizin adınıza karşılıyoruz." data-en="We present your flat and handle enquiries on your behalf.">Dairenizi tanıtıyor, gelen talepleri sizin adınıza karşılıyoruz.</span></li>
+        <li><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div><b data-tr="Tapu süreci desteği" data-en="Title-deed process support">Tapu süreci desteği</b><span data-tr="Evrak hazırlığından tapu randevusuna kadar süreci adım adım takip ediyoruz." data-en="We follow the process step by step, from paperwork to the deed office appointment.">Evrak hazırlığından tapu randevusuna kadar süreci adım adım takip ediyoruz.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blok ilanlar" id="ilanlar">
+    <div class="kap">
+      <div class="baslik">
+        <div>
+          <p class="ust" data-tr="Portföy" data-en="Portfolio">Portföy</p>
+          <h2 data-tr="Örnek ilanlar" data-en="Sample listings">Örnek ilanlar</h2>
+          <p class="a" data-tr="Bu kartlar yalnızca görünümü göstermek içindir; güncel ilanlarınız buraya eklenecek." data-en="These cards only show the layout; your current listings will be added here.">Bu kartlar yalnızca görünümü göstermek içindir; güncel ilanlarınız buraya eklenecek.</p>
+        </div>
+      </div>
+      <div class="kartlar">
+        <article class="kart"><div class="g"><svg class="bina" viewBox="0 0 160 160" fill="none" stroke="#13264a" stroke-width="1.6" aria-hidden="true"><path d="M30 160V40h100v120"/><path d="M24 40h112"/><rect x="45" y="55" width="18" height="18"/><rect x="71" y="55" width="18" height="18"/><rect x="97" y="55" width="18" height="18"/><rect x="45" y="85" width="18" height="18"/><rect x="71" y="85" width="18" height="18"/><rect x="97" y="85" width="18" height="18"/><rect x="45" y="115" width="18" height="18"/><rect x="71" y="115" width="18" height="18"/><rect x="97" y="115" width="18" height="18"/><path d="M70 160v-20h20v20"/></svg><span class="rozet" data-tr="ÖRNEK İLAN" data-en="SAMPLE LISTING">ÖRNEK İLAN</span><span class="tip" data-tr="Satılık" data-en="For sale">Satılık</span></div><div class="d"><b data-tr="2+1 · Fatih" data-en="2+1 · Fatih">2+1 · Fatih</b><p class="gel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-tr="İlanlarınız buraya gelecek" data-en="Your listings will go here">İlanlarınız buraya gelecek</span></p></div></article>
+        <article class="kart"><div class="g"><svg class="bina" viewBox="0 0 160 160" fill="none" stroke="#13264a" stroke-width="1.6" aria-hidden="true"><path d="M30 160V70L80 30l50 40v90"/><path d="M22 76 80 28l58 48"/><rect x="50" y="85" width="20" height="24"/><rect x="90" y="85" width="20" height="24"/><path d="M45 125h30M85 125h30"/><path d="M68 160v-28h24v28"/><circle cx="80" cy="58" r="7"/></svg><span class="rozet" data-tr="ÖRNEK İLAN" data-en="SAMPLE LISTING">ÖRNEK İLAN</span><span class="tip" data-tr="Kiralık" data-en="For rent">Kiralık</span></div><div class="d"><b data-tr="3+1 · Koca Mustafapaşa" data-en="3+1 · Koca Mustafapaşa">3+1 · Koca Mustafapaşa</b><p class="gel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-tr="İlanlarınız buraya gelecek" data-en="Your listings will go here">İlanlarınız buraya gelecek</span></p></div></article>
+        <article class="kart"><div class="g"><svg class="bina" viewBox="0 0 160 160" fill="none" stroke="#13264a" stroke-width="1.6" aria-hidden="true"><path d="M20 160V60h55v100M75 160V35h65v125"/><rect x="32" y="75" width="14" height="16"/><rect x="52" y="75" width="14" height="16"/><rect x="32" y="105" width="14" height="16"/><rect x="52" y="105" width="14" height="16"/><rect x="88" y="50" width="16" height="16"/><rect x="116" y="50" width="16" height="16"/><rect x="88" y="78" width="16" height="16"/><rect x="116" y="78" width="16" height="16"/><rect x="88" y="106" width="16" height="16"/><rect x="116" y="106" width="16" height="16"/><path d="M100 160v-24h16v24"/></svg><span class="rozet" data-tr="ÖRNEK İLAN" data-en="SAMPLE LISTING">ÖRNEK İLAN</span><span class="tip" data-tr="Satılık" data-en="For sale">Satılık</span></div><div class="d"><b data-tr="1+1 · Silivrikapı" data-en="1+1 · Silivrikapı">1+1 · Silivrikapı</b><p class="gel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-tr="İlanlarınız buraya gelecek" data-en="Your listings will go here">İlanlarınız buraya gelecek</span></p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok">
+    <div class="kap">
+      <div class="yollar">
+        <div class="yol sat">
+          <p class="ust" style="color:var(--petrol-acik)" data-tr="Ev sahipleri için" data-en="For owners">Ev sahipleri için</p>
+          <h3 data-tr="Evinizi satmak ya da kiraya vermek mi istiyorsunuz?" data-en="Want to sell or rent out your home?">Evinizi satmak ya da kiraya vermek mi istiyorsunuz?</h3>
+          <p data-tr="Evinizin konumunu ve özelliklerini yazın, size dönüş yapalım." data-en="Tell us the location and details of your home, and we'll get back to you.">Evinizin konumunu ve özelliklerini yazın, size dönüş yapalım.</p>
+          <a class="btn b" href="https://wa.me/905354327540?text=Merhaba%2C%20evimi%20satmak%20%2F%20kiralamak%20istiyorum.%20G%C3%B6r%C3%BC%C5%9Febilir%20miyiz%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Evimi satmak / kiralamak istiyorum" data-en="I want to sell / rent out my home">Evimi satmak / kiralamak istiyorum</span></a>
+        </div>
+        <div class="yol ara">
+          <p class="ust" data-tr="Ev arayanlar için" data-en="For home seekers">Ev arayanlar için</p>
+          <h3 data-tr="Fatih çevresinde ev mi arıyorsunuz?" data-en="Looking for a home around Fatih?">Fatih çevresinde ev mi arıyorsunuz?</h3>
+          <p data-tr="Kaç oda, hangi semt, satılık mı kiralık mı? Yazın, uygun seçenekleri paylaşalım." data-en="How many rooms, which neighbourhood, buy or rent? Write to us and we'll share suitable options.">Kaç oda, hangi semt, satılık mı kiralık mı? Yazın, uygun seçenekleri paylaşalım.</p>
+          <a class="btn p" href="https://wa.me/905354327540?text=Merhaba%2C%20Fatih%20%C3%A7evresinde%20ev%20ar%C4%B1yorum.%20Bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Ev arıyorum" data-en="I'm looking for a home">Ev arıyorum</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok ziyaret" id="iletisim">
+    <div class="kap">
+      <div class="iki">
+        <div>
+          <p class="ust" data-tr="Bölge" data-en="Area">Bölge</p>
+          <h2 data-tr="Çalıştığımız bölge" data-en="Where we work">Çalıştığımız bölge</h2>
+          <div class="bolge"><span>Koca Mustafapaşa</span><span>Silivrikapı</span><span data-tr="Fatih çevresi" data-en="Around Fatih">Fatih çevresi</span></div>
+          <span class="durum" id="durum"><span>Şu an açık</span></span>
+          <table><tbody id="saatler"></tbody></table>
+        </div>
+        <div class="adres">
+          <div class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+          <p class="ust" style="color:var(--petrol-acik)" data-tr="Ofis adresi" data-en="Office address">Ofis adresi</p>
+          <h3>Meşeli Mescit Sk. No:37/B</h3>
+          <p>Koca Mustafapaşa, Silivrikapı Mh.,<br>Meşeli Mescit Sk. No:37/B<br>34098 Fatih / İstanbul</p>
+          <a class="tel" href="tel:+905354327540">0535 432 75 40</a>
+          <div class="btns">
+            <a class="btn b" href="https://maps.google.com/?cid=3838124499985085756" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+            <a class="btn c" href="tel:+905354327540"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span><b>Furkan Emlak Danışmanlığı</b> · Meşeli Mescit Sk. No:37/B, Silivrikapı, 34098 Fatih / İstanbul</span>
+    <span data-tr="Bu sayfa Furkan Emlak Danışmanlığı için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Furkan Emlak Danışmanlığı.">Bu sayfa Furkan Emlak Danışmanlığı için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a class="t" href="tel:+905354327540" aria-label="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></a>
+  <a class="s" href="https://wa.me/905354327540?text=Merhaba%2C%20evimi%20satmak%20%2F%20kiralamak%20istiyorum.%20G%C3%B6r%C3%BC%C5%9Febilir%20miyiz%3F" target="_blank" rel="noopener"><span data-tr="Satmak / kiralamak" data-en="Sell / rent out">Satmak / kiralamak</span></a>
+  <a class="e" href="https://wa.me/905354327540?text=Merhaba%2C%20Fatih%20%C3%A7evresinde%20ev%20ar%C4%B1yorum.%20Bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener"><span data-tr="Ev arıyorum" data-en="Find a home">Ev arıyorum</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi": "09:00–19:00", "Salı": "09:00–19:00", "Çarşamba": "09:00–19:00", "Perşembe": "09:00–19:00", "Cuma": "09:00–19:00", "Cumartesi": "09:00–19:00", "Pazar": "12:00–19:00"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+
+  function aralik(gun) {
+    const s = SAATLER[TR[gun]];
+    if (!s || s === "Kapalı") return null;
+    const [a, b] = s.split("–").map(t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; });
+    return [a, b <= a ? b + 1440 : b];
+  }
+
+  function saatleriCiz() {
+    const simdi = new Date(new Date().toLocaleString("en-US", {timeZone: "Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours() * 60 + simdi.getMinutes();
+    const yazi = g => { const s = SAATLER[TR[g]]; return s === "Kapalı" ? (dil === "tr" ? "Kapalı" : "Closed") : s.replace("–", " – "); };
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g =>
+      `<tr class="${g === bugun ? "bugun" : ""}"><td>${(dil === "tr" ? TR : EN)[g]}</td><td>${yazi(g)}</td></tr>`
+    ).join("");
+    const bu = aralik(bugun);
+    const acik = bu && dk >= bu[0] && dk < bu[1];
+    const d = document.getElementById("durum");
+    d.classList.toggle("kapali", !acik);
+    d.querySelector("span").textContent = acik
+      ? (dil === "tr" ? "Şu an açık" : "Open now")
+      : (dil === "tr" ? "Şu an kapalı" : "Closed now");
+  }
+
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+</script>
+</body>
+</html>

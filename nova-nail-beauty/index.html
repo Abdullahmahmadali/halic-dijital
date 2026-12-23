@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nova Nail Beauty · Balat, Fatih</title>
+<meta name="description" content="Nova Nail Beauty: tırnak ve güzellik salonu. Mismarcı Sokak No:35, 1. kat, Balat. Google'da 4.4 puan.">
+<meta name="theme-color" content="#fbf7f2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400;1,6..96,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sut:#fbf7f2; --sut2:#f5eee6; --beyaz:#fffdfb;
+    --nude:#e9c9bd; --nude2:#f4e1d9; --gul:#c08474; --gul-koyu:#9c5e50;
+    --sampanya:#d9bf8c; --sampanya2:#efe2c6;
+    --yazi:#3a2c28; --yazi2:#7a6660; --cizgi:#ead9cf;
+    --wa:#1f8f5f;
+    --serif:"Bodoni Moda",Didot,"Times New Roman",serif;
+    --sans:"Outfit",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--sut);color:var(--yazi);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--gul);outline-offset:3px;border-radius:6px}
+  .w{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  .not{background:var(--sut2);text-align:center;font-size:12.5px;letter-spacing:.02em;color:var(--yazi2);padding:7px 16px;border-bottom:1px solid var(--cizgi)}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(251,247,242,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--cizgi)}
+  header .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:26px;font-style:italic;letter-spacing:.01em;line-height:1}
+  .logo small{display:block;font-family:var(--sans);font-style:normal;font-size:9.5px;letter-spacing:.38em;text-transform:uppercase;color:var(--yazi2);margin-top:4px}
+  .logo svg{width:22px;height:22px;flex:none}
+  nav{display:flex;gap:28px;font-size:14px;font-weight:400}
+  nav a:hover{color:var(--gul-koyu)}
+  #dil{background:none;border:1px solid var(--cizgi);border-radius:30px;padding:7px 14px;font-size:12.5px;font-weight:500;letter-spacing:.08em;color:var(--yazi)}
+  #dil:hover{border-color:var(--gul)}
+
+  .parilti{fill:var(--sampanya)}
+  @keyframes pir{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
+  .pir{transform-box:fill-box;transform-origin:center;animation:pir 3.2s ease-in-out infinite}
+  .pir.b{animation-delay:1.1s}.pir.c{animation-delay:2.2s}
+  @media (prefers-reduced-motion:reduce){.pir{animation:none}}
+
+  /* hero */
+  .hero{padding:56px 0 40px;position:relative}
+  .hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .ust{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gul-koyu);font-weight:500;margin:0 0 18px}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:-.01em}
+  h1{font-size:clamp(40px,6.4vw,74px);line-height:1.02}
+  h1 em{font-style:italic;color:var(--gul-koyu);font-weight:400}
+  .lead{font-size:17px;color:var(--yazi2);max-width:440px;margin:22px 0 30px}
+  .eylem{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:40px;padding:15px 24px;font-size:15px;font-weight:500;transition:transform .15s,background .2s}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn:active{transform:scale(.97)}
+  .btn.wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px -8px rgba(31,143,95,.7)}
+  .btn.wa:hover{background:#18784f}
+  .btn.cizgi{border:1px solid var(--yazi);color:var(--yazi)}
+  .btn.cizgi:hover{background:var(--yazi);color:var(--sut)}
+  .puan{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:9px 16px 9px 12px;background:var(--beyaz);border:1px solid var(--cizgi);border-radius:40px;font-size:14px}
+  .puan .yildiz{display:flex;gap:2px}
+  .puan .yildiz svg{width:14px;height:14px}
+  .puan b{font-weight:600}
+
+  .sise{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:1}
+  .sise .halka{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--beyaz),var(--nude2) 60%,var(--nude) 100%)}
+  .sise svg{position:relative;width:100%;height:100%}
+
+  /* oje damlaları ayraç */
+  .damla{display:flex;justify-content:center;align-items:center;gap:10px;padding:18px 0}
+  .damla i{width:14px;height:14px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;box-shadow:inset -2px -3px 0 rgba(0,0,0,.08),inset 2px 2px 0 rgba(255,255,255,.45)}
+  .damla i:nth-child(odd){width:10px;height:10px}
+  .damla .cz{flex:1;max-width:160px;height:1px;background:var(--cizgi)}
+
+  section{padding:64px 0}
+  .bas{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 24px;margin-bottom:36px}
+  h2{font-size:clamp(32px,4.6vw,48px);line-height:1.08}
+  h2 em{font-style:italic;font-weight:400;color:var(--gul-koyu)}
+  .etiket{display:inline-block;font-size:12px;letter-spacing:.06em;color:var(--gul-koyu);background:var(--nude2);border:1px dashed var(--gul);border-radius:30px;padding:5px 12px}
+
+  /* hizmetler */
+  .liste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;border-top:1px solid var(--cizgi)}
+  .liste li{display:flex;gap:18px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--cizgi)}
+  .liste .no{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--yazi2);width:22px;flex:none;padding-top:4px}
+  .liste .ren{width:12px;height:12px;border-radius:50%;flex:none;margin-top:10px}
+  .liste h3{font-size:22px;line-height:1.25}
+  .liste p{margin:4px 0 0;font-size:14.5px;color:var(--yazi2)}
+
+  /* kartela */
+  .kartela{background:var(--beyaz);border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+  .kartela .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+  .tirnak{display:flex;justify-content:center}
+  .tirnak svg{width:min(100%,300px);height:auto}
+  .tirnak #ojeYuz{transition:fill .35s}
+  .renkler{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 14px}
+  .renkler button{width:44px;height:44px;border-radius:50%;border:3px solid var(--beyaz);box-shadow:0 0 0 1px var(--cizgi);padding:0;transition:transform .15s,box-shadow .15s}
+  .renkler button[aria-pressed="true"]{box-shadow:0 0 0 2px var(--yazi);transform:scale(1.06)}
+  .renkAd{font-family:var(--serif);font-style:italic;font-size:20px;min-height:30px}
+  .kucuk{font-size:13px;color:var(--yazi2)}
+
+  /* galeri */
+  .galeri{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:200px 200px;gap:14px}
+  .kutu{position:relative;border-radius:18px;overflow:hidden;background:var(--sut2);border:1px solid var(--cizgi);display:flex;align-items:flex-end;padding:14px}
+  .kutu:first-child{grid-row:span 2;background:linear-gradient(160deg,var(--nude2),var(--sampanya2))}
+  .kutu:nth-child(2){background:linear-gradient(200deg,var(--sut2),var(--nude2))}
+  .kutu:nth-child(4){background:linear-gradient(140deg,var(--sampanya2),var(--sut2))}
+  .kutu svg{position:absolute;right:14px;top:14px;width:34px;height:34px;opacity:.75}
+  .kutu span{font-size:12px;letter-spacing:.04em;background:rgba(255,253,251,.85);border-radius:20px;padding:5px 11px;color:var(--yazi2)}
+
+  /* konum */
+  .konum .w{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+  .adres{position:relative;background:var(--beyaz);border:1px solid var(--cizgi);border-radius:24px;padding:34px;overflow:hidden}
+  .adres::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:var(--nude2)}
+  .adres>*{position:relative;z-index:1}
+  .sokak{font-family:var(--serif);font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:8px 0 6px}
+  .kat{display:flex;align-items:center;gap:14px;margin:22px 0;padding:16px 18px;background:var(--sampanya2);border-radius:16px}
+  .kat .rakam{font-family:var(--serif);font-size:40px;line-height:1;font-weight:500;color:var(--gul-koyu);flex:none}
+  .kat b{display:block;font-weight:600;font-size:16px}
+  .kat span{font-size:14px;color:var(--yazi2)}
+  .adim{list-style:none;padding:0;margin:0 0 26px;font-size:14.5px;color:var(--yazi2)}
+  .adim li{display:flex;gap:10px;padding:4px 0}
+  .adim li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gul);margin-top:9px;flex:none}
+  .saat{background:var(--yazi);color:var(--sut);border-radius:24px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+  .saat h3{font-size:28px}
+  .saat p{margin:10px 0 0;color:#d8c9c2;font-size:15px}
+  .saat .btn.wa{align-self:flex-start}
+
+  footer{padding:40px 0 48px;border-top:1px solid var(--cizgi);font-size:13px;color:var(--yazi2)}
+  footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+  .yapis{display:none}
+
+  @media (max-width:860px){
+    nav{display:none}
+    .hero{padding:32px 0 16px}
+    .hero .w,.kartela .w,.konum .w{grid-template-columns:1fr}
+    .sise{width:min(78%,300px);order:-1;margin-bottom:-8px}
+    .liste{grid-template-columns:1fr}
+    .tirnak svg{width:190px}
+    .galeri{grid-template-columns:1fr 1fr;grid-template-rows:180px 130px 130px}
+    .kutu:first-child{grid-column:span 2;grid-row:auto}
+    section{padding:48px 0}
+  }
+  @media (max-width:560px){
+    .w{padding:0 18px}
+    .eylem .btn{flex:1 1 100%}
+    .adres,.saat{padding:26px 22px}
+    footer{padding-bottom:96px}
+    .yapis{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}
+    .yapis a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:40px;padding:14px;font-size:15px;font-weight:500;box-shadow:0 8px 24px -10px rgba(58,44,40,.5)}
+    .yapis svg{width:18px;height:18px}
+    .yapis .wa{background:var(--wa);color:#fff}
+    .yapis .ara{flex:0 0 54px;background:var(--beyaz);border:1px solid var(--cizgi)}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-yildiz" viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0Z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-yol" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z M12 12.2a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2Z"/></symbol>
+    <symbol id="i-foto" viewBox="0 0 24 24"><path fill="none" stroke="#9c5e50" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z M12 16.5a3.6 3.6 0 1 0 0-7.2 3.6 3.6 0 0 0 0 7.2Z"/></symbol>
+  </defs>
+</svg>
+
+<div class="not"><span data-tr="Bu sayfa Nova Nail Beauty için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Nova Nail Beauty.">Bu sayfa Nova Nail Beauty için hazırlanmış bir örnek tasarımdır.</span></div>
+
+<header>
+  <div class="w">
+    <a class="logo" href="#">
+      <svg class="parilti" aria-hidden="true"><use href="#i-yildiz"/></svg>
+      <span>Nova<small>Nail · Beauty</small></span>
+    </a>
+    <nav>
+      <a href="#hizmetler" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+      <a href="#renkler" data-tr="Renkler" data-en="Colours">Renkler</a>
+      <a href="#konum" data-tr="Nasıl bulunur?" data-en="Find us">Nasıl bulunur?</a>
+    </nav>
+    <button id="dil" type="button" aria-label="Language / Dil">EN</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="w">
+    <div>
+      <p class="ust" data-tr="Tırnak &amp; güzellik · Balat" data-en="Nails &amp; beauty · Balat">Tırnak &amp; güzellik · Balat</p>
+      <h1 data-tr="Ellerinize <em>yeni bir</em> ışıltı." data-en="A <em>new</em> glow for your hands.">Ellerinize <em>yeni bir</em> ışıltı.</h1>
+      <p class="lead" data-tr="Manikürden kalıcı ojeye, protez tırnaktan nail art’a. Randevunuzu WhatsApp’tan bir mesajla alın, size uygun saati birlikte ayarlayalım." data-en="From manicure to gel polish, nail extensions to nail art. Book with a single WhatsApp message and we’ll find a time that suits you.">Manikürden kalıcı ojeye, protez tırnaktan nail art’a. Randevunuzu WhatsApp’tan bir mesajla alın, size uygun saati birlikte ayarlayalım.</p>
+      <div class="eylem">
+        <a class="btn wa" href="https://wa.me/905431585053?text=Merhaba%2C%20Nova%20Nail%20Beauty%27den%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-tr="WhatsApp’tan randevu al" data-en="Book on WhatsApp">WhatsApp’tan randevu al</span></a>
+        <a class="btn cizgi" href="tel:+905431585053"><svg aria-hidden="true"><use href="#i-tel"/></svg><span data-tr="Ara: 0543 158 50 53" data-en="Call: +90 543 158 50 53">Ara: 0543 158 50 53</span></a>
+      </div>
+      <div class="puan">
+        <span class="yildiz" aria-hidden="true">
+          <svg class="parilti"><use href="#i-yildiz"/></svg><svg class="parilti"><use href="#i-yildiz"/></svg><svg class="parilti"><use href="#i-yildiz"/></svg><svg class="parilti"><use href="#i-yildiz"/></svg>
+        </span>
+        <span data-tr="Google’da <b>4.4</b> puan · 55 yorum" data-en="<b>4.4</b> on Google · 55 reviews">Google’da <b>4.4</b> puan · 55 yorum</span>
+      </div>
+    </div>
+
+    <div class="sise" aria-hidden="true">
+      <div class="halka"></div>
+      <svg viewBox="0 0 300 300">
+        <defs>
+          <linearGradient id="cam" x1="0" x2="1"><stop offset="0" stop-color="#d79a8a"/><stop offset=".55" stop-color="#c08474"/><stop offset="1" stop-color="#9c5e50"/></linearGradient>
+          <linearGradient id="kapak" x1="0" x2="1"><stop offset="0" stop-color="#efe2c6"/><stop offset=".5" stop-color="#d9bf8c"/><stop offset="1" stop-color="#b89a62"/></linearGradient>
+        </defs>
+        <rect x="128" y="62" width="44" height="74" rx="6" fill="url(#kapak)"/>
+        <rect x="120" y="128" width="60" height="14" rx="4" fill="#b89a62"/>
+        <path d="M96 150c0-6 5-10 11-10h86c6 0 11 4 11 10v80c0 14-11 24-24 24h-60c-13 0-24-10-24-24Z" fill="url(#cam)"/>
+        <path d="M108 158c0-3 2-5 5-5h10v90h-4c-6 0-11-5-11-11Z" fill="#fff" opacity=".28"/>
+        <text x="150" y="206" text-anchor="middle" font-family="Bodoni Moda,serif" font-style="italic" font-size="22" fill="#fffdfb">Nova</text>
+        <g class="parilti">
+          <use href="#i-yildiz" class="pir" x="214" y="72" width="30" height="30"/>
+          <use href="#i-yildiz" class="pir b" x="60" y="118" width="20" height="20"/>
+          <use href="#i-yildiz" class="pir c" x="222" y="212" width="16" height="16"/>
+          <use href="#i-yildiz" class="pir b" x="84" y="232" width="12" height="12"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="damla w" aria-hidden="true"><span class="cz"></span><i style="background:#f2d6cc"></i><i style="background:#c08474"></i><i style="background:#8e2f3b"></i><i style="background:#d9bf8c"></i><i style="background:#e8a8a2"></i><i style="background:#5b3a4a"></i><i style="background:#efe2c6"></i><span class="cz"></span></div>
+
+<section id="hizmetler">
+  <div class="w">
+    <div class="bas">
+      <h2 data-tr="Hizmetler<em>imiz</em>" data-en="Our <em>services</em>">Hizmetler<em>imiz</em></h2>
+      <span class="etiket" data-tr="Örnek liste — sizinle güncellenecek" data-en="Sample list — to be updated with you">Örnek liste — sizinle güncellenecek</span>
+    </div>
+    <ul class="liste">
+      <li><span class="no">01</span><span class="ren" style="background:#f2d6cc"></span><div><h3 data-tr="Manikür" data-en="Manicure">Manikür</h3><p data-tr="Tırnak bakımı, şekillendirme ve el bakımı." data-en="Nail care, shaping and hand care.">Tırnak bakımı, şekillendirme ve el bakımı.</p></div></li>
+      <li><span class="no">02</span><span class="ren" style="background:#e8a8a2"></span><div><h3 data-tr="Pedikür" data-en="Pedicure">Pedikür</h3><p data-tr="Ayak ve tırnak bakımı, rahat bir mola." data-en="Foot and nail care, a relaxing break.">Ayak ve tırnak bakımı, rahat bir mola.</p></div></li>
+      <li><span class="no">03</span><span class="ren" style="background:#8e2f3b"></span><div><h3 data-tr="Kalıcı oje" data-en="Gel polish">Kalıcı oje</h3><p data-tr="Düz renkler ya da istediğiniz tonda uygulama." data-en="Solid colours or the shade you choose.">Düz renkler ya da istediğiniz tonda uygulama.</p></div></li>
+      <li><span class="no">04</span><span class="ren" style="background:#d9bf8c"></span><div><h3 data-tr="Protez tırnak" data-en="Nail extensions">Protez tırnak</h3><p data-tr="Uzunluk ve form, isteğinize göre." data-en="Length and shape, as you wish.">Uzunluk ve form, isteğinize göre.</p></div></li>
+      <li><span class="no">05</span><span class="ren" style="background:#c08474"></span><div><h3 data-tr="Nail art" data-en="Nail art">Nail art</h3><p data-tr="Desen, taş ve süsleme; aklınızdakini getirin." data-en="Designs, stones and details; bring your idea.">Desen, taş ve süsleme; aklınızdakini getirin.</p></div></li>
+      <li><span class="no">06</span><span class="ren" style="background:#5b3a4a"></span><div><h3 data-tr="Kaş &amp; kirpik" data-en="Brows &amp; lashes">Kaş &amp; kirpik</h3><p data-tr="Kaş şekillendirme ve kirpik uygulamaları." data-en="Brow shaping and lash treatments.">Kaş şekillendirme ve kirpik uygulamaları.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="renkler" class="kartela">
+  <div class="w">
+    <div class="tirnak" aria-hidden="true">
+      <svg viewBox="0 0 240 300">
+        <path d="M70 300V150c0-38 22-68 50-68s50 30 50 68v150Z" fill="#f4e1d9"/>
+        <path d="M80 170c0-40 18-70 40-70s40 30 40 70v24c0 10-8 16-18 16H98c-10 0-18-6-18-16Z" fill="#fbf7f2"/>
+        <path id="ojeYuz" d="M86 168c0-35 15-60 34-60s34 25 34 60v20c0 8-6 13-14 13h-40c-8 0-14-5-14-13Z" fill="#c08474"/>
+        <path d="M100 130c4-10 9-16 14-18-3 8-5 20-5 34-5-2-9-8-9-16Z" fill="#fff" opacity=".45"/>
+        <g class="parilti">
+          <use href="#i-yildiz" class="pir" x="168" y="86" width="26" height="26"/>
+          <use href="#i-yildiz" class="pir c" x="44" y="128" width="16" height="16"/>
+          <use href="#i-yildiz" class="pir b" x="176" y="164" width="12" height="12"/>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <h2 data-tr="Bugün hangi <em>renk</em>?" data-en="Which <em>colour</em> today?">Bugün hangi <em>renk</em>?</h2>
+      <p class="lead" style="margin-bottom:0" data-tr="Bir renge dokunun, tırnakta nasıl durduğunu görün. Asıl renk kartelası salonda sizi bekliyor." data-en="Tap a colour to see it on the nail. The full colour chart is waiting for you at the salon.">Bir renge dokunun, tırnakta nasıl durduğunu görün. Asıl renk kartelası salonda sizi bekliyor.</p>
+      <div class="renkler" id="renkSec">
+        <button type="button" style="background:#f2d6cc" data-renk="#f2d6cc" data-ad-tr="Süt pembesi" data-ad-en="Milky pink" aria-label="Süt pembesi"></button>
+        <button type="button" style="background:#c08474" data-renk="#c08474" data-ad-tr="Nude gül" data-ad-en="Nude rose" aria-label="Nude gül" aria-pressed="true"></button>
+        <button type="button" style="background:#e8a8a2" data-renk="#e8a8a2" data-ad-tr="Mercan" data-ad-en="Coral" aria-label="Mercan"></button>
+        <button type="button" style="background:#8e2f3b" data-renk="#8e2f3b" data-ad-tr="Bordo" data-ad-en="Burgundy" aria-label="Bordo"></button>
+        <button type="button" style="background:#d9bf8c" data-renk="#d9bf8c" data-ad-tr="Şampanya" data-ad-en="Champagne" aria-label="Şampanya"></button>
+        <button type="button" style="background:#5b3a4a" data-renk="#5b3a4a" data-ad-tr="Mürdüm" data-ad-en="Plum" aria-label="Mürdüm"></button>
+      </div>
+      <div class="renkAd" id="renkAd">Nude gül</div>
+      <p class="kucuk" data-tr="Örnek renkler — sizin kartelanızla güncellenecek" data-en="Sample colours — to be updated with your own chart">Örnek renkler — sizin kartelanızla güncellenecek</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeri">
+  <div class="w">
+    <div class="bas">
+      <h2 data-tr="Salondan <em>kareler</em>" data-en="From the <em>salon</em>">Salondan <em>kareler</em></h2>
+    </div>
+    <div class="galeri">
+      <div class="kutu"><svg aria-hidden="true"><use href="#i-foto"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      <div class="kutu"><svg aria-hidden="true"><use href="#i-foto"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      <div class="kutu"><svg aria-hidden="true"><use href="#i-foto"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      <div class="kutu"><svg aria-hidden="true"><use href="#i-foto"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+      <div class="kutu"><svg aria-hidden="true"><use href="#i-foto"/></svg><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="damla w" aria-hidden="true"><span class="cz"></span><i style="background:#efe2c6"></i><i style="background:#5b3a4a"></i><i style="background:#e8a8a2"></i><i style="background:#d9bf8c"></i><i style="background:#8e2f3b"></i><i style="background:#c08474"></i><i style="background:#f2d6cc"></i><span class="cz"></span></div>
+
+<section id="konum" class="konum">
+  <div class="w">
+    <div class="adres">
+      <p class="ust" style="margin:0" data-tr="Nasıl bulunur?" data-en="How to find us">Nasıl bulunur?</p>
+      <p class="sokak">Mismarcı Sk. No:35</p>
+      <p style="margin:0;color:var(--yazi2)">Balat Mh., 34087 Fatih / İstanbul</p>
+      <div class="kat">
+        <span class="rakam">1.</span>
+        <div><b data-tr="kat · Daire 1" data-en="floor · Flat 1">kat · Daire 1</b><span data-tr="Salon apartmanın içinde, birinci katta." data-en="The salon is inside the apartment building, on the first floor.">Salon apartmanın içinde, birinci katta.</span></div>
+      </div>
+      <ul class="adim">
+        <li data-tr="Mismarcı Sokak’ta 35 numaralı binayı bulun." data-en="Find building No. 35 on Mismarcı Street.">Mismarcı Sokak’ta 35 numaralı binayı bulun.</li>
+        <li data-tr="Apartmandan girip 1. kata çıkın, Daire 1’in kapısını çalın." data-en="Enter the building, go up to the 1st floor and knock on Flat 1.">Apartmandan girip 1. kata çıkın, Daire 1’in kapısını çalın.</li>
+        <li data-tr="Bulamazsanız arayın, sizi yönlendirelim." data-en="If you can’t find it, call us and we’ll guide you.">Bulamazsanız arayın, sizi yönlendirelim.</li>
+      </ul>
+      <div class="eylem">
+        <a class="btn cizgi" href="https://www.google.com/maps/search/?api=1&amp;query=Nova+Nail+Beauty+Mismarc%C4%B1+Sk.+No%3A35+Balat" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-yol"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+      </div>
+    </div>
+    <div class="saat">
+      <div>
+        <h3 data-tr="Çalışma saatleri" data-en="Opening hours">Çalışma saatleri</h3>
+        <p data-tr="Çalışma saatleri sizinle teyit edilecek. Şimdilik en kolayı WhatsApp’tan yazıp uygun saati sormak." data-en="Opening hours will be confirmed with you. For now, the easiest way is to message on WhatsApp and ask for a suitable time.">Çalışma saatleri sizinle teyit edilecek. Şimdilik en kolayı WhatsApp’tan yazıp uygun saati sormak.</p>
+      </div>
+      <a class="btn wa" href="https://wa.me/905431585053?text=Merhaba%2C%20Nova%20Nail%20Beauty%27den%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-tr="Uygun saati sor" data-en="Ask for a time">Uygun saati sor</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <span>Nova Nail Beauty · Mismarcı Sk. No:35 Kat:1 D:1, Balat · <a href="tel:+905431585053">0543 158 50 53</a></span>
+    <span data-tr="Bu sayfa Nova Nail Beauty için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Nova Nail Beauty.">Bu sayfa Nova Nail Beauty için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<div class="yapis">
+  <a class="wa" href="https://wa.me/905431585053?text=Merhaba%2C%20Nova%20Nail%20Beauty%27den%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-tr="Randevu al" data-en="Book now">Randevu al</span></a>
+  <a class="ara" href="tel:+905431585053" aria-label="Ara"><svg aria-hidden="true"><use href="#i-tel"/></svg></a>
+</div>
+
+<script>
+  let dil = "tr";
+  const sec = document.getElementById("renkSec"), ad = document.getElementById("renkAd"), yuz = document.getElementById("ojeYuz");
+  function renkYaz() {
+    const b = sec.querySelector('[aria-pressed="true"]');
+    ad.textContent = b.dataset[dil === "tr" ? "adTr" : "adEn"];
+  }
+  sec.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    sec.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+    yuz.setAttribute("fill", b.dataset.renk);
+    renkYaz();
+  });
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    renkYaz();
+  });
+</script>
+</body>
+</html>

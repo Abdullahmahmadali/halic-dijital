@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Balat Life Suites · Akgül Sokağı, Balat · İstanbul</title>
+<meta name="description" content="Balat Life Suites: Balat'ta suit konaklama. Balat Mh., Akgül Sk. No:13, Fatih / İstanbul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --beyaz:#faf7f2;--krem:#f3ede3;--kum:#e8dfd1;
+    --terra:#c4643f;--terra2:#a9502f;--terra3:#f3d9cc;
+    --deniz:#6f9fae;--deniz2:#4f8091;--deniz3:#dde9ec;
+    --ant:#2e3236;--gri:#666b6f;--cizgi:rgba(46,50,54,.14);
+    --y:"Young Serif",Georgia,serif;--o:"Outfit",system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--o);font-size:16px;line-height:1.6;color:var(--ant);background:var(--beyaz);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button,input{font:inherit;color:inherit}
+  button{background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--deniz2);outline-offset:3px}
+  .kap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .mini{font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+
+  .ornek{background:var(--deniz3);color:var(--deniz2);text-align:center;font-size:12.5px;padding:7px 16px}
+
+  header{position:relative;z-index:5}
+  header .kap{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{font-family:var(--y);font-size:22px;line-height:1.05;color:var(--ant)}
+  .logo small{display:block;font-family:var(--o);font-size:11px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--terra)}
+  .sag{display:flex;align-items:center;gap:24px}
+  .sag nav{display:flex;gap:24px;font-size:15px;color:var(--gri)}
+  .sag nav a:hover{color:var(--terra)}
+  #dil{display:inline-flex;border:1px solid var(--cizgi);border-radius:999px;padding:3px;font-size:13px;font-weight:600}
+  #dil span{padding:5px 11px;border-radius:999px;color:var(--gri)}
+  #dil span.on{background:var(--ant);color:var(--beyaz)}
+
+  /* hero */
+  .hero{position:relative;padding:40px 0 0;background:linear-gradient(var(--beyaz) 0,var(--beyaz) 55%,var(--deniz3) 100%)}
+  .hero .metin{text-align:center;max-width:760px;margin:0 auto;padding:0 22px}
+  .puanrozet{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--cizgi);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;color:var(--gri);margin-bottom:22px}
+  .puanrozet b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--terra);color:#fff;font-size:12px;font-weight:600}
+  .puanrozet strong{color:var(--ant);font-weight:600}
+  h1{font-family:var(--y);font-weight:400;font-size:clamp(36px,6vw,68px);line-height:1.06;letter-spacing:-.01em}
+  h1 span{color:var(--terra)}
+  .lead{font-size:18px;font-weight:300;color:var(--gri);max-width:34em;margin:18px auto 28px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:14px;font-weight:500;font-size:16px;transition:background .2s,transform .15s}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn.wa{background:var(--terra);color:#fff}
+  .btn.wa:hover{background:var(--terra2);transform:translateY(-1px)}
+  .btn.ara{background:#fff;border:1px solid var(--cizgi)}
+  .btn.ara:hover{border-color:var(--ant)}
+  .sokak{position:relative;margin-top:44px;height:300px}
+  .evler{display:block;width:100%;height:100%}
+  .sokak::after{content:"";position:absolute;left:0;right:0;bottom:-18px;height:18px;background:repeating-linear-gradient(90deg,#d6cfc3 0 34px,#cbc3b6 34px 36px)}
+
+  section{scroll-margin-top:16px}
+  .blok{padding:84px 0}
+  .bas{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:36px}
+  h2{font-family:var(--y);font-weight:400;font-size:clamp(30px,4.2vw,46px);line-height:1.1}
+  .ust{color:var(--terra);margin-bottom:8px}
+  .etk{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--deniz2);background:var(--deniz3);border-radius:999px;padding:6px 14px}
+  .etk::before{content:"";width:7px;height:7px;border-radius:50%;border:1.5px solid var(--deniz2)}
+
+  /* odalar */
+  .odalar{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .oda{background:#fff;border:1px solid var(--cizgi);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+  .oda .cephe{position:relative;height:190px;display:grid;place-items:center}
+  .oda:nth-child(1) .cephe{background:var(--terra3)}
+  .oda:nth-child(2) .cephe{background:var(--deniz3)}
+  .oda:nth-child(3) .cephe{background:var(--kum)}
+  .oda .cephe svg{width:150px;height:130px}
+  .oda .foto{position:absolute;left:12px;top:12px;font-size:11.5px;background:rgba(255,255,255,.85);border-radius:6px;padding:3px 9px;color:var(--gri)}
+  .oda .ic{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .oda h3{font-family:var(--y);font-weight:400;font-size:24px;line-height:1.15}
+  .oda p{color:var(--gri);margin:8px 0 18px;font-weight:300}
+  .oda a{margin-top:auto;font-weight:500;color:var(--terra);display:inline-flex;align-items:center;gap:6px}
+  .oda a:hover{color:var(--terra2)}
+
+  /* rezervasyon kartı */
+  .rez{background:var(--ant);color:var(--beyaz);border-radius:22px;padding:40px;display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center}
+  .rez h2{color:var(--beyaz)}
+  .rez p{color:rgba(250,247,242,.7);margin-top:12px;font-weight:300}
+  .form{display:grid;grid-template-columns:1fr 1fr 110px;gap:12px}
+  .form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:rgba(250,247,242,.75)}
+  .form input{height:50px;border-radius:12px;border:1px solid rgba(250,247,242,.25);background:rgba(250,247,242,.06);color:var(--beyaz);padding:0 12px;color-scheme:dark;min-width:0;width:100%}
+  .form .btn{grid-column:1/-1;width:100%;margin-top:4px}
+  .saatnot{grid-column:1/-1;font-size:14px;color:rgba(250,247,242,.7);display:flex;gap:10px;align-items:flex-start;border-top:1px solid rgba(250,247,242,.15);padding-top:14px;margin-top:4px}
+  .saatnot svg{width:18px;height:18px;flex:none;margin-top:2px;stroke:var(--deniz)}
+
+  /* olanaklar */
+  .olanak{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .olanak li{display:flex;align-items:center;gap:12px;padding:16px 18px;border:1px dashed rgba(79,128,145,.45);border-radius:14px;background:#fff}
+  .olanak li::before{content:"";width:18px;height:18px;border-radius:5px;border:1.5px dashed var(--deniz2);flex:none}
+
+  /* çevrede */
+  .cevre{background:var(--krem)}
+  .yerler{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .yer{padding-top:18px;border-top:3px solid var(--terra)}
+  .yer:nth-child(2){border-color:var(--deniz)}
+  .yer:nth-child(3){border-color:var(--ant)}
+  .yer h3{font-family:var(--y);font-weight:400;font-size:24px}
+  .yer p{color:var(--gri);margin-top:6px;font-weight:300}
+
+  /* konum */
+  .konum{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+  .kart{border-radius:18px;padding:30px;background:#fff;border:1px solid var(--cizgi)}
+  .kart.mavi{background:var(--deniz);color:#fff;border:0;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+  .adres{font-family:var(--y);font-size:28px;line-height:1.2;margin:10px 0 6px}
+  .kart .alt{color:var(--gri);margin-bottom:22px}
+  .kart .btns{justify-content:flex-start}
+  .kart.mavi .sayi{font-family:var(--y);font-size:76px;line-height:1}
+  .kart.mavi p{opacity:.9}
+  .kart.mavi a{align-self:flex-start;border-bottom:1px solid rgba(255,255,255,.6);padding-bottom:2px;font-weight:500}
+
+  footer{border-top:1px solid var(--cizgi);padding:28px 0 34px;font-size:13.5px;color:var(--gri)}
+  footer .kap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
+
+  .mbar{display:none}
+
+  @media (max-width:900px){
+    .sag nav{display:none}
+    .odalar,.yerler{grid-template-columns:1fr}
+    .oda{flex-direction:row}
+    .oda .cephe{width:38%;height:auto;min-height:170px}
+    .oda .cephe svg{width:80%;height:auto}
+    .rez{grid-template-columns:1fr;padding:30px 22px}
+    .olanak{grid-template-columns:1fr 1fr}
+    .konum{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .hero{padding-top:30px}
+    .lead{font-size:16px}
+    .btns .btn{width:100%}
+    .sokak{height:190px;margin-top:36px}
+    .blok{padding:60px 0}
+    .oda{flex-direction:column}
+    .oda .cephe{width:100%;height:150px;min-height:0}
+    .oda .cephe svg{width:120px;height:104px}
+    .form{grid-template-columns:1fr 1fr}
+    .form label.kisi{grid-column:1/-1}
+    .olanak{grid-template-columns:1fr}
+    .kart{padding:24px 20px}
+    .adres{font-size:24px}
+    footer{padding-bottom:96px}
+    .mbar{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(250,247,242,.97);border-top:1px solid var(--cizgi);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+    .mbar a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:12px;font-size:14px;font-weight:500;border:1px solid var(--cizgi)}
+    .mbar a.wa{background:var(--terra);border-color:var(--terra);color:#fff}
+  }
+</style>
+</head>
+<body>
+
+<div class="ornek"><span data-tr="Bu sayfa Balat Life Suites için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Balat Life Suites.">Bu sayfa Balat Life Suites için hazırlanmış bir örnek tasarımdır.</span></div>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Balat Life Suites">Balat Life<small>Suites</small></a>
+    <div class="sag">
+      <nav aria-label="Bölümler">
+        <a href="#odalar" data-tr="Suitler" data-en="Suites">Suitler</a>
+        <a href="#rezervasyon" data-tr="Rezervasyon" data-en="Booking">Rezervasyon</a>
+        <a href="#cevre" data-tr="Çevrede" data-en="Nearby">Çevrede</a>
+        <a href="#konum" data-tr="Konum" data-en="Location">Konum</a>
+      </nav>
+      <button id="dil" type="button" aria-label="Dil / Language"><span class="on">TR</span><span>EN</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="metin">
+      <a class="puanrozet" href="https://maps.google.com/?cid=9223094473780311284" target="_blank" rel="noopener"><b>5.0</b><span data-tr="Google'da <strong>5.0 puan</strong> · 7 yorum" data-en="<strong>5.0 on Google</strong> · 7 reviews">Google'da <strong>5.0 puan</strong> · 7 yorum</span></a>
+      <h1 data-tr="Balat'ın renkli sokaklarında <span>sizin suitiniz.</span>" data-en="Your suite on the <span>colourful streets of Balat.</span>">Balat'ın renkli sokaklarında <span>sizin suitiniz.</span></h1>
+      <p class="lead" data-tr="Akgül Sokağı No:13. Tarihlerinizi ve kişi sayınızı WhatsApp'tan yazın, müsaitliği size bildirelim." data-en="Akgül Street No:13. Send us your dates and number of guests on WhatsApp and we'll let you know about availability.">Akgül Sokağı No:13. Tarihlerinizi ve kişi sayınızı WhatsApp'tan yazın, müsaitliği size bildirelim.</p>
+      <div class="btns">
+        <a class="btn wa js-wa" href="https://wa.me/905078070260?text=Merhaba%2C%20Balat%20Life%20Suites%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum.%20Giri%C5%9F%20tarihi%3A%20...%20%C3%87%C4%B1k%C4%B1%C5%9F%20tarihi%3A%20...%20Ki%C5%9Fi%20say%C4%B1s%C4%B1%3A%20..." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+          <span data-tr="WhatsApp'tan müsaitlik sor" data-en="Check availability on WhatsApp">WhatsApp'tan müsaitlik sor</span>
+        </a>
+        <a class="btn ara" href="tel:+905078070260">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+          <span data-tr="Ara: 0507 807 02 60" data-en="Call: +90 507 807 02 60">Ara: 0507 807 02 60</span>
+        </a>
+      </div>
+    </div>
+    <div class="sokak"><svg class="evler" viewBox="0 0 1315 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect x="0" y="100" width="150" height="200" fill="#c4643f"/><path d="M-4 100 L75.0 66 L154 100 Z" fill="#8a4a33"/><rect x="10" y="122" width="130" height="78" fill="#c4643f" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M10 200 L24 216 M140 200 L126 216" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="22.0" y="134" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M35.7 134v54M22.0 156h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="61.3" y="134" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M75.0 134v54M61.3 156h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="100.7" y="134" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M114.3 134v54M100.7 156h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M18 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="90" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="150" y="70" width="130" height="230" fill="#6f9fae"/><rect x="146" y="60" width="138" height="12" fill="#3d4246"/><rect x="160" y="92" width="110" height="78" fill="#6f9fae" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M160 170 L174 186 M270 170 L256 186" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="172.0" y="104" width="37.0" height="54" rx="2" fill="#faf7f2"/><path d="M190.5 104v54M172.0 126h37.0" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="221.0" y="104" width="37.0" height="54" rx="2" fill="#faf7f2"/><path d="M239.5 104v54M221.0 126h37.0" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M168 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="224" y="200" width="36" height="48" rx="2" fill="#faf7f2" fill-opacity=".85"/><rect x="220" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="280" y="110" width="160" height="190" fill="#e9c2b0"/><path d="M276 110 L360.0 76 L444 110 Z" fill="#8a4a33"/><rect x="290" y="132" width="140" height="78" fill="#e9c2b0" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M290 210 L304 226 M430 210 L416 226" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="302.0" y="144" width="30.7" height="54" rx="2" fill="#faf7f2"/><path d="M317.3 144v54M302.0 166h30.7" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="344.7" y="144" width="30.7" height="54" rx="2" fill="#faf7f2"/><path d="M360.0 144v54M344.7 166h30.7" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="387.3" y="144" width="30.7" height="54" rx="2" fill="#faf7f2"/><path d="M402.7 144v54M387.3 166h30.7" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M298 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="380" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="440" y="50" width="140" height="250" fill="#a7b59b"/><rect x="436" y="40" width="148" height="12" fill="#3d4246"/><rect x="450" y="72" width="120" height="78" fill="#a7b59b" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M450 150 L464 166 M570 150 L556 166" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="462.0" y="84" width="42.0" height="54" rx="2" fill="#faf7f2"/><path d="M483.0 84v54M462.0 106h42.0" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="516.0" y="84" width="42.0" height="54" rx="2" fill="#faf7f2"/><path d="M537.0 84v54M516.0 106h42.0" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M458 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="524" y="180" width="36" height="48" rx="2" fill="#faf7f2" fill-opacity=".85"/><rect x="520" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="580" y="85" width="150" height="215" fill="#c4643f"/><rect x="576" y="75" width="158" height="12" fill="#3d4246"/><rect x="590" y="107" width="130" height="78" fill="#c4643f" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M590 185 L604 201 M720 185 L706 201" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="602.0" y="119" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M615.7 119v54M602.0 141h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="641.3" y="119" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M655.0 119v54M641.3 141h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="680.7" y="119" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M694.3 119v54M680.7 141h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M598 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="670" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="730" y="105" width="135" height="195" fill="#efe0c4"/><path d="M726 105 L797.5 71 L869 105 Z" fill="#8a4a33"/><rect x="740" y="127" width="115" height="78" fill="#efe0c4" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M740 205 L754 221 M855 205 L841 221" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="752.0" y="139" width="39.5" height="54" rx="2" fill="#faf7f2"/><path d="M771.8 139v54M752.0 161h39.5" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="803.5" y="139" width="39.5" height="54" rx="2" fill="#faf7f2"/><path d="M823.2 139v54M803.5 161h39.5" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M748 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="805" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="865" y="60" width="160" height="240" fill="#6f9fae"/><path d="M861 60 L945.0 26 L1029 60 Z" fill="#8a4a33"/><rect x="875" y="82" width="140" height="78" fill="#6f9fae" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M875 160 L889 176 M1015 160 L1001 176" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="887.0" y="94" width="30.7" height="54" rx="2" fill="#faf7f2"/><path d="M902.3 94v54M887.0 116h30.7" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="929.7" y="94" width="30.7" height="54" rx="2" fill="#faf7f2"/><path d="M945.0 94v54M929.7 116h30.7" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="972.3" y="94" width="30.7" height="54" rx="2" fill="#faf7f2"/><path d="M987.7 94v54M972.3 116h30.7" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M883 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="969" y="190" width="36" height="48" rx="2" fill="#faf7f2" fill-opacity=".85"/><rect x="965" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="1025" y="95" width="140" height="205" fill="#d98f70"/><rect x="1021" y="85" width="148" height="12" fill="#3d4246"/><rect x="1035" y="117" width="120" height="78" fill="#d98f70" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M1035 195 L1049 211 M1155 195 L1141 211" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="1047.0" y="129" width="42.0" height="54" rx="2" fill="#faf7f2"/><path d="M1068.0 129v54M1047.0 151h42.0" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="1101.0" y="129" width="42.0" height="54" rx="2" fill="#faf7f2"/><path d="M1122.0 129v54M1101.0 151h42.0" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M1043 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="1105" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="1165" y="75" width="150" height="225" fill="#b7cdd3"/><path d="M1161 75 L1240.0 41 L1319 75 Z" fill="#8a4a33"/><rect x="1175" y="97" width="130" height="78" fill="#b7cdd3" stroke="#2e3236" stroke-opacity=".35" stroke-width="2"/><path d="M1175 175 L1189 191 M1305 175 L1291 191" stroke="#2e3236" stroke-opacity=".45" stroke-width="3"/><rect x="1187.0" y="109" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M1200.7 109v54M1187.0 131h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="1226.3" y="109" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M1240.0 109v54M1226.3 131h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><rect x="1265.7" y="109" width="27.3" height="54" rx="2" fill="#faf7f2"/><path d="M1279.3 109v54M1265.7 131h27.3" stroke="#2e3236" stroke-opacity=".3" stroke-width="2"/><path d="M1183 300 V250 a14 14 0 0 1 28 0 V300 Z" fill="#2e3236" fill-opacity=".8"/><rect x="1259" y="205" width="36" height="48" rx="2" fill="#faf7f2" fill-opacity=".85"/><rect x="1255" y="246" width="44" height="36" rx="2" fill="#faf7f2" fill-opacity=".8"/><rect x="0" y="296" width="1315" height="4" fill="#2e3236"/></svg></div>
+  </section>
+
+  <section class="blok" id="odalar" style="padding-top:110px">
+    <div class="kap">
+      <div class="bas">
+        <div><p class="mini ust" data-tr="Konaklama" data-en="Stay">Konaklama</p><h2 data-tr="Odalar ve suitler" data-en="Rooms &amp; suites">Odalar ve suitler</h2></div>
+        <span class="etk" data-tr="Örnek — sizinle güncellenecek" data-en="Sample — to be updated with you">Örnek — sizinle güncellenecek</span>
+      </div>
+      <div class="odalar">
+        <article class="oda">
+          <div class="cephe">
+            <svg viewBox="0 0 150 130" fill="none" stroke="#a9502f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 100V45M135 100V70M15 70h120M15 100h120"/><rect x="25" y="52" width="34" height="18" rx="6"/><rect x="63" y="52" width="34" height="18" rx="6"/><path d="M15 100v12M135 100v12"/></svg>
+            <span class="foto" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+          </div>
+          <div class="ic">
+            <h3 data-tr="Standart suit" data-en="Standard suite">Standart suit</h3>
+            <p data-tr="Balat'ı keşfetmek isteyen çiftler ve tek gezginler için sade bir konaklama." data-en="A simple, comfortable stay for couples and solo travellers exploring Balat.">Balat'ı keşfetmek isteyen çiftler ve tek gezginler için sade bir konaklama.</p>
+            <a class="js-wa" href="https://wa.me/905078070260" target="_blank" rel="noopener"><span data-tr="Müsaitlik sor →" data-en="Ask availability →">Müsaitlik sor →</span></a>
+          </div>
+        </article>
+        <article class="oda">
+          <div class="cephe">
+            <svg viewBox="0 0 150 130" fill="none" stroke="#4f8091" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="45" cy="38" r="13"/><circle cx="105" cy="38" r="13"/><circle cx="75" cy="62" r="9"/><path d="M22 104c0-22 10-38 23-38s23 16 23 38M82 104c0-22 10-38 23-38s23 16 23 38M62 104c0-14 6-24 13-24s13 10 13 24"/></svg>
+            <span class="foto" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+          </div>
+          <div class="ic">
+            <h3 data-tr="Aile suiti" data-en="Family suite">Aile suiti</h3>
+            <p data-tr="Aileler ve küçük gruplar için daha geniş bir seçenek." data-en="A roomier option for families and small groups.">Aileler ve küçük gruplar için daha geniş bir seçenek.</p>
+            <a class="js-wa" href="https://wa.me/905078070260" target="_blank" rel="noopener"><span data-tr="Müsaitlik sor →" data-en="Ask availability →">Müsaitlik sor →</span></a>
+          </div>
+        </article>
+        <article class="oda">
+          <div class="cephe">
+            <svg viewBox="0 0 150 130" fill="none" stroke="#2e3236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 60h60v40a14 14 0 0 1-14 14H44a14 14 0 0 1-14-14z"/><path d="M22 60h76M90 72h16a8 8 0 0 1 0 16H90"/><path d="M48 46c-4-6 4-10 0-16M62 46c-4-6 4-10 0-16M76 46c-4-6 4-10 0-16"/><path d="M118 30v84M112 30v20a6 6 0 0 0 12 0V30" stroke="#c4643f"/></svg>
+            <span class="foto" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+          </div>
+          <div class="ic">
+            <h3 data-tr="Mutfaklı suit" data-en="Suite with kitchen">Mutfaklı suit</h3>
+            <p data-tr="Kendi kahvaltısını hazırlamak, uzun kalmak isteyenler için." data-en="For guests who like to make their own breakfast or stay a little longer.">Kendi kahvaltısını hazırlamak, uzun kalmak isteyenler için.</p>
+            <a class="js-wa" href="https://wa.me/905078070260" target="_blank" rel="noopener"><span data-tr="Müsaitlik sor →" data-en="Ask availability →">Müsaitlik sor →</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rezervasyon">
+    <div class="kap">
+      <div class="rez">
+        <div>
+          <p class="mini" style="color:var(--deniz)" data-tr="Rezervasyon" data-en="Booking">Rezervasyon</p>
+          <h2 data-tr="Tarihleriniz hangi günler?" data-en="When would you like to stay?">Tarihleriniz hangi günler?</h2>
+          <p data-tr="Giriş ve çıkış tarihinizi, kişi sayınızı seçin; mesajınız WhatsApp'ta hazır açılsın." data-en="Pick your check-in and check-out dates and number of guests; your message opens ready to send on WhatsApp.">Giriş ve çıkış tarihinizi, kişi sayınızı seçin; mesajınız WhatsApp'ta hazır açılsın.</p>
+        </div>
+        <form class="form" id="rezForm">
+          <label><span data-tr="Giriş" data-en="Check-in">Giriş</span><input type="date" id="giris"></label>
+          <label><span data-tr="Çıkış" data-en="Check-out">Çıkış</span><input type="date" id="cikis"></label>
+          <label class="kisi"><span data-tr="Kişi" data-en="Guests">Kişi</span><input type="number" id="kisi" min="1" max="12" value="2" inputmode="numeric"></label>
+          <button class="btn wa" type="submit"><span data-tr="WhatsApp'ta sor" data-en="Ask on WhatsApp">WhatsApp'ta sor</span></button>
+          <p class="saatnot"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-tr="Giriş/çıkış saatleri sizinle teyit edilecek." data-en="Check-in and check-out times will be confirmed with you.">Giriş/çıkış saatleri sizinle teyit edilecek.</span></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok">
+    <div class="kap">
+      <div class="bas">
+        <div><p class="mini ust" data-tr="Konaklamanızda" data-en="During your stay">Konaklamanızda</p><h2 data-tr="Olanaklar" data-en="Amenities">Olanaklar</h2></div>
+        <span class="etk" data-tr="Sizinle teyit edilecek" data-en="To be confirmed with you">Sizinle teyit edilecek</span>
+      </div>
+      <ul class="olanak">
+        <li data-tr="İnternet bağlantısı" data-en="Internet access">İnternet bağlantısı</li>
+        <li data-tr="Oda temizliği" data-en="Housekeeping">Oda temizliği</li>
+        <li data-tr="Havlu ve nevresim" data-en="Towels &amp; bed linen">Havlu ve nevresim</li>
+        <li data-tr="Isıtma / klima" data-en="Heating / air conditioning">Isıtma / klima</li>
+        <li data-tr="Bavul bırakma" data-en="Luggage storage">Bavul bırakma</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blok cevre" id="cevre">
+    <div class="kap">
+      <div class="bas">
+        <div><p class="mini ust" data-tr="Kapının dışında" data-en="Just outside">Kapının dışında</p><h2 data-tr="Çevrede" data-en="Nearby">Çevrede</h2></div>
+      </div>
+      <div class="yerler">
+        <div class="yer"><h3 data-tr="Balat sokakları" data-en="Balat's streets">Balat sokakları</h3><p data-tr="Renkli cumbalı evler, küçük kafeler, antikacılar ve yokuşlar." data-en="Colourful bay-windowed houses, small cafés, antique shops and steep lanes.">Renkli cumbalı evler, küçük kafeler, antikacılar ve yokuşlar.</p></div>
+        <div class="yer"><h3>Fener</h3><p data-tr="Komşu semtin tarihi sokakları ve dokusu." data-en="The historic streets and character of the neighbouring quarter.">Komşu semtin tarihi sokakları ve dokusu.</p></div>
+        <div class="yer"><h3 data-tr="Sahil yolu" data-en="The waterfront">Sahil yolu</h3><p data-tr="Akşamüstü yürüyüşü ve deniz havası için." data-en="For an evening stroll and some sea air.">Akşamüstü yürüyüşü ve deniz havası için.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok" id="konum">
+    <div class="kap">
+      <div class="konum">
+        <div class="kart">
+          <p class="mini ust" data-tr="Adres" data-en="Address">Adres</p>
+          <p class="adres">Akgül Sk. No:13</p>
+          <p class="alt">Balat Mh., Akgül Sk. No:13<br>34087 Fatih / İstanbul<br><a href="tel:+905078070260">0507 807 02 60</a></p>
+          <div class="btns">
+            <a class="btn ara" href="https://maps.google.com/?cid=9223094473780311284" target="_blank" rel="noopener"><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+            <a class="btn wa js-wa" href="https://wa.me/905078070260?text=Merhaba%2C%20Balat%20Life%20Suites%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum.%20Giri%C5%9F%20tarihi%3A%20...%20%C3%87%C4%B1k%C4%B1%C5%9F%20tarihi%3A%20...%20Ki%C5%9Fi%20say%C4%B1s%C4%B1%3A%20..." target="_blank" rel="noopener"><span>WhatsApp</span></a>
+          </div>
+        </div>
+        <div class="kart mavi">
+          <p class="mini" data-tr="Google puanı" data-en="Google rating">Google puanı</p>
+          <div><p class="sayi">5.0</p><p data-tr="Google'da 5.0 puan · 7 yorum" data-en="5.0 on Google · 7 reviews">Google'da 5.0 puan · 7 yorum</p></div>
+          <a href="https://maps.google.com/?cid=9223094473780311284" target="_blank" rel="noopener"><span data-tr="Yorumları Google'da oku" data-en="Read the reviews on Google">Yorumları Google'da oku</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span>Balat Life Suites · Balat Mh., Akgül Sk. No:13, 34087 Fatih / İstanbul</span>
+    <span data-tr="Bu sayfa Balat Life Suites için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Balat Life Suites.">Bu sayfa Balat Life Suites için hazırlanmış bir örnek tasarımdır.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Hızlı işlemler">
+  <a href="tel:+905078070260"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa js-wa" href="https://wa.me/905078070260?text=Merhaba%2C%20Balat%20Life%20Suites%20i%C3%A7in%20m%C3%BCsaitlik%20sormak%20istiyorum.%20Giri%C5%9F%20tarihi%3A%20...%20%C3%87%C4%B1k%C4%B1%C5%9F%20tarihi%3A%20...%20Ki%C5%9Fi%20say%C4%B1s%C4%B1%3A%20..." target="_blank" rel="noopener"><span data-tr="Müsaitlik sor" data-en="Availability">Müsaitlik sor</span></a>
+  <a href="https://maps.google.com/?cid=9223094473780311284" target="_blank" rel="noopener"><span data-tr="Yol tarifi" data-en="Directions">Yol tarifi</span></a>
+</nav>
+
+<script>
+  const TEL = "905078070260";
+  let dil = "tr";
+
+  function mesaj(g, c, k) {
+    const bos = "...";
+    return dil === "tr"
+      ? `Merhaba, Balat Life Suites için müsaitlik sormak istiyorum. Giriş tarihi: ${g || bos} Çıkış tarihi: ${c || bos} Kişi sayısı: ${k || bos}`
+      : `Hello, I'd like to check availability at Balat Life Suites. Check-in: ${g || bos} Check-out: ${c || bos} Guests: ${k || bos}`;
+  }
+  const waUrl = t => "https://wa.me/" + TEL + "?text=" + encodeURIComponent(t);
+
+  function waGuncelle() {
+    document.querySelectorAll(".js-wa").forEach(a => { a.href = waUrl(mesaj()); });
+  }
+
+  function tarih(v) {
+    if (!v) return "";
+    const [y, m, d] = v.split("-");
+    return `${d}.${m}.${y}`;
+  }
+
+  document.getElementById("rezForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const url = waUrl(mesaj(tarih(document.getElementById("giris").value), tarih(document.getElementById("cikis").value), document.getElementById("kisi").value));
+    window.open(url, "_blank", "noopener");
+  });
+
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr][data-en]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    const s = document.querySelectorAll("#dil span");
+    s[0].classList.toggle("on", dil === "tr");
+    s[1].classList.toggle("on", dil === "en");
+    waGuncelle();
+  });
+  waGuncelle();
+  const bugun = new Date().toISOString().slice(0, 10);
+  document.getElementById("giris").min = bugun;
+  document.getElementById("cikis").min = bugun;
+</script>
+</body>
+</html>

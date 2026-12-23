@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Street Cafe &amp; Restaurant · Vodina Caddesi, Balat</title>
+<meta name="description" content="Street Cafe & Restaurant, Vodina Caddesi No:115, Balat. Her gün 08:00–23:00. Google'da 4.8 puan.">
+<meta name="theme-color" content="#11505c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --hardal:#dca11d; --hardal2:#f2c75a; --kiremit:#c24e2c; --kiremit2:#e07a55; --petrol:#11505c; --petrol2:#1d7282;
+    --tas:#f5efe4; --siva:#ebe2d1; --kara:#1a1a1a; --gri:#57534c;
+    --slab:"Alfa Slab One",Rockwell,"Roboto Slab",Georgia,serif;
+    --yuz:"Work Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--tas);color:var(--kara);font-family:var(--yuz);font-size:16px;line-height:1.5;overflow-x:clip;padding-bottom:74px}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  svg{flex:none}
+  :focus-visible{outline:3px solid var(--hardal);outline-offset:3px}
+  .kap{max-width:1120px;margin:0 auto;padding:0 18px}
+  .slab{font-family:var(--slab);font-weight:400;letter-spacing:.01em}
+
+  .ornek{background:var(--kara);color:var(--tas);font-size:13px;text-align:center;padding:7px 14px;line-height:1.35}
+
+  header .kap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+  .plaka-k{display:inline-flex;align-items:center;gap:8px;background:var(--petrol);color:#fff;border-radius:6px;padding:5px 12px;box-shadow:inset 0 0 0 2px var(--petrol),inset 0 0 0 3.5px #fff;font-family:var(--slab);font-size:15px;letter-spacing:.04em}
+  nav.ust{display:none;gap:24px;font-weight:600;font-size:15px}
+  nav.ust a:hover{color:var(--kiremit)}
+  .dil{background:var(--hardal);border:0;color:var(--kara);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+  .dil:hover{background:var(--hardal2)}
+
+  /* hero */
+  .giris{position:relative;padding:18px 0 0;overflow:hidden}
+  .levha{position:relative;z-index:2;background:var(--petrol);color:#fff;border-radius:14px;padding:26px 20px 24px;box-shadow:inset 0 0 0 6px var(--petrol),inset 0 0 0 9px #f5efe4,0 10px 0 rgba(0,0,0,.12)}
+  .levha .vida{position:absolute;width:9px;height:9px;border-radius:50%;background:#c8d6d8;box-shadow:inset -1px -1px 0 rgba(0,0,0,.3)}
+  .levha .v1{top:16px;left:16px}.levha .v2{top:16px;right:16px}.levha .v3{bottom:16px;left:16px}.levha .v4{bottom:16px;right:16px}
+  .levha .ust-y{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.85;text-align:center;margin:0 0 6px}
+  h1{font-family:var(--slab);font-weight:400;font-size:clamp(56px,19vw,132px);line-height:.9;margin:0;text-align:center;letter-spacing:.02em}
+  .levha .alt-y{font-family:var(--slab);font-size:clamp(20px,6vw,34px);text-align:center;margin:6px 0 0;color:var(--hardal2)}
+  .levha .no{display:block;text-align:center;font-weight:600;font-size:14px;margin-top:12px;border-top:1.5px solid rgba(255,255,255,.4);padding-top:10px}
+  .acilis{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:22px 0 16px}
+  .her-gun{font-family:var(--slab);font-size:26px;line-height:1}
+  .her-gun span{color:var(--kiremit)}
+  .yildiz{display:inline-flex;align-items:center;gap:7px;background:#fff;border:2px solid var(--kara);border-radius:999px;padding:6px 12px;font-weight:600;font-size:14px}
+  .yildiz svg{width:16px;height:16px;color:var(--hardal)}
+  .durum{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px}
+  .durum i{width:10px;height:10px;border-radius:50%;background:#2f9a5b;box-shadow:0 0 0 3px rgba(47,154,91,.2)}
+  .durum.kapali i{background:var(--kiremit);box-shadow:0 0 0 3px rgba(194,78,44,.2)}
+  .dugmeler{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 20px;border-radius:999px;font-weight:700;font-size:16px;border:2.5px solid var(--kara)}
+  .btn svg{width:20px;height:20px}
+  .btn.wa{background:var(--kiremit);color:#fff;border-color:var(--kiremit)}
+  .btn.wa:hover{background:#a8401f;border-color:#a8401f}
+  .btn.cizgi{background:#fff}
+  .btn.cizgi:hover{background:var(--siva)}
+  .cepheler{display:block;width:100%;height:auto;margin-top:-4px}
+
+  /* günün saatleri şeridi */
+  .serit-b{background:var(--kara);color:#fff;padding:34px 0 38px}
+  .serit-b h2{color:#fff}
+  .serit{position:relative;display:grid;grid-template-columns:repeat(4,1fr);border-radius:10px;overflow:visible;margin-top:30px}
+  .dilim{padding:16px 8px 14px;min-height:112px;display:flex;flex-direction:column;justify-content:space-between}
+  .dilim:first-child{border-radius:10px 0 0 10px}.dilim:last-child{border-radius:0 10px 10px 0}
+  .dilim small{font-weight:600;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  .dilim b{font-family:var(--slab);font-weight:400;font-size:clamp(14px,4.2vw,22px);line-height:1.1}
+  .d1{background:var(--hardal);color:var(--kara)}.d2{background:var(--kiremit)}.d3{background:var(--petrol2)}.d4{background:var(--petrol)}
+  .uclar{display:flex;justify-content:space-between;font-family:var(--slab);font-size:18px;margin-top:10px}
+  .simdi{position:absolute;top:-26px;bottom:-6px;width:0;border-left:3px dashed #fff;display:none}
+  .simdi span{position:absolute;top:0;left:-3px;transform:translateX(-50%);background:#fff;color:var(--kara);font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;white-space:nowrap}
+  .serit-not{font-size:13px;opacity:.7;margin:14px 0 0}
+
+  /* başlıklar */
+  section{padding:48px 0}
+  h2{font-family:var(--slab);font-weight:400;font-size:clamp(32px,9vw,54px);line-height:1;margin:0;text-transform:uppercase}
+  .bas{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 16px;margin-bottom:24px}
+  .etiket{display:inline-block;background:var(--hardal);color:var(--kara);font-weight:700;font-size:12.5px;padding:5px 10px;border-radius:4px;transform:rotate(-1.5deg)}
+
+  /* menü: renk blokları */
+  .bloklar{display:grid;gap:0;border:3px solid var(--kara);border-radius:14px;overflow:hidden}
+  .blok{padding:22px 20px 20px;position:relative}
+  .blok h3{font-family:var(--slab);font-weight:400;font-size:28px;margin:0 0 12px;line-height:1}
+  .blok ul{list-style:none;margin:0;padding:0}
+  .blok li{font-size:17px;font-weight:500;padding:9px 0;border-top:2px solid rgba(0,0,0,.15)}
+  .blok .kapi-no{position:absolute;top:18px;right:18px;width:38px;height:30px;border-radius:5px;display:grid;place-items:center;font-weight:700;font-size:14px;background:rgba(255,255,255,.9);color:var(--kara)}
+  .b1{background:var(--hardal)}.b2{background:var(--kiremit);color:#fff}.b2 li{border-color:rgba(255,255,255,.3)}
+  .b3{background:var(--siva)}.b4{background:var(--petrol);color:#fff}.b4 li{border-color:rgba(255,255,255,.25)}
+
+  /* galeri: pencereler */
+  .pencereler{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .pencere{aspect-ratio:3/4;border-radius:999px 999px 8px 8px;padding:10px;display:flex}
+  .pencere div{flex:1;border-radius:999px 999px 4px 4px;background:rgba(255,255,255,.28);border:2px solid rgba(255,255,255,.65);display:flex;align-items:flex-end;justify-content:center;padding:12px 8px}
+  .pencere span{background:#fff;color:var(--kara);font-size:11.5px;font-weight:600;padding:4px 8px;border-radius:4px;text-align:center}
+  .p1{background:var(--kiremit)}.p2{background:var(--hardal)}.p3{background:var(--petrol2)}.p4{background:var(--petrol)}
+
+  /* saatler + konum */
+  .ikili{display:grid;gap:22px}
+  .tablo-k{background:var(--petrol);color:#fff;border-radius:14px;padding:20px;box-shadow:inset 0 0 0 5px var(--petrol),inset 0 0 0 7px rgba(255,255,255,.7)}
+  .tablo-k .durum{margin:4px 0 10px}
+  table{width:100%;border-collapse:collapse;font-size:16px}
+  td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.18)}
+  td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  tr:last-child td{border-bottom:0}
+  tr.bugun td{background:var(--hardal);color:var(--kara);font-weight:700}
+  tr.bugun td:first-child{border-radius:6px 0 0 6px}tr.bugun td:last-child{border-radius:0 6px 6px 0}
+  .adres-k{background:#fff;border:3px solid var(--kara);border-radius:14px;padding:22px 20px;position:relative;overflow:hidden}
+  .adres-k::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:linear-gradient(90deg,var(--hardal) 0 33%,var(--kiremit) 33% 66%,var(--petrol) 66%)}
+  .adres-k .cadde{display:inline-block;margin:10px 0 12px;background:var(--petrol);color:#fff;font-family:var(--slab);font-size:20px;padding:6px 14px;border-radius:6px;box-shadow:inset 0 0 0 2px var(--petrol),inset 0 0 0 3.5px #fff}
+  .adres-k address{font-style:normal;font-size:18px;line-height:1.45;margin:0 0 18px}
+  .adres-k .btn{width:100%}
+  .adres-k .dugmeler{margin:0}
+
+  footer{background:var(--kara);color:var(--tas);padding:34px 0 24px}
+  footer .kap{display:grid;gap:18px}
+  footer p{margin:0;font-size:15px;opacity:.88}
+  footer .son{font-size:13px;opacity:.65;border-top:1px solid rgba(255,255,255,.18);padding-top:14px}
+
+  .alt{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;padding:9px 10px calc(9px + env(safe-area-inset-bottom));background:var(--tas);border-top:3px solid var(--kara)}
+  .alt .btn{min-height:46px;padding:8px 6px;font-size:14.5px}
+
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    nav.ust{display:flex}
+    .alt{display:none}
+    .giris{padding-top:34px}
+    .ust-ikili{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+    .levha{padding:40px 34px 34px}
+    .dilim{padding:20px 16px 18px;min-height:130px}
+    .dilim small{font-size:12.5px}
+    .bloklar{grid-template-columns:1fr 1fr}
+    .pencereler{grid-template-columns:repeat(4,1fr)}
+    .ikili{grid-template-columns:1fr 1fr;align-items:start}
+    footer .kap{grid-template-columns:1.4fr 1fr 1fr}
+  }
+</style>
+</head>
+<body>
+<div class="ornek" data-tr="Bu sayfa Street Cafe &amp; Restaurant için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Street Cafe &amp; Restaurant.">Bu sayfa Street Cafe &amp; Restaurant için hazırlanmış bir örnek tasarımdır.</div>
+
+<header>
+  <div class="kap">
+    <a class="plaka-k" href="#">STREET</a>
+    <nav class="ust" aria-label="Bölümler">
+      <a href="#gun" data-tr="Gün boyu" data-en="All day">Gün boyu</a>
+      <a href="#menu" data-tr="Menü" data-en="Menu">Menü</a>
+      <a href="#saatler-b" data-tr="Saatler" data-en="Hours">Saatler</a>
+      <a href="#konum" data-tr="Konum" data-en="Location">Konum</a>
+    </nav>
+    <button class="dil" id="dil" type="button" aria-label="Dil değiştir / Change language">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="giris" style="padding-bottom:0">
+    <div class="kap ust-ikili">
+      <div class="levha">
+        <span class="vida v1"></span><span class="vida v2"></span><span class="vida v3"></span><span class="vida v4"></span>
+        <p class="ust-y" data-tr="Balat · Fatih" data-en="Balat · Fatih">Balat · Fatih</p>
+        <h1>STREET</h1>
+        <p class="alt-y">Cafe &amp; Restaurant</p>
+        <span class="no" data-tr="Vodina Caddesi · No:115" data-en="Vodina Street · No:115">Vodina Caddesi · No:115</span>
+      </div>
+      <div>
+        <div class="acilis">
+          <span class="her-gun" data-tr="Her gün <span>08:00–23:00</span>" data-en="Every day <span>08:00–23:00</span>">Her gün <span>08:00–23:00</span></span>
+          <span class="durum" data-durum><i></i><span></span></span>
+        </div>
+        <p style="font-size:18px;margin:0 0 16px;max-width:30em" data-tr="Sabah kahvaltısından akşam yemeğine, Vodina Caddesi'nde gün boyu açık bir masa." data-en="From morning breakfast to dinner, a table open all day on Vodina Street.">Sabah kahvaltısından akşam yemeğine, Vodina Caddesi'nde gün boyu açık bir masa.</p>
+        <a class="yildiz" href="https://maps.google.com/?cid=14568349662963076948" target="_blank" rel="noopener" style="margin-bottom:20px"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><span data-tr="Google'da 4.8 puan · 414 yorum" data-en="4.8 on Google · 414 reviews">Google'da 4.8 puan · 414 yorum</span></a>
+        <div class="dugmeler">
+          <a class="btn wa" href="https://wa.me/905422033084?text=Merhaba%2C%20masa%20rezervasyonu%20yapmak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="WhatsApp'tan masa ayırt" data-en="Book a table on WhatsApp">WhatsApp'tan masa ayırt</span></a>
+          <a class="btn cizgi" href="tel:+905422033084"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara · 0542 203 30 84" data-en="Call · 0542 203 30 84">Ara · 0542 203 30 84</span></a>
+        </div>
+      </div>
+    </div>
+    <svg class="cepheler" viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g>
+        <path d="M0 40h170v130H0z" fill="#dca11d"/><path d="M0 30h170v14H0z" fill="#b5830f"/>
+        <path d="M170 18h200v152H170z" fill="#c24e2c"/><path d="M164 8h212v14H164z" fill="#9c3c1f"/>
+        <path d="M370 52h160v118H370z" fill="#1d7282"/><path d="M364 42h172v14H364z" fill="#11505c"/>
+        <path d="M530 26h190v144H530z" fill="#e8d9bd"/><path d="M524 16h202v14H524z" fill="#cdb894"/>
+        <path d="M720 44h170v126H720z" fill="#11505c"/><path d="M714 34h182v14H714z" fill="#0b3c45"/>
+        <path d="M890 22h170v148H890z" fill="#dca11d"/><path d="M884 12h182v14H884z" fill="#b5830f"/>
+        <path d="M1060 48h140v122h-140z" fill="#c24e2c"/><path d="M1054 38h146v14h-146z" fill="#9c3c1f"/>
+      </g>
+      <g fill="#f5efe4" opacity=".92">
+        <path d="M30 70h40v44H30zM100 70h40v44h-40z"/>
+        <path d="M200 50h40v48h-40zM300 50h40v48h-40zM245 120h40v50h-40z"/>
+        <path d="M400 84h36v40h-36zM464 84h36v40h-36z"/>
+        <path d="M560 56a20 20 0 0 1 40 0v40h-40zM650 56a20 20 0 0 1 40 0v40h-40zM600 120h50v50h-50z"/>
+        <path d="M750 74h36v42h-36zM824 74h36v42h-36z"/>
+        <path d="M920 52h40v46h-40zM990 52h40v46h-40zM950 122h42v48h-42z"/>
+        <path d="M1090 78h36v40h-36zM1150 78h36v40h-36z"/>
+      </g>
+      <path d="M0 166h1200v4H0z" fill="#1a1a1a"/>
+    </svg>
+  </section>
+
+  <section class="serit-b" id="gun">
+    <div class="kap">
+      <h2 data-tr="Günün saatleri" data-en="Hours of the day">Günün saatleri</h2>
+      <div class="serit" id="serit">
+        <div class="dilim d1"><small data-tr="Sabah" data-en="Morning">Sabah</small><b data-tr="Kahvaltı" data-en="Breakfast">Kahvaltı</b></div>
+        <div class="dilim d2"><small data-tr="Öğle" data-en="Noon">Öğle</small><b data-tr="Ana yemek" data-en="Mains">Ana yemek</b></div>
+        <div class="dilim d3"><small data-tr="İkindi" data-en="Afternoon">İkindi</small><b data-tr="Kahve &amp; tatlı" data-en="Coffee &amp; dessert">Kahve &amp; tatlı</b></div>
+        <div class="dilim d4"><small data-tr="Akşam" data-en="Evening">Akşam</small><b data-tr="Akşam yemeği" data-en="Dinner">Akşam yemeği</b></div>
+        <div class="simdi" id="simdi"><span data-tr="Şimdi" data-en="Now">Şimdi</span></div>
+      </div>
+      <div class="uclar"><span>08:00</span><span>23:00</span></div>
+      <p class="serit-not" data-tr="Gün boyu akış örnektir; servis saatleri sizinle netleştirilecek." data-en="The daily flow is a sample; serving times will be confirmed with you.">Gün boyu akış örnektir; servis saatleri sizinle netleştirilecek.</p>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="kap">
+      <div class="bas">
+        <h2 data-tr="Menü" data-en="Menu">Menü</h2>
+        <span class="etiket" data-tr="Örnek menü — sizinle güncellenecek" data-en="Sample menu — to be updated with you">Örnek menü — sizinle güncellenecek</span>
+      </div>
+      <div class="bloklar">
+        <div class="blok b1"><span class="kapi-no">01</span><h3 data-tr="Kahvaltı" data-en="Breakfast">Kahvaltı</h3>
+          <ul><li data-tr="Serpme kahvaltı" data-en="Turkish spread breakfast">Serpme kahvaltı</li><li data-tr="Menemen" data-en="Menemen (eggs with tomato &amp; pepper)">Menemen</li></ul></div>
+        <div class="blok b2"><span class="kapi-no">02</span><h3 data-tr="Ana yemek" data-en="Mains">Ana yemek</h3>
+          <ul><li data-tr="Izgara köfte" data-en="Grilled meatballs">Izgara köfte</li><li data-tr="Tavuk sote" data-en="Chicken sauté">Tavuk sote</li></ul></div>
+        <div class="blok b3"><span class="kapi-no">03</span><h3 data-tr="Tatlı" data-en="Dessert">Tatlı</h3>
+          <ul><li data-tr="Sufle" data-en="Soufflé">Sufle</li><li data-tr="Günün tatlısı" data-en="Dessert of the day">Günün tatlısı</li></ul></div>
+        <div class="blok b4"><span class="kapi-no">04</span><h3 data-tr="İçecek" data-en="Drinks">İçecek</h3>
+          <ul><li data-tr="Türk kahvesi" data-en="Turkish coffee">Türk kahvesi</li><li data-tr="Demlik çay" data-en="Pot of Turkish tea">Demlik çay</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeri" style="padding-top:0">
+    <div class="kap">
+      <div class="bas"><h2 data-tr="Pencereden" data-en="Through the window">Pencereden</h2></div>
+      <div class="pencereler">
+        <div class="pencere p1"><div><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div></div>
+        <div class="pencere p2"><div><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div></div>
+        <div class="pencere p3"><div><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div></div>
+        <div class="pencere p4"><div><span data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="kap ikili">
+      <div id="saatler-b">
+        <div class="bas"><h2 data-tr="Saatler" data-en="Hours">Saatler</h2></div>
+        <div class="tablo-k">
+          <span class="durum" data-durum><i></i><span></span></span>
+          <table><tbody id="saatler"></tbody></table>
+        </div>
+      </div>
+      <div id="konum">
+        <div class="bas"><h2 data-tr="Konum" data-en="Location">Konum</h2></div>
+        <div class="adres-k">
+          <span class="cadde" data-tr="Vodina Cd." data-en="Vodina St.">Vodina Cd.</span>
+          <address>Street Cafe &amp; Restaurant<br>Balat Mh., Vodina Cd. No:115<br>34087 Fatih / İstanbul</address>
+          <div class="dugmeler">
+            <a class="btn wa" style="background:var(--petrol);border-color:var(--petrol)" href="https://maps.google.com/?cid=14568349662963076948" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+            <a class="btn cizgi" href="https://maps.google.com/?cid=14568349662963076948" target="_blank" rel="noopener"><span data-tr="Google yorumlarını oku" data-en="Read Google reviews">Google yorumlarını oku</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="kap">
+    <div>
+      <span class="plaka-k">STREET</span>
+      <p style="margin-top:12px" data-tr="Kahvaltı, ana yemek ve kahve. Vodina Caddesi, Balat." data-en="Breakfast, mains and coffee. Vodina Street, Balat.">Kahvaltı, ana yemek ve kahve. Vodina Caddesi, Balat.</p>
+    </div>
+    <p>Balat Mh., Vodina Cd. No:115<br>34087 Fatih / İstanbul</p>
+    <p><a href="tel:+905422033084">0542 203 30 84</a><br><a href="https://wa.me/905422033084?text=Merhaba%2C%20masa%20rezervasyonu%20yapmak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="son" data-tr="Bu sayfa Street Cafe &amp; Restaurant için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Street Cafe &amp; Restaurant.">Bu sayfa Street Cafe &amp; Restaurant için hazırlanmış bir örnek tasarımdır.</p>
+  </div>
+</footer>
+
+<nav class="alt" aria-label="Hızlı işlemler / Quick actions">
+  <a class="btn cizgi" href="tel:+905422033084"><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="btn wa" href="https://wa.me/905422033084?text=Merhaba%2C%20masa%20rezervasyonu%20yapmak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Masa ayırt" data-en="Book">Masa ayırt</span></a>
+  <a class="btn cizgi" href="https://maps.google.com/?cid=14568349662963076948" target="_blank" rel="noopener"><span data-tr="Yol" data-en="Map">Yol</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"08:00–23:00","Salı":"08:00–23:00","Çarşamba":"08:00–23:00","Perşembe":"08:00–23:00","Cuma":"08:00–23:00","Cumartesi":"08:00–23:00","Pazar":"08:00–23:00"};
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  let dil = "tr";
+  function aralik(g){
+    const s = SAATLER[TR[g]];
+    if (!s || s === "Kapalı") return null;
+    const [a,b] = s.split("–").map(t => { const [h,m] = t.split(":").map(Number); return h*60+m; });
+    return [a, b <= a ? b+1440 : b];
+  }
+  function saatleriCiz(){
+    const simdi = new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Istanbul"}));
+    const bugun = simdi.getDay(), dk = simdi.getHours()*60 + simdi.getMinutes();
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g => {
+      const s = SAATLER[TR[g]];
+      const yaz = s === "Kapalı" ? (dil === "tr" ? "Kapalı" : "Closed") : s.replace("–"," – ");
+      return `<tr class="${g === bugun ? "bugun" : ""}"><td>${(dil === "tr" ? TR : EN)[g]}</td><td>${yaz}</td></tr>`;
+    }).join("");
+    const bu = aralik(bugun), dun = aralik((bugun+6)%7);
+    const acik = (bu && dk >= bu[0] && dk < bu[1]) || (dun && dun[1] > 1440 && dk < dun[1]-1440);
+    document.querySelectorAll("[data-durum]").forEach(d => {
+      d.classList.toggle("kapali", !acik);
+      d.querySelector("span").textContent = acik ? (dil === "tr" ? "Şu an açık" : "Open now") : (dil === "tr" ? "Şu an kapalı" : "Closed now");
+    });
+    const isaret = document.getElementById("simdi");
+    if (bu && dk >= bu[0] && dk < bu[1]) {
+      isaret.style.display = "block";
+      isaret.style.left = ((dk - bu[0]) / (bu[1] - bu[0]) * 100) + "%";
+    } else isaret.style.display = "none";
+  }
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    saatleriCiz();
+  });
+  saatleriCiz();
+  setInterval(saatleriCiz, 60000);
+</script>
+</body>
+</html>

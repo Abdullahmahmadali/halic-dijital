@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fener Antik Mezat · Fatih, İstanbul</title>
+<meta name="description" content="Fener Antik Mezat, Yıldırım Caddesi, Fatih. Antika ve mezat. Her gün 10:30–20:00. Google'da 4.2 puan.">
+<meta name="theme-color" content="#2a0a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bordo:#2a0a12; --bordo2:#3a111b; --bordo3:#4b1824; --kadife:#5e1f2d;
+    --altin:#c9a45c; --altin2:#e3c98f; --altin-sis:rgba(201,164,92,.28);
+    --fildisi:#f3ead8; --fildisi2:#d9ccb4; --soluk:rgba(243,234,216,.66);
+    --serif:"Cormorant Garamond","Times New Roman",Georgia,serif;
+    --sans:"Jost",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bordo);color:var(--fildisi);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip;
+    background-image:radial-gradient(ellipse at 50% -10%,rgba(201,164,92,.10),transparent 60%),repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 7px)}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit}
+  svg{flex:none}
+  :focus-visible{outline:2px solid var(--altin2);outline-offset:3px}
+  .kap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .kucuk{font-family:var(--sans);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+  .gizli{position:absolute;left:-9999px}
+  .gizli:focus{left:12px;top:12px;z-index:99;background:var(--fildisi);color:var(--bordo);padding:8px 14px}
+
+  .ornek{background:#170509;color:var(--altin2);text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 16px;border-bottom:1px solid var(--altin-sis)}
+
+  /* üst */
+  .ust{position:sticky;top:0;z-index:20;background:rgba(42,10,18,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--altin-sis)}
+  .ust .kap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
+  .marka{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.01em;color:var(--fildisi)}
+  .marka svg{width:26px;height:26px;color:var(--altin)}
+  .ust nav{display:none;gap:26px}
+  .ust nav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soluk)}
+  .ust nav a:hover{color:var(--altin2)}
+  .dil{background:none;border:1px solid var(--altin);color:var(--altin2);height:34px;min-width:44px;padding:0 10px;font-size:12px;letter-spacing:.18em;cursor:pointer}
+  .dil:hover{background:var(--altin);color:var(--bordo)}
+
+  /* düğmeler */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;border:1px solid var(--altin);transition:background .2s,color .2s}
+  .btn svg{width:18px;height:18px}
+  .btn.dolu{background:var(--altin);color:var(--bordo)}
+  .btn.dolu:hover{background:var(--altin2)}
+  .btn.bos{color:var(--altin2)}
+  .btn.bos:hover{background:rgba(201,164,92,.12)}
+
+  /* kapak */
+  .kapak{padding:40px 0 56px;text-align:center}
+  .kunye{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--altin)}
+  .kunye::before,.kunye::after{content:"";height:1px;width:48px;background:var(--altin)}
+  .tokmak{margin:26px auto 6px;width:120px;height:92px;color:var(--altin)}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(44px,12vw,92px);line-height:.95;margin:6px 0 0;letter-spacing:-.01em}
+  h1 em{display:block;font-style:italic;font-weight:500;color:var(--altin2);font-size:.52em;letter-spacing:.02em;margin-top:12px}
+  .cizgi-cift{width:min(420px,80%);height:7px;margin:26px auto;border-top:1px solid var(--altin);border-bottom:1px solid var(--altin)}
+  .giris{max-width:560px;margin:0 auto;font-family:var(--serif);font-size:21px;line-height:1.45;color:var(--fildisi2)}
+  .eylem{display:grid;gap:12px;max-width:440px;margin:30px auto 0}
+  .eylem .alt{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .puan{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:8px 16px;border:1px solid var(--altin-sis);font-size:14px;color:var(--fildisi)}
+  .puan b{font-family:var(--serif);font-size:22px;color:var(--altin2);font-weight:700}
+  .puan .y{color:var(--altin);letter-spacing:2px}
+
+  /* bölümler */
+  .bolum{padding:64px 0;border-top:1px solid var(--altin-sis)}
+  .bas{text-align:center;margin-bottom:34px}
+  .bas .kucuk{color:var(--altin)}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,8vw,52px);line-height:1.05;margin:10px 0 0}
+  .alt-baslik{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--soluk);margin:10px 0 0}
+  .etiket{display:inline-block;margin-top:14px;padding:5px 12px;border:1px dashed var(--altin);color:var(--altin2);font-size:12.5px;letter-spacing:.05em}
+
+  /* mezat günleri */
+  .takvim{max-width:760px;margin:0 auto;border:1px solid var(--altin);padding:6px;background:var(--bordo2)}
+  .takvim-ic{border:1px solid var(--altin-sis);padding:26px 20px}
+  .gunler{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;list-style:none;padding:0;margin:0 0 22px}
+  .gunler li{text-align:center;padding:12px 0 10px;border:1px solid var(--altin-sis);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk)}
+  .gunler li i{display:block;width:7px;height:7px;margin:8px auto 0;border-radius:50%;border:1px solid var(--altin-sis)}
+  .gunler li.var{color:var(--fildisi);border-color:var(--altin)}
+  .gunler li.var i{background:var(--altin);border-color:var(--altin)}
+  .gunler li.bugun{outline:2px solid var(--altin2);outline-offset:2px}
+  .takvim-satir{display:grid;gap:14px}
+  .ts{display:flex;gap:14px;align-items:flex-start}
+  .ts svg{width:26px;height:26px;color:var(--altin);margin-top:3px}
+  .ts b{font-family:var(--serif);font-size:23px;font-weight:600;display:block;line-height:1.2}
+  .ts span{color:var(--soluk);font-size:15px}
+  .takvim .etiket{display:block;text-align:center;margin-top:22px}
+
+  /* katalog */
+  .katalog{display:grid;gap:18px;grid-template-columns:1fr}
+  .lot{position:relative;background:var(--fildisi);color:#2b1a14;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .lot-ic{border:1px solid #b89657;padding:18px 18px 20px;height:100%;display:flex;flex-direction:column}
+  .lot-ust{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #cdb68a;padding-bottom:10px}
+  .lot-no{font-family:var(--sans);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#7a2a35;font-weight:600}
+  .lot-ornek{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8b7550}
+  .cizim{height:150px;display:grid;place-items:center;margin:14px 0 6px;background:radial-gradient(circle at 50% 55%,#efe2c8,transparent 70%)}
+  .cizim svg{width:130px;height:130px;color:#5a2a22}
+  .lot h3{font-family:var(--serif);font-size:27px;font-weight:600;margin:4px 0 4px;line-height:1.1}
+  .lot p{margin:0;font-family:var(--serif);font-style:italic;font-size:17px;color:#5b4637}
+  .lot .not{margin-top:auto;padding-top:14px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8b7550}
+
+  /* eşya ver */
+  .ver{display:grid;gap:26px;align-items:center;background:var(--kadife);border:1px solid var(--altin);padding:30px 22px;position:relative}
+  .ver::before{content:"";position:absolute;inset:6px;border:1px solid var(--altin-sis);pointer-events:none}
+  .ver h2{margin-top:6px}
+  .ver p{font-family:var(--serif);font-size:20px;color:var(--fildisi2);margin:12px 0 0}
+  .ver .eylem{margin:0;max-width:none}
+
+  /* saatler */
+  .ikili{display:grid;gap:26px}
+  .defter{border:1px solid var(--altin);padding:6px;background:var(--bordo2)}
+  .defter table{width:100%;border-collapse:collapse;border:1px solid var(--altin-sis)}
+  .defter td{padding:14px 18px;border-bottom:1px dotted var(--altin-sis);font-size:15.5px}
+  .defter tr:last-child td{border-bottom:0}
+  .defter td:last-child{text-align:right;font-family:var(--serif);font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+  .defter tr.bugun td{background:rgba(201,164,92,.16);color:var(--altin2)}
+  .defter tr.bugun td:first-child::after{content:attr(data-bugun);margin-left:10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--altin);padding:2px 6px;color:var(--altin2)}
+  .durum{display:inline-flex;align-items:center;gap:9px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--altin2)}
+  .durum i{width:9px;height:9px;border-radius:50%;background:#7fbf8a;box-shadow:0 0 0 4px rgba(127,191,138,.18)}
+  .durum.kapali i{background:#b9877f;box-shadow:0 0 0 4px rgba(185,135,127,.18)}
+  .saat-not{font-family:var(--serif);font-size:20px;color:var(--fildisi2);margin:14px 0 22px}
+
+  /* adres */
+  .adres{border:1px solid var(--altin);padding:6px}
+  .adres-ic{border:1px solid var(--altin-sis);padding:28px 22px;text-align:center}
+  .adres-ic svg.pusula{width:56px;height:56px;color:var(--altin)}
+  .adres-ic address{font-style:normal;font-family:var(--serif);font-size:25px;line-height:1.3;margin:14px 0 6px}
+  .adres-ic .tel{display:block;font-size:15px;letter-spacing:.12em;color:var(--altin2);margin-bottom:22px}
+  .adres-ic .eylem{margin-top:0}
+
+  /* galeri */
+  .salon{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .cerceve{aspect-ratio:4/5;border:6px solid #6d4a1f;outline:1px solid var(--altin);outline-offset:-12px;background:linear-gradient(160deg,var(--bordo3),var(--bordo2));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;box-shadow:inset 0 0 30px rgba(0,0,0,.4)}
+  .cerceve svg{width:34px;height:34px;color:var(--altin)}
+  .cerceve b{font-family:var(--serif);font-size:19px;font-weight:600}
+  .cerceve small{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--soluk)}
+  .cerceve:first-child{grid-column:1/-1;aspect-ratio:16/9}
+
+  /* yorum */
+  .muhur{display:grid;gap:22px;justify-items:center;text-align:center}
+  .muhur-daire{width:150px;height:150px;border-radius:50%;border:1px solid var(--altin);display:grid;place-items:center;position:relative}
+  .muhur-daire::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1px dashed var(--altin-sis)}
+  .muhur-daire b{font-family:var(--serif);font-size:52px;line-height:1;color:var(--altin2);display:block}
+  .muhur-daire span{font-size:12px;letter-spacing:.3em;color:var(--altin)}
+
+  footer{border-top:1px solid var(--altin);padding:44px 0 120px;background:#1e070d}
+  footer .kap{display:grid;gap:26px}
+  footer h3{margin:0 0 8px;color:var(--altin)}
+  footer p{margin:0;color:var(--soluk);font-size:15px}
+  footer .son-not{font-size:12.5px;color:var(--altin2);border-top:1px solid var(--altin-sis);padding-top:20px}
+
+  .alt-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:1px;background:var(--altin);border-top:1px solid var(--altin)}
+  .alt-bar a{display:flex;align-items:center;justify-content:center;gap:8px;height:58px;background:var(--bordo);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--altin2)}
+  .alt-bar a.wa{background:var(--altin);color:var(--bordo);font-weight:600}
+  .alt-bar svg{width:18px;height:18px}
+
+  @media (min-width:700px){
+    .katalog{grid-template-columns:1fr 1fr}
+    .eylem .alt{grid-template-columns:1fr 1fr}
+    .salon{grid-template-columns:repeat(3,1fr)}
+    .cerceve:first-child{grid-column:auto;aspect-ratio:4/5}
+    .takvim-satir{grid-template-columns:1fr 1fr}
+    footer .kap{grid-template-columns:2fr 1fr 1fr}
+    footer .son-not{grid-column:1/-1}
+  }
+  @media (min-width:960px){
+    .ust nav{display:flex}
+    .katalog{grid-template-columns:repeat(3,1fr)}
+    .ver{grid-template-columns:1.3fr 1fr;padding:44px}
+    .ikili{grid-template-columns:1fr 1fr;align-items:start}
+    .muhur{grid-template-columns:auto 1fr;text-align:left;justify-items:start;align-items:center;gap:40px;max-width:760px;margin:0 auto}
+    .alt-bar{display:none}
+    footer{padding-bottom:44px}
+  }
+  @media (max-width:380px){
+    .gunler{gap:3px}.gunler li{font-size:10.5px;letter-spacing:.04em}
+    .eylem .alt{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="gizli" href="#katalog" data-tr="İçeriğe geç" data-en="Skip to content">İçeriğe geç</a>
+<div class="ornek" data-tr="Bu sayfa Fener Antik Mezat için hazırlanmış bir örnek tasarımdır." data-en="This page is a sample design prepared for Fener Antik Mezat.">Bu sayfa Fener Antik Mezat için hazırlanmış bir örnek tasarımdır.</div>
+
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="#"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="6" width="14" height="8" rx="2" transform="rotate(-35 12 10)"/><path d="M15 14l10 10"/><path d="M4 28h12"/></svg>Fener Antik Mezat</a>
+    <nav aria-label="Bölümler">
+      <a href="#mezat" data-tr="Mezat günleri" data-en="Auction days">Mezat günleri</a>
+      <a href="#katalog" data-tr="Katalog" data-en="Catalogue">Katalog</a>
+      <a href="#saatler-bolum" data-tr="Saatler" data-en="Hours">Saatler</a>
+      <a href="#konum" data-tr="Konum" data-en="Location">Konum</a>
+    </nav>
+    <button class="dil" id="dil" type="button" aria-label="Dil değiştir / Change language">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="kapak">
+    <div class="kap">
+      <div class="kunye kucuk" data-tr="Antika · Eski eşya · Mezat" data-en="Antiques · Collectables · Auctions">Antika · Eski eşya · Mezat</div>
+      <svg class="tokmak" viewBox="0 0 120 92" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <g transform="rotate(-30 52 34)"><rect x="22" y="20" width="60" height="26" rx="5"/><rect x="18" y="24" width="6" height="18" rx="2"/><rect x="80" y="24" width="6" height="18" rx="2"/><path d="M34 20v26M70 20v26"/><path d="M52 46v40" stroke-width="5" stroke-linecap="round"/></g>
+        <rect x="58" y="76" width="52" height="10" rx="2"/><path d="M62 76v-4h44v4"/>
+      </svg>
+      <h1>Fener Antik Mezat<em data-tr="Yıldırım Caddesi · Fatih" data-en="Yıldırım Street · Fatih">Yıldırım Caddesi · Fatih</em></h1>
+      <div class="cizgi-cift" aria-hidden="true"></div>
+      <p class="giris" data-tr="Gümüşten porselene, eski saatten gravüre; her eşyanın bir hikâyesi var. Salonumuz her gün 10:30–20:00 arası açık." data-en="From silver to porcelain, old clocks to engravings; every piece has a story. Our showroom is open every day, 10:30–20:00.">Gümüşten porselene, eski saatten gravüre; her eşyanın bir hikâyesi var. Salonumuz her gün 10:30–20:00 arası açık.</p>
+      <div class="eylem">
+        <a class="btn dolu" href="https://wa.me/905325877749?text=Merhaba%2C%20bir%20sonraki%20mezat%20ne%20zaman%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Bir sonraki mezat ne zaman?" data-en="When is the next auction?">Bir sonraki mezat ne zaman?</span></a>
+        <div class="alt">
+          <a class="btn bos" href="https://wa.me/905325877749?text=Merhaba%2C%20e%C5%9Fyam%C4%B1%20mezata%20vermek%20istiyorum." target="_blank" rel="noopener"><span data-tr="Eşyamı mezata vermek istiyorum" data-en="I want to consign an item">Eşyamı mezata vermek istiyorum</span></a>
+          <a class="btn bos" href="tel:+905325877749"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+        </div>
+      </div>
+      <a class="puan" href="#yorumlar"><b>4.2</b><span class="y" aria-hidden="true">★★★★</span><span data-tr="Google'da 113 yorum" data-en="113 reviews on Google">Google'da 113 yorum</span></a>
+    </div>
+  </section>
+
+  <section class="bolum" id="mezat">
+    <div class="kap">
+      <div class="bas">
+        <div class="kucuk" data-tr="Takvim" data-en="Calendar">Takvim</div>
+        <h2 data-tr="Mezat günleri" data-en="Auction days">Mezat günleri</h2>
+      </div>
+      <div class="takvim">
+        <div class="takvim-ic">
+          <ul class="gunler" id="gunler" aria-label="Mezat günleri / Auction days"></ul>
+          <div class="takvim-satir">
+            <div class="ts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="5" width="10" height="5" rx="1" transform="rotate(-35 9 7.5)"/><path d="M11 10l7 7"/><path d="M3 21h9"/></svg><div><b data-tr="Canlı mezat" data-en="Live auction">Canlı mezat</b><span data-tr="Çarşamba, Cuma, Cumartesi, Pazar · 15:30–20:00" data-en="Wednesday, Friday, Saturday, Sunday · 15:30–20:00">Çarşamba, Cuma, Cumartesi, Pazar · 15:30–20:00</span></div></div>
+            <div class="ts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/><path d="M15 9a4 4 0 0 0-6 0"/></svg><div><b data-tr="Online mezat" data-en="Online auction">Online mezat</b><span data-tr="Akşam saatlerinde" data-en="In the evenings">Akşam saatlerinde</span></div></div>
+          </div>
+          <span class="etiket" data-tr="Örnek — mezat takvimi sizinle teyit edilecek" data-en="Sample — auction schedule to be confirmed with you">Örnek — mezat takvimi sizinle teyit edilecek</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="katalog">
+    <div class="kap">
+      <div class="bas">
+        <div class="kucuk" data-tr="Katalog" data-en="Catalogue">Katalog</div>
+        <h2 data-tr="Salonda neler var?" data-en="What you'll find">Salonda neler var?</h2>
+        <span class="etiket" data-tr="Örnek katalog — sizinle güncellenecek" data-en="Sample catalogue — to be updated with you">Örnek katalog — sizinle güncellenecek</span>
+      </div>
+      <div class="katalog">
+        <article class="lot"><div class="lot-ic">
+          <div class="lot-ust"><span class="lot-no">Lot No. 001</span><span class="lot-ornek" data-tr="Örnek" data-en="Sample">Örnek</span></div>
+          <div class="cizim"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M30 44c0-10 9-16 20-16s20 6 20 16v18c0 9-9 14-20 14s-20-5-20-14Z"/><path d="M42 28c0-5 4-8 8-8s8 3 8 8"/><circle cx="50" cy="18" r="3"/><path d="M70 48c8 0 12 4 12 10s-6 10-12 10"/><path d="M30 50l-12-8c-3-2-5 0-4 3l8 10"/><path d="M34 82h32l-4-6H38Z"/><path d="M34 50h32M34 58h32" stroke-dasharray="2 3"/></svg></div>
+          <h3 data-tr="Gümüş" data-en="Silver">Gümüş</h3>
+          <p data-tr="Çaydanlık, şekerlik, tepsi" data-en="Teapots, sugar bowls, trays">Çaydanlık, şekerlik, tepsi</p>
+          <span class="not" data-tr="Çizim · fotoğrafınız gelecek" data-en="Drawing · your photo goes here">Çizim · fotoğrafınız gelecek</span>
+        </div></article>
+        <article class="lot"><div class="lot-ic">
+          <div class="lot-ust"><span class="lot-no">Lot No. 002</span><span class="lot-ornek" data-tr="Örnek" data-en="Sample">Örnek</span></div>
+          <div class="cizim"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M42 14h16v8c0 4 10 8 12 20 3 16-4 32-20 42-16-10-23-26-20-42 2-12 12-16 12-20Z"/><path d="M40 14h20"/><path d="M36 86h28"/><path d="M38 48c4-4 8 4 12 0s8 4 12 0M36 58c5-4 9 4 14 0s9 4 14 0"/><circle cx="50" cy="68" r="4"/></svg></div>
+          <h3 data-tr="Porselen" data-en="Porcelain">Porselen</h3>
+          <p data-tr="Vazo, fincan takımı, biblo" data-en="Vases, cup sets, figurines">Vazo, fincan takımı, biblo</p>
+          <span class="not" data-tr="Çizim · fotoğrafınız gelecek" data-en="Drawing · your photo goes here">Çizim · fotoğrafınız gelecek</span>
+        </div></article>
+        <article class="lot"><div class="lot-ic">
+          <div class="lot-ust"><span class="lot-no">Lot No. 003</span><span class="lot-ornek" data-tr="Örnek" data-en="Sample">Örnek</span></div>
+          <div class="cizim"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="50" cy="56" r="28"/><circle cx="50" cy="56" r="23"/><path d="M50 22v-6M44 14h12"/><circle cx="50" cy="12" r="2"/><path d="M50 56V40M50 56l10 6"/><g stroke-width="2"><path d="M50 35v2M50 75v2M29 56h2M69 56h2"/></g><path d="M50 90c-6 4-14 4-18 0" stroke-dasharray="2 2"/></svg></div>
+          <h3 data-tr="Saat" data-en="Clocks &amp; watches">Saat</h3>
+          <p data-tr="Cep saati, masa saati" data-en="Pocket watches, mantel clocks">Cep saati, masa saati</p>
+          <span class="not" data-tr="Çizim · fotoğrafınız gelecek" data-en="Drawing · your photo goes here">Çizim · fotoğrafınız gelecek</span>
+        </div></article>
+        <article class="lot"><div class="lot-ic">
+          <div class="lot-ust"><span class="lot-no">Lot No. 004</span><span class="lot-ornek" data-tr="Örnek" data-en="Sample">Örnek</span></div>
+          <div class="cizim"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="16" y="20" width="68" height="56"/><rect x="23" y="27" width="54" height="42"/><path d="M23 62l14-14 10 10 8-8 22 20"/><circle cx="62" cy="38" r="4"/><path d="M50 20l-8-8h16Z"/></svg></div>
+          <h3 data-tr="Tablo" data-en="Paintings">Tablo</h3>
+          <p data-tr="Yağlıboya, suluboya, çerçeveli işler" data-en="Oils, watercolours, framed works">Yağlıboya, suluboya, çerçeveli işler</p>
+          <span class="not" data-tr="Çizim · fotoğrafınız gelecek" data-en="Drawing · your photo goes here">Çizim · fotoğrafınız gelecek</span>
+        </div></article>
+        <article class="lot"><div class="lot-ic">
+          <div class="lot-ust"><span class="lot-no">Lot No. 005</span><span class="lot-ornek" data-tr="Örnek" data-en="Sample">Örnek</span></div>
+          <div class="cizim"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="22" y="16" width="56" height="68"/><rect x="29" y="23" width="42" height="54"/><path d="M50 32l10 18-10 18-10-18Z"/><path d="M50 40l5 10-5 10-5-10Z"/><path d="M29 30l6 0M65 30h6M29 70h6M65 70h6"/><path d="M24 84v6M32 84v6M40 84v6M48 84v6M56 84v6M64 84v6M72 84v6M24 10v6M32 10v6M40 10v6M48 10v6M56 10v6M64 10v6M72 10v6"/></svg></div>
+          <h3 data-tr="Halı &amp; kilim" data-en="Rugs &amp; kilims">Halı &amp; kilim</h3>
+          <p data-tr="El dokuması, eski desenler" data-en="Handwoven, old patterns">El dokuması, eski desenler</p>
+          <span class="not" data-tr="Çizim · fotoğrafınız gelecek" data-en="Drawing · your photo goes here">Çizim · fotoğrafınız gelecek</span>
+        </div></article>
+        <article class="lot"><div class="lot-ic">
+          <div class="lot-ust"><span class="lot-no">Lot No. 006</span><span class="lot-ornek" data-tr="Örnek" data-en="Sample">Örnek</span></div>
+          <div class="cizim"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M14 28c12-6 24-6 36 2v54c-12-8-24-8-36-2Z"/><path d="M86 28c-12-6-24-6-36 2v54c12-8 24-8 36-2Z"/><path d="M20 40c8-3 16-3 24 1M20 48c8-3 16-3 24 1M20 56c8-3 16-3 24 1"/><path d="M58 38h20v22H58Z"/><path d="M58 54l6-7 5 5 4-3 5 5"/><path d="M58 68c8-3 14-3 20 0"/></svg></div>
+          <h3 data-tr="Kitap &amp; gravür" data-en="Books &amp; engravings">Kitap &amp; gravür</h3>
+          <p data-tr="Eski baskılar, haritalar, gravürler" data-en="Old prints, maps, engravings">Eski baskılar, haritalar, gravürler</p>
+          <span class="not" data-tr="Çizim · fotoğrafınız gelecek" data-en="Drawing · your photo goes here">Çizim · fotoğrafınız gelecek</span>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <div class="kap">
+      <div class="ver">
+        <div>
+          <div class="kucuk" style="color:var(--altin)" data-tr="Satıcılar için" data-en="For sellers">Satıcılar için</div>
+          <h2 data-tr="Elinizde eski bir eşya mı var?" data-en="Have an old piece at home?">Elinizde eski bir eşya mı var?</h2>
+          <p data-tr="Birkaç fotoğrafını WhatsApp'tan gönderin, mezata uygun mu birlikte konuşalım." data-en="Send us a few photos on WhatsApp and let's talk about whether it suits an auction.">Birkaç fotoğrafını WhatsApp'tan gönderin, mezata uygun mu birlikte konuşalım.</p>
+        </div>
+        <div class="eylem">
+          <a class="btn dolu" href="https://wa.me/905325877749?text=Merhaba%2C%20e%C5%9Fyam%C4%B1%20mezata%20vermek%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Eşyamı mezata vermek istiyorum" data-en="I want to consign an item">Eşyamı mezata vermek istiyorum</span></a>
+          <a class="btn bos" href="tel:+905325877749"><span data-tr="0532 587 77 49'u ara" data-en="Call 0532 587 77 49">0532 587 77 49'u ara</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="saatler-bolum">
+    <div class="kap ikili">
+      <div>
+        <div class="kucuk" style="color:var(--altin)" data-tr="Salon saatleri" data-en="Showroom hours">Salon saatleri</div>
+        <h2 data-tr="Haftanın her günü açığız" data-en="Open every day of the week">Haftanın her günü açığız</h2>
+        <p class="saat-not" data-tr="Uğrayıp eşyalara yakından bakabilirsiniz." data-en="Drop in and take a closer look at the pieces.">Uğrayıp eşyalara yakından bakabilirsiniz.</p>
+        <span class="durum" data-durum><i></i><span></span></span>
+      </div>
+      <div class="defter"><table id="saatler" aria-label="Çalışma saatleri / Opening hours"></table></div>
+    </div>
+  </section>
+
+  <section class="bolum" id="galeri">
+    <div class="kap">
+      <div class="bas">
+        <div class="kucuk" data-tr="Salon" data-en="The showroom">Salon</div>
+        <h2 data-tr="Salondan kareler" data-en="From the showroom">Salondan kareler</h2>
+        <span class="etiket" data-tr="Fotoğraflarınız buraya gelecek" data-en="Your photos will go here">Fotoğraflarınız buraya gelecek</span>
+      </div>
+      <div class="salon">
+        <div class="cerceve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><b data-tr="Mezat salonu" data-en="Auction room">Mezat salonu</b><small data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</small></div>
+        <div class="cerceve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><b data-tr="Vitrin" data-en="Display case">Vitrin</b><small data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</small></div>
+        <div class="cerceve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg><b data-tr="Dükkân önü" data-en="Shop front">Dükkân önü</b><small data-tr="Fotoğraf alanı" data-en="Photo slot">Fotoğraf alanı</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="konum">
+    <div class="kap">
+      <div class="bas">
+        <div class="kucuk" data-tr="Adres" data-en="Address">Adres</div>
+        <h2 data-tr="Salona nasıl gelinir?" data-en="Finding the showroom">Salona nasıl gelinir?</h2>
+      </div>
+      <div class="adres" style="max-width:620px;margin:0 auto">
+        <div class="adres-ic">
+          <svg class="pusula" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="28" cy="28" r="25"/><circle cx="28" cy="28" r="20" stroke-dasharray="1 3"/><path d="M28 10l5 18-5 18-5-18Z"/><path d="M28 10l5 18h-10Z" fill="currentColor"/><path d="M28 1v4M28 51v4M1 28h4M51 28h4"/></svg>
+          <address>Yavuz Sultan Selim Mh.,<br>Yıldırım Cd. No:13<br>34087 Fatih / İstanbul</address>
+          <a class="tel" href="tel:+905325877749">0532 587 77 49</a>
+          <div class="eylem" style="max-width:420px">
+            <a class="btn dolu" href="https://maps.google.com/?cid=15737746676839602438" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol tarifi al" data-en="Get directions">Yol tarifi al</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="yorumlar">
+    <div class="kap">
+      <div class="muhur">
+        <div class="muhur-daire"><div style="text-align:center"><b>4.2</b><span>GOOGLE</span></div></div>
+        <div>
+          <h2 data-tr="Google'da 113 yorum" data-en="113 reviews on Google">Google'da 113 yorum</h2>
+          <p class="alt-baslik" data-tr="Ziyaretçilerin yazdıklarını Google'da okuyabilirsiniz." data-en="You can read what visitors have written on Google.">Ziyaretçilerin yazdıklarını Google'da okuyabilirsiniz.</p>
+          <div style="margin-top:22px"><a class="btn bos" href="https://maps.google.com/?cid=15737746676839602438" target="_blank" rel="noopener"><span data-tr="Yorumları oku" data-en="Read the reviews">Yorumları oku</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="kap">
+    <div>
+      <div class="marka"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="6" width="14" height="8" rx="2" transform="rotate(-35 12 10)"/><path d="M15 14l10 10"/><path d="M4 28h12"/></svg>Fener Antik Mezat</div>
+      <p style="margin-top:8px" data-tr="Antika, eski eşya ve mezat. Fatih, İstanbul." data-en="Antiques, collectables and auctions. Fatih, Istanbul.">Antika, eski eşya ve mezat. Fatih, İstanbul.</p>
+    </div>
+    <div>
+      <h3 class="kucuk" data-tr="Adres" data-en="Address">Adres</h3>
+      <p>Yavuz Sultan Selim Mh., Yıldırım Cd. No:13<br>34087 Fatih / İstanbul</p>
+    </div>
+    <div>
+      <h3 class="kucuk" data-tr="İletişim" data-en="Contact">İletişim</h3>
+      <p><a href="tel:+905325877749">0532 587 77 49</a><br><a href="https://wa.me/905325877749?text=Merhaba%2C%20bir%20sonraki%20mezat%20ne%20zaman%3F" target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <p class="son-not" data-tr="Bu sayfa Fener Antik Mezat için hazırlanmış bir örnek tasarımdır. © Fener Antik Mezat" data-en="This page is a sample design prepared for Fener Antik Mezat. © Fener Antik Mezat">Bu sayfa Fener Antik Mezat için hazırlanmış bir örnek tasarımdır. © Fener Antik Mezat</p>
+  </div>
+</footer>
+
+<nav class="alt-bar" aria-label="Hızlı işlemler / Quick actions">
+  <a href="tel:+905325877749"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><span data-tr="Ara" data-en="Call">Ara</span></a>
+  <a class="wa" href="https://wa.me/905325877749?text=Merhaba%2C%20bir%20sonraki%20mezat%20ne%20zaman%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg><span data-tr="Mezat ne zaman?" data-en="Next auction?">Mezat ne zaman?</span></a>
+  <a href="https://maps.google.com/?cid=15737746676839602438" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-tr="Yol" data-en="Map">Yol</span></a>
+</nav>
+
+<script>
+  const SAATLER = {"Pazartesi":"10:30–20:00","Salı":"10:30–20:00","Çarşamba":"10:30–20:00","Perşembe":"10:30–20:00","Cuma":"10:30–20:00","Cumartesi":"10:30–20:00","Pazar":"10:30–20:00"};
+  const MEZAT = [3,5,6,0];
+  const TR = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+  const EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  const TR_K = ["Paz","Pzt","Sal","Çar","Per","Cum","Cmt"];
+  const EN_K = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  let dil = "tr";
+
+  function dk(t){ const [h,m] = t.split(":").map(Number); return h*60+m; }
+
+  function ciz(){
+    const simdi = new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Istanbul"}));
+    const bugun = simdi.getDay(), su = simdi.getHours()*60+simdi.getMinutes();
+    const bugunYaz = dil === "tr" ? "Bugün" : "Today";
+    document.getElementById("saatler").innerHTML = [1,2,3,4,5,6,0].map(g => {
+      const s = SAATLER[TR[g]];
+      return `<tr class="${g===bugun?"bugun":""}"><td data-bugun="${bugunYaz}">${(dil==="tr"?TR:EN)[g]}</td><td>${s.replace("–"," – ")}</td></tr>`;
+    }).join("");
+    document.getElementById("gunler").innerHTML = [1,2,3,4,5,6,0].map(g =>
+      `<li class="${MEZAT.includes(g)?"var":""} ${g===bugun?"bugun":""}">${(dil==="tr"?TR_K:EN_K)[g]}<i></i></li>`
+    ).join("");
+    const [a,b] = SAATLER[TR[bugun]].split("–").map(dk);
+    const acik = su >= a && su < b;
+    document.querySelectorAll("[data-durum]").forEach(d => {
+      d.classList.toggle("kapali", !acik);
+      d.querySelector("span").textContent = acik
+        ? (dil==="tr" ? "Şu an açık" : "Open now")
+        : (dil==="tr" ? "Şu an kapalı · 10:30'da açılır" : "Closed now · opens 10:30");
+    });
+  }
+
+  document.getElementById("dil").addEventListener("click", () => {
+    dil = dil === "tr" ? "en" : "tr";
+    document.documentElement.lang = dil;
+    document.querySelectorAll("[data-tr]").forEach(el => { el.innerHTML = el.dataset[dil]; });
+    document.getElementById("dil").textContent = dil === "tr" ? "EN" : "TR";
+    ciz();
+  });
+  ciz();
+  setInterval(ciz, 60000);
+</script>
+</body>
+</html>
